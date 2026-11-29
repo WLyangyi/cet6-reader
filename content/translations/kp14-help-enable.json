@@ -1,0 +1,851 @@
+{
+  "id": "kp14-help-enable",
+  "category": "因果与使能",
+  "title": "必考点 14｜「有助于 / 使……能够」",
+  "pattern": "help (to) do / be helpful for doing / enable sb to do",
+  "image": "/translations/kp14-00.jpg",
+  "rule": "「有助于」三种写法：① A helps (to) do sth（A 是名词；若 A 本身是动作，要用动名词 Doing ... helps ...）；② be helpful for doing / for sth；③ be helpful to sb。「使……能够」用 enable sb to do（必须有宾语 + 带 to 的不定式），同义 allow sb to do / make it possible for sb to do。课件特别提示「提神醒脑」= refresh the mind / make the mind clear，不必逐字硬译。",
+  "pitfalls": [
+    "help 后接动词原形或 to do，不接 doing：helps improve ✓ / helps improving ✗",
+    "主语是动作时用动名词：Practicing Tai Chi helps ...，不是 Practice Tai Chi helps ...",
+    "enable sb to do 的 to 不能省，也不能写成 enable sb do",
+    "be helpful for 后接名词 / 动名词；be helpful to 后接人",
+    "「有助于」不要写成 is helpful to do"
+  ],
+  "examples": [
+    {
+      "id": "kp14-e01",
+      "title": null,
+      "sourceZh": "练习太极拳有助于增强体质、缓解压力。",
+      "image": "/translations/kp14-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e01-s1",
+          "zh": "练习太极拳有助于增强体质、缓解压力。",
+          "reference": "Practicing Tai Chi helps improve physical fitness and relieve stress.",
+          "focus": "动名词作主语 + helps do（两个并列原形动词）",
+          "note": "课件提示「A 一般是名词，如果是动词用 doing」；improve 与 relieve 共用 helps，都用原形。",
+          "wordCards": [
+            {
+              "term": "practice",
+              "pos": "v.",
+              "meaningInContext": "to do something regularly or as a skill",
+              "zhHint": "练习；从事",
+              "collocation": "be practiced as a martial art",
+              "note": "「最初是一种武术」用被动 was originally practiced as。",
+              "surfaceForms": [
+                "practicing",
+                "practiced",
+                "practices",
+                "practice"
+              ]
+            },
+            {
+              "term": "help",
+              "pos": "v.",
+              "meaningInContext": "to make it easier for something to happen",
+              "zhHint": "有助于",
+              "collocation": "help do / help to do / help improve",
+              "note": "后接动词原形或 to do，不接 doing。",
+              "surfaceForms": [
+                "helping",
+                "helped",
+                "helps",
+                "help"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "helpful",
+                      "pos": "adj.",
+                      "meaningEn": "giving help",
+                      "zhHint": "有帮助的"
+                    },
+                    {
+                      "term": "helpless",
+                      "pos": "adj.",
+                      "meaningEn": "unable to help oneself",
+                      "zhHint": "无助的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "physical",
+              "pos": "adj.",
+              "meaningInContext": "relating to the body",
+              "zhHint": "身体的",
+              "collocation": "physical fitness / physical exercise",
+              "note": "「体质」physical fitness。",
+              "surfaceForms": [
+                "physicaling",
+                "physicaled",
+                "physicals",
+                "physical"
+              ]
+            },
+            {
+              "term": "fitness",
+              "pos": "n.",
+              "meaningInContext": "the state of being healthy and strong",
+              "zhHint": "体质；健康",
+              "collocation": "improve physical fitness",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "fitnessing",
+                "fitnesses",
+                "fitnessed",
+                "fitness"
+              ]
+            },
+            {
+              "term": "relieve",
+              "pos": "v.",
+              "meaningInContext": "to make a bad feeling or problem less severe",
+              "zhHint": "缓解",
+              "collocation": "relieve stress / relieve pain",
+              "note": "与 improve 并列，共用 helps。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "relieving",
+                "relieved",
+                "relieves",
+                "relieve"
+              ]
+            },
+            {
+              "term": "stress",
+              "pos": "n.",
+              "meaningInContext": "pressure or worry caused by difficulties",
+              "zhHint": "压力",
+              "collocation": "relieve stress / under stress",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "stressing",
+                "stressed",
+                "stresses",
+                "stress"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "练习太极拳",
+          "en": "Practicing Tai Chi",
+          "note": "动名词短语作主语"
+        },
+        {
+          "chunk": "有助于",
+          "en": "helps",
+          "note": "后接动词原形"
+        },
+        {
+          "chunk": "增强体质、缓解压力",
+          "en": "improve physical fitness and relieve stress",
+          "note": "两个并列原形动词"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp14-e02",
+      "title": null,
+      "sourceZh": "发展乡村旅游有助于增加农民收入。",
+      "image": "/translations/kp14-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e02-s1",
+          "zh": "发展乡村旅游有助于增加农民收入。",
+          "reference": "Developing rural tourism helps increase farmers' incomes.",
+          "focus": "动名词主语 + helps increase",
+          "note": "「农民收入」farmers’ incomes，复数所有格。",
+          "wordCards": [
+            {
+              "term": "develop",
+              "pos": "v.",
+              "meaningInContext": "to grow, form or make something better",
+              "zhHint": "发展；养成",
+              "collocation": "develop healthy habits / developing rural tourism",
+              "note": "作主语用动名词 Developing；「养成习惯」develop habits。",
+              "surfaceForms": [
+                "developing",
+                "developed",
+                "develops",
+                "develop"
+              ]
+            },
+            {
+              "term": "rural",
+              "pos": "adj.",
+              "meaningInContext": "relating to the countryside",
+              "zhHint": "乡村的",
+              "collocation": "rural tourism / rural areas",
+              "note": "「乡村旅游」rural tourism。",
+              "surfaceForms": [
+                "ruraling",
+                "ruraled",
+                "rurals",
+                "rural"
+              ]
+            },
+            {
+              "term": "tourism",
+              "pos": "n.",
+              "meaningInContext": "the business of providing services for travellers",
+              "zhHint": "旅游业",
+              "collocation": "China's tourism industry / red tourism",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "tourisming",
+                "tourismed",
+                "tourisms",
+                "tourism"
+              ]
+            },
+            {
+              "term": "help",
+              "pos": "v.",
+              "meaningInContext": "to make it easier for something to happen",
+              "zhHint": "有助于",
+              "collocation": "help do / help to do / help improve",
+              "note": "后接动词原形或 to do，不接 doing。",
+              "surfaceForms": [
+                "helping",
+                "helped",
+                "helps",
+                "help"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "helpful",
+                      "pos": "adj.",
+                      "meaningEn": "giving help",
+                      "zhHint": "有帮助的"
+                    },
+                    {
+                      "term": "helpless",
+                      "pos": "adj.",
+                      "meaningEn": "unable to help oneself",
+                      "zhHint": "无助的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "income",
+              "pos": "n.",
+              "meaningInContext": "money received regularly for work or business",
+              "zhHint": "收入",
+              "collocation": "farmers' incomes / increase incomes",
+              "note": "泛指多人的收入可用复数 incomes。",
+              "surfaceForms": [
+                "incoming",
+                "incomes",
+                "incomed",
+                "income"
+              ]
+            },
+            {
+              "term": "farmer",
+              "pos": "n.",
+              "meaningInContext": "a person who owns or works on a farm",
+              "zhHint": "农民",
+              "collocation": "farmers' incomes / local farmers",
+              "note": "复数所有格 farmers’ 。",
+              "surfaceForms": [
+                "farmering",
+                "farmered",
+                "farmers",
+                "farmer"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp14-e03",
+      "title": null,
+      "sourceZh": "数字展示使游客能够更加深入地了解莫高窟。",
+      "image": "/translations/kp14-00.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e03-s1",
+          "zh": "数字展示使游客能够更加深入地了解莫高窟。",
+          "reference": "Digital displays enable visitors to gain a deeper understanding of the Mogao Caves.",
+          "focus": "enable sb to do（使……能够）",
+          "note": "截图右侧被裁（Mogao Cav...），补全 the Mogao Caves；「更加深入地了解」gain a deeper understanding of。",
+          "wordCards": [
+            {
+              "term": "digital",
+              "pos": "adj.",
+              "meaningInContext": "using computer technology",
+              "zhHint": "数字的",
+              "collocation": "digital technology / digital payment",
+              "note": "修饰 technology。",
+              "surfaceForms": [
+                "digitaling",
+                "digitaled",
+                "digitals",
+                "digital"
+              ]
+            },
+            {
+              "term": "display",
+              "pos": "n.",
+              "meaningInContext": "a presentation of information or objects",
+              "zhHint": "展示",
+              "collocation": "digital displays / on display",
+              "note": "「数字展示」digital displays，复数主语。",
+              "surfaceForms": [
+                "displaying",
+                "displayed",
+                "displays",
+                "display"
+              ]
+            },
+            {
+              "term": "enable",
+              "pos": "v.",
+              "meaningInContext": "to make it possible for someone to do something",
+              "zhHint": "使能够",
+              "collocation": "enable sb to do / enable visitors to gain",
+              "note": "必须有宾语 + to do，to 不能省。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "enabling",
+                "enabled",
+                "enables",
+                "enable"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "allow sb to do",
+                      "pos": "phr.",
+                      "meaningEn": "to let someone do something",
+                      "zhHint": "允许 / 使能够"
+                    },
+                    {
+                      "term": "make it possible for sb to do",
+                      "pos": "phr.",
+                      "meaningEn": "to create the conditions for",
+                      "zhHint": "使……能够"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "visitor",
+              "pos": "n.",
+              "meaningInContext": "a person who goes to see a place",
+              "zhHint": "参观者；游客",
+              "collocation": "the visitor experience / visitors to museums",
+              "note": "名词作定语用单数 visitor。",
+              "surfaceForms": [
+                "visitoring",
+                "visitored",
+                "visitors",
+                "visitor"
+              ]
+            },
+            {
+              "term": "gain",
+              "pos": "v.",
+              "meaningInContext": "to obtain or develop something gradually",
+              "zhHint": "获得",
+              "collocation": "gain a deeper understanding of",
+              "note": "「更加深入地了解」gain a deeper understanding of。",
+              "surfaceForms": [
+                "gaining",
+                "gained",
+                "gains",
+                "gain"
+              ]
+            },
+            {
+              "term": "deeper",
+              "pos": "adj.",
+              "meaningInContext": "more thorough or profound",
+              "zhHint": "更深入的",
+              "collocation": "a deeper understanding",
+              "note": "比较级，与「更加深入」对应。",
+              "surfaceForms": [
+                "deepering",
+                "deepered",
+                "deepers",
+                "deeper"
+              ]
+            },
+            {
+              "term": "understanding",
+              "pos": "n.",
+              "meaningInContext": "knowledge about a subject",
+              "zhHint": "了解；理解",
+              "collocation": "gain a deeper understanding of",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "understandinging",
+                "understandinged",
+                "understandings",
+                "understanding"
+              ]
+            },
+            {
+              "term": "cave",
+              "pos": "n.",
+              "meaningInContext": "a large natural hollow in rock or hillside",
+              "zhHint": "洞穴",
+              "collocation": "the Mogao Caves",
+              "note": "莫高窟固定译名用复数 Caves。",
+              "surfaceForms": [
+                "caving",
+                "caved",
+                "caves",
+                "cave"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp14-e04",
+      "title": null,
+      "sourceZh": "「15 分钟生活圈」使居民能够在家附近满足基本生活需求。",
+      "image": "/translations/kp14-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e04-s1",
+          "zh": "「15 分钟生活圈」使居民能够在家附近满足基本生活需求。",
+          "reference": "The 15-minute community life circle enables residents to meet their basic living needs near their homes.",
+          "focus": "enable sb to do + 地点状语",
+          "note": "「满足需求」meet needs；near their homes 放在句末作地点状语。",
+          "wordCards": [
+            {
+              "term": "community",
+              "pos": "n.",
+              "meaningInContext": "a group of people living in one area",
+              "zhHint": "社区",
+              "collocation": "community life circle / local community",
+              "note": "作定语用单数。",
+              "surfaceForms": [
+                "communitying",
+                "communities",
+                "communityed",
+                "community"
+              ]
+            },
+            {
+              "term": "circle",
+              "pos": "n.",
+              "meaningInContext": "a group or area with a shared centre",
+              "zhHint": "圈",
+              "collocation": "the 15-minute community life circle",
+              "note": "「15 分钟生活圈」固定译法。",
+              "surfaceForms": [
+                "circling",
+                "circles",
+                "circled",
+                "circle"
+              ]
+            },
+            {
+              "term": "enable",
+              "pos": "v.",
+              "meaningInContext": "to make it possible for someone to do something",
+              "zhHint": "使能够",
+              "collocation": "enable sb to do / enable visitors to gain",
+              "note": "必须有宾语 + to do，to 不能省。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "enabling",
+                "enabled",
+                "enables",
+                "enable"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "allow sb to do",
+                      "pos": "phr.",
+                      "meaningEn": "to let someone do something",
+                      "zhHint": "允许 / 使能够"
+                    },
+                    {
+                      "term": "make it possible for sb to do",
+                      "pos": "phr.",
+                      "meaningEn": "to create the conditions for",
+                      "zhHint": "使……能够"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "resident",
+              "pos": "n.",
+              "meaningInContext": "a person who lives in a particular place",
+              "zhHint": "居民",
+              "collocation": "enable residents to / local residents",
+              "note": "复数作 enable 的宾语。",
+              "surfaceForms": [
+                "residenting",
+                "residented",
+                "residents",
+                "resident"
+              ]
+            },
+            {
+              "term": "meet",
+              "pos": "v.",
+              "meaningInContext": "to satisfy a need or requirement",
+              "zhHint": "满足",
+              "collocation": "meet their basic living needs",
+              "note": "「满足需求」meet needs。",
+              "surfaceForms": [
+                "meeting",
+                "meeted",
+                "meets",
+                "meet",
+                "met"
+              ]
+            },
+            {
+              "term": "basic",
+              "pos": "adj.",
+              "meaningInContext": "forming the essential minimum",
+              "zhHint": "基本的",
+              "collocation": "basic living needs / basic needs",
+              "note": "修饰名词用形容词。",
+              "surfaceForms": [
+                "basicing",
+                "basiced",
+                "basics",
+                "basic"
+              ]
+            },
+            {
+              "term": "living",
+              "pos": "adj.",
+              "meaningInContext": "relating to everyday life",
+              "zhHint": "生活的",
+              "collocation": "basic living needs / living environment",
+              "note": "作定语，不是动词。",
+              "surfaceForms": [
+                "livinging",
+                "livinged",
+                "livings",
+                "living"
+              ]
+            },
+            {
+              "term": "need",
+              "pos": "n.",
+              "meaningInContext": "something that a person must have",
+              "zhHint": "需求",
+              "collocation": "basic living needs / meet needs",
+              "note": "表多项需求用复数。",
+              "surfaceForms": [
+                "needing",
+                "needed",
+                "needs",
+                "need"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp14-e05",
+      "title": null,
+      "sourceZh": "赵州桥独特的拱形结构有助于快速排泄洪水。",
+      "image": "/translations/kp14-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e05-s1",
+          "zh": "赵州桥独特的拱形结构有助于快速排泄洪水。",
+          "reference": "The unique arch structure of Zhaozhou Bridge helps discharge floodwater quickly.",
+          "focus": "名词主语 + helps discharge",
+          "note": "主语是名词短语，直接接 helps + 动词原形；「排泄洪水」discharge floodwater。",
+          "wordCards": [
+            {
+              "term": "unique",
+              "pos": "adj.",
+              "meaningInContext": "being the only one of its kind",
+              "zhHint": "独特的",
+              "collocation": "unique in shape / unique aesthetic value",
+              "note": "课件多处出现：独特造型、独特审美价值。",
+              "surfaceForms": [
+                "uniquing",
+                "uniques",
+                "uniqued",
+                "unique"
+              ]
+            },
+            {
+              "term": "arch",
+              "pos": "n.",
+              "meaningInContext": "a curved structure supporting weight above an opening",
+              "zhHint": "拱形",
+              "collocation": "the unique arch structure / an arch bridge",
+              "note": "「拱形结构」arch structure。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "arching",
+                "arches",
+                "arched",
+                "arch"
+              ]
+            },
+            {
+              "term": "structure",
+              "pos": "n.",
+              "meaningInContext": "the way parts are arranged to form a whole",
+              "zhHint": "结构",
+              "collocation": "the arch structure / a social structure",
+              "note": "与 of 短语连用。",
+              "surfaceForms": [
+                "structuring",
+                "structured",
+                "structures",
+                "structure"
+              ]
+            },
+            {
+              "term": "help",
+              "pos": "v.",
+              "meaningInContext": "to make it easier for something to happen",
+              "zhHint": "有助于",
+              "collocation": "help do / help to do / help improve",
+              "note": "后接动词原形或 to do，不接 doing。",
+              "surfaceForms": [
+                "helping",
+                "helped",
+                "helps",
+                "help"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "helpful",
+                      "pos": "adj.",
+                      "meaningEn": "giving help",
+                      "zhHint": "有帮助的"
+                    },
+                    {
+                      "term": "helpless",
+                      "pos": "adj.",
+                      "meaningEn": "unable to help oneself",
+                      "zhHint": "无助的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "discharge",
+              "pos": "v.",
+              "meaningInContext": "to let a liquid flow out",
+              "zhHint": "排泄；排放",
+              "collocation": "discharge floodwater",
+              "note": "「排泄洪水」discharge floodwater。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "discharging",
+                "discharged",
+                "discharges",
+                "discharge"
+              ]
+            },
+            {
+              "term": "floodwater",
+              "pos": "n.",
+              "meaningInContext": "water that overflows after heavy rain",
+              "zhHint": "洪水",
+              "collocation": "discharge floodwater quickly",
+              "note": "不可数名词。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "floodwater"
+              ]
+            },
+            {
+              "term": "quickly",
+              "pos": "adv.",
+              "meaningInContext": "at a fast speed",
+              "zhHint": "快速地",
+              "collocation": "discharge floodwater quickly",
+              "note": "修饰动词用副词。",
+              "surfaceForms": [
+                "quicklying",
+                "quicklyed",
+                "quicklies",
+                "quickly"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp14-e06",
+      "title": null,
+      "sourceZh": "适量饮茶有助于提神醒脑。",
+      "image": "/translations/kp14-03.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp14-e06-s1",
+          "zh": "适量饮茶有助于提神醒脑。",
+          "reference": "Drinking tea in moderation helps refresh the mind.",
+          "focus": "动名词主语 + helps refresh",
+          "note": "课件另给 make the mind clear（手写批注「使头脑清楚」）；「提神醒脑」不必逐字译，refresh the mind 即可。",
+          "wordCards": [
+            {
+              "term": "drink",
+              "pos": "v.",
+              "meaningInContext": "to take liquid into the mouth and swallow",
+              "zhHint": "饮；喝",
+              "collocation": "Drinking tea in moderation",
+              "note": "动名词作主语用 Drinking。",
+              "surfaceForms": [
+                "drinking",
+                "drinked",
+                "drinks",
+                "drink"
+              ]
+            },
+            {
+              "term": "moderation",
+              "pos": "n.",
+              "meaningInContext": "the habit of avoiding extremes",
+              "zhHint": "适度",
+              "collocation": "in moderation / drink in moderation",
+              "note": "「适量」in moderation。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "moderationing",
+                "moderationed",
+                "moderations",
+                "moderation"
+              ]
+            },
+            {
+              "term": "help",
+              "pos": "v.",
+              "meaningInContext": "to make it easier for something to happen",
+              "zhHint": "有助于",
+              "collocation": "help do / help to do / help improve",
+              "note": "后接动词原形或 to do，不接 doing。",
+              "surfaceForms": [
+                "helping",
+                "helped",
+                "helps",
+                "help"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "helpful",
+                      "pos": "adj.",
+                      "meaningEn": "giving help",
+                      "zhHint": "有帮助的"
+                    },
+                    {
+                      "term": "helpless",
+                      "pos": "adj.",
+                      "meaningEn": "unable to help oneself",
+                      "zhHint": "无助的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "refresh",
+              "pos": "v.",
+              "meaningInContext": "to make someone feel less tired or more alert",
+              "zhHint": "使清醒；提神",
+              "collocation": "refresh the mind",
+              "note": "课件手写提示 = make the mind clear。",
+              "surfaceForms": [
+                "refreshing",
+                "refreshed",
+                "refreshes",
+                "refresh"
+              ]
+            },
+            {
+              "term": "mind",
+              "pos": "n.",
+              "meaningInContext": "the part of a person that thinks and feels",
+              "zhHint": "头脑",
+              "collocation": "refresh the mind / make the mind clear",
+              "note": "「提神醒脑」不必逐字译。",
+              "surfaceForms": [
+                "minding",
+                "minded",
+                "minds",
+                "mind"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

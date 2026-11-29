@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "id": "your-body-clock",
+  "title": "Your Body Clock and the Power of Regular Sleep",
+  "titleZh": "你的生物钟与规律睡眠的力量",
+  "source": "用户提供文章截图",
+  "difficulty": "CET-6",
+  "wordCount": 328,
+  "tags": ["sleep", "health", "circadian rhythm"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Inside the human body is a clock that follows a cycle of about twenty-four hours.",
+          "translation": "人体内有一座时钟，遵循着大约二十四小时的周期。"
+        },
+        {
+          "id": "s2",
+          "text": "This circadian rhythm helps decide when we feel alert and when we feel sleepy.",
+          "translation": "这种昼夜节律决定了我们何时感到清醒、何时感到困倦。"
+        },
+        {
+          "id": "s3",
+          "text": "It does not work alone: light, darkness, meals, exercise, and daily habits all provide signals that can move the clock earlier or later.",
+          "translation": "它并非独自运作：光线、黑暗、进餐、运动和日常习惯都会提供信号，使这座时钟提前或推后。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "text": "Sleep is also controlled by pressure that builds while we are awake.",
+          "translation": "睡眠还受到一种在清醒时不断累积的“压力”控制。"
+        },
+        {
+          "id": "s5",
+          "text": "A chemical called adenosine gradually increases in the brain during the day.",
+          "translation": "一种名为腺苷的化学物质在白天于大脑中逐渐增加。"
+        },
+        {
+          "id": "s6",
+          "text": "By evening, the growing pressure makes rest more attractive.",
+          "translation": "到了傍晚，不断增长的压力让休息变得更有吸引力。"
+        },
+        {
+          "id": "s7",
+          "text": "During sleep, the body breaks down adenosine, so the pressure becomes weaker before morning.",
+          "translation": "睡眠期间，身体会分解腺苷，因此压力在早晨到来前减弱。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "text": "Light is the strongest environmental signal.",
+          "translation": "光线是最强的环境信号。"
+        },
+        {
+          "id": "s9",
+          "text": "In the evening, darkness encourages the body to release melatonin, a hormone that prepares us for sleep.",
+          "translation": "傍晚的黑暗会促使身体释放褪黑素，这是一种为睡眠做准备的激素。"
+        },
+        {
+          "id": "s10",
+          "text": "Bright screens and strong indoor lights can delay this process.",
+          "translation": "明亮的屏幕和强烈的室内灯光会延迟这一过程。"
+        },
+        {
+          "id": "s11",
+          "text": "In the morning, daylight helps the brain reset the clock and supports a more alert state.",
+          "translation": "早晨，日光帮助大脑重置生物钟，并支持更清醒的状态。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s12",
+          "text": "A regular schedule can therefore matter as much as one unusually long night of sleep.",
+          "translation": "因此，规律的作息可能与一夜格外长的睡眠同样重要。"
+        },
+        {
+          "id": "s13",
+          "text": "Going to bed and waking up at similar times gives the body predictable signals.",
+          "translation": "在相近的时间上床和起床，会给身体可预测的信号。"
+        },
+        {
+          "id": "s14",
+          "text": "Shift work, late-night study, and travel across time zones can disturb the rhythm and create tiredness even when the total number of sleeping hours seems sufficient.",
+          "translation": "轮班工作、熬夜学习和跨时区旅行会扰乱节律，即使总睡眠时长似乎充足，也会造成疲劳。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s15",
+          "text": "Healthy sleep habits are simple but not always easy.",
+          "translation": "健康的睡眠习惯简单，但并不总是容易做到。"
+        },
+        {
+          "id": "s16",
+          "text": "A quiet, cool room, less caffeine late in the day, and reduced screen light before bed can support the natural cycle.",
+          "translation": "安静凉爽的房间、白天晚些时候少摄入咖啡因，以及睡前减少屏幕光，都能支持自然周期。"
+        },
+        {
+          "id": "s17",
+          "text": "The goal is not perfect control.",
+          "translation": "目标并不是完美控制。"
+        },
+        {
+          "id": "s18",
+          "text": "It is to give the body enough consistent information to know when to slow down and when to begin again.",
+          "translation": "而是给身体足够一致的信息，让它知道何时放慢节奏、何时重新开始。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s19",
+          "text": "Regularity does not require every day to look identical.",
+          "translation": "规律性并不要求每天都过得一模一样。"
+        },
+        {
+          "id": "s20",
+          "text": "A student may sleep later after an exhausting week, yet a very large shift between weekdays and weekends can create a kind of social time-zone change.",
+          "translation": "学生可能在疲惫的一周后睡得更晚，但工作日与周末之间极大的时间落差，会造成一种“社会时差”。"
+        },
+        {
+          "id": "s21",
+          "text": "A useful strategy is to protect a consistent wake-up range, seek morning light, and adjust bedtime gradually.",
+          "translation": "一个有用的策略是守住一个稳定的起床时间区间，早晨接触阳光，并逐步调整就寝时间。"
+        },
+        {
+          "id": "s22",
+          "text": "These small signals help the circadian rhythm adapt without turning healthy sleep into another source of pressure.",
+          "translation": "这些小小的信号帮助昼夜节律适应，而不会把健康睡眠变成另一种压力来源。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s1",
+      "kind": "grammar",
+      "title": "完全倒装：Inside the human body is a clock...",
+      "body": "正常语序是 A clock that follows... is inside the human body。地点状语前置，主语和谓语完全倒装，避免主语过长造成头重脚轻。阅读时先抓主干 a clock is inside the body，再看 that 从句。",
+      "example": "Inside every language is a system of rules that shapes how people think."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s12",
+      "kind": "exam-tip",
+      "title": "matter 不是“物质”：这里是动词“要紧”",
+      "body": "matter as much as = 和…同样重要。句子的比较对象是“规律作息”和“一夜格外长的睡眠”，不是时长本身。六级阅读常考熟词僻义，看到 matter 先判断词性。",
+      "example": "A good daily habit can matter as much as talent."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s14",
+      "kind": "grammar",
+      "title": "三个并列主语 + even when 让步",
+      "body": "Shift work, late-night study, and travel across time zones 是三个并列名词短语作主语。even when... 表示“即使…也…”，强调“总睡眠时长够，也可能因为节律被打乱而疲劳”。阅读时抓住“规律 > 总时长”的对比。",
+      "example": "Even when you sleep eight hours, an irregular schedule can leave you tired."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s22",
+      "kind": "writing",
+      "title": "help...adapt without turning A into B",
+      "body": "help the circadian rhythm (to) adapt 中 help 后接宾语 + 省略 to 的不定式；without + 动名词表示伴随的否定结果；turn A into B 表示“把 A 变成 B”。整句结构可以直接迁移到写作。",
+      "example": "Small habits help us improve without turning self-improvement into another source of stress."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "circadian rhythm",
+      "type": "collocation",
+      "pos": "n.",
+      "ipa": "/sɜːˈkeɪdiən ˈrɪðəm/",
+      "surfaceForms": ["circadian rhythm"],
+      "meaningInContext": "the roughly twenty-four-hour cycle inside the body that controls sleeping, waking, and alertness",
+      "zhHint": "昼夜节律",
+      "collocation": "disrupt / reset the circadian rhythm",
+      "example": "This circadian rhythm helps decide when we feel alert and when we feel sleepy.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "circadian 是形容词，意思是“约二十四小时周期的”；日常更常说 body clock。"
+    },
+    {
+      "id": "v02",
+      "term": "alert",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/əˈlɜːt/",
+      "surfaceForms": ["alert"],
+      "meaningInContext": "awake, mentally sharp, and ready to react",
+      "zhHint": "清醒的；警觉的",
+      "collocation": "stay / remain alert",
+      "example": "In the morning, daylight helps the brain reset the clock and supports a more alert state.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "alert 还可作名词“警报”和动词“提醒/使警觉”，如 alert sb. to sth.；名词形式是 alertness。"
+    },
+    {
+      "id": "v03",
+      "term": "signal",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈsɪɡnəl/",
+      "surfaceForms": ["signal", "signals"],
+      "meaningInContext": "information or an event that causes the body to respond",
+      "zhHint": "信号",
+      "collocation": "provide / send a signal",
+      "example": "Light is the strongest environmental signal.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "signal 也可作动词“示意、发信号”；注意与 sign（迹象/标志）、symbol（象征）区分。"
+    },
+    {
+      "id": "v04",
+      "term": "pressure",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈpreʃə(r)/",
+      "surfaceForms": ["pressure"],
+      "meaningInContext": "the growing drive to sleep that builds while you are awake",
+      "zhHint": "睡眠压力；想睡的驱动力",
+      "collocation": "sleep pressure / under pressure",
+      "example": "Sleep is also controlled by pressure that builds while we are awake.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "本文的 pressure 不是“心理压力”，而是睡眠科学里的“睡眠压力”（醒得越久，越想睡）。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "pressure vs stress",
+          "items": [
+            {
+              "term": "stress",
+              "pos": "n.",
+              "meaningEn": "mental or emotional strain caused by difficult situations",
+              "zhHint": "心理压力；紧张",
+              "note": "pressure 可指物理压力、外界施压或生理驱动力；stress 更偏心理紧张。本文是 sleep pressure，不能用 stress 替换。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "pressurize",
+              "pos": "v.",
+              "meaningEn": "to make someone feel forced to do something",
+              "zhHint": "对…施压"
+            },
+            {
+              "term": "pressing",
+              "pos": "adj.",
+              "meaningEn": "urgent and needing immediate attention",
+              "zhHint": "紧迫的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "under pressure",
+              "meaningEn": "in a stressful situation",
+              "zhHint": "在压力之下"
+            },
+            {
+              "term": "put pressure on sb.",
+              "meaningEn": "to try to force someone to do something",
+              "zhHint": "向某人施压"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "release",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/rɪˈliːs/",
+      "surfaceForms": ["release"],
+      "meaningInContext": "to let a substance out of a cell or gland into the body",
+      "zhHint": "释放",
+      "collocation": "release melatonin / release energy",
+      "example": "In the evening, darkness encourages the body to release melatonin.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "教材里写成 “to let a substance enter the body” 不准确；release 是“放出来”，不是“进到体内”。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "release vs relieve",
+          "items": [
+            {
+              "term": "relieve",
+              "pos": "v.",
+              "meaningEn": "to make pain, worry, or a problem less severe",
+              "zhHint": "缓解；减轻",
+              "note": "release 是“释放/放出来”；relieve 是“缓解/减轻”。拼写只差一点，意思完全不同。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "名词形式",
+          "items": [
+            {
+              "term": "release",
+              "pos": "n.",
+              "meaningEn": "the act of letting something out or making it available",
+              "zhHint": "释放；发行",
+              "note": "release 本身也可作名词，如 a press release（新闻稿）。"
+            },
+            {
+              "term": "relief",
+              "pos": "n.",
+              "meaningEn": "the feeling of comfort when pain or worry stops",
+              "zhHint": "宽慰；缓解",
+              "note": "relief 是 relieve 的名词，不是 release 的名词。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "release energy",
+              "meaningEn": "to let energy out",
+              "zhHint": "释放能量"
+            },
+            {
+              "term": "a press release",
+              "meaningEn": "an official statement given to newspapers",
+              "zhHint": "新闻稿"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "hormone",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈhɔːməʊn/",
+      "surfaceForms": ["hormone"],
+      "meaningInContext": "a chemical messenger produced in the body that controls or influences bodily functions",
+      "zhHint": "激素",
+      "collocation": "produce / release a hormone",
+      "example": "melatonin, a hormone that prepares us for sleep.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "melatonin（褪黑素）和 adenosine（腺苷）都是本文出现的身体化学物质，认识即可，不必会拼写。"
+    },
+    {
+      "id": "v07",
+      "term": "delay",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/dɪˈleɪ/",
+      "surfaceForms": ["delay"],
+      "meaningInContext": "to make something happen later than expected",
+      "zhHint": "推迟；延迟",
+      "collocation": "delay the process / without delay",
+      "example": "Bright screens and strong indoor lights can delay this process.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "postpone 多是主动改期；delay 常指延误或推迟。delay 后接动词时用动名词：delay doing sth.。"
+    },
+    {
+      "id": "v08",
+      "term": "reset",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˌriːˈset/",
+      "surfaceForms": ["reset"],
+      "meaningInContext": "to set the body clock back to its correct starting point",
+      "zhHint": "重置；重新设定",
+      "collocation": "reset the clock / reset to default",
+      "example": "daylight helps the brain reset the clock",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "restore 是“恢复到原来的状态”；reset 是“重新设定到起点”，本文指把生物钟调回正确相位。"
+    },
+    {
+      "id": "v09",
+      "term": "predictable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/prɪˈdɪktəbl/",
+      "surfaceForms": ["predictable"],
+      "meaningInContext": "expected because it follows a regular pattern",
+      "zhHint": "可预测的",
+      "collocation": "a predictable pattern / result",
+      "example": "Going to bed and waking up at similar times gives the body predictable signals.",
+      "sentenceId": "s13",
+      "isCore": true,
+      "note": "词形链：predict (v.) → prediction (n.) → predictable (adj.) → unpredictable (adj.)。"
+    },
+    {
+      "id": "v10",
+      "term": "disturb",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/dɪˈstɜːb/",
+      "surfaceForms": ["disturb"],
+      "meaningInContext": "to interrupt or upset a normal process",
+      "zhHint": "扰乱；打断",
+      "collocation": "disturb the rhythm / disturb the peace",
+      "example": "Shift work, late-night study, and travel across time zones can disturb the rhythm.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "disturbance (n.) 干扰；disturbed (adj.) 受困扰的；disturbing (adj.) 令人不安的。interrupt 偏“打断”，disrupt 更正式，常搭配 rhythm/order。"
+    },
+    {
+      "id": "v11",
+      "term": "sufficient",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/səˈfɪʃnt/",
+      "surfaceForms": ["sufficient"],
+      "meaningInContext": "enough for a particular purpose",
+      "zhHint": "足够的；充足的",
+      "collocation": "sufficient evidence / sufficient time",
+      "example": "even when the total number of sleeping hours seems sufficient.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "比 enough 正式；强调“够用”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "insufficient",
+              "pos": "adj.",
+              "meaningEn": "not enough for a particular purpose",
+              "zhHint": "不足的"
+            },
+            {
+              "term": "sufficiency",
+              "pos": "n.",
+              "meaningEn": "the state of being enough",
+              "zhHint": "充足"
+            },
+            {
+              "term": "sufficiently",
+              "pos": "adv.",
+              "meaningEn": "to a degree that is enough",
+              "zhHint": "足够地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义辨析",
+          "items": [
+            {
+              "term": "adequate",
+              "pos": "adj.",
+              "meaningEn": "enough in quantity or quality for a particular purpose",
+              "zhHint": "足够的；合格的",
+              "note": "adequate 强调“达到最低要求”；sufficient 更正式，强调“够用”；enough 最口语。"
+            },
+            {
+              "term": "enough",
+              "pos": "adj./adv.",
+              "meaningEn": "as much as is needed",
+              "zhHint": "足够的（地）",
+              "note": "enough 最常用；sufficient 常见于学术和正式文体。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "consistent",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/kənˈsɪstənt/",
+      "surfaceForms": ["consistent"],
+      "meaningInContext": "regular and staying the same over time",
+      "zhHint": "一致的；稳定的",
+      "collocation": "consistent with / a consistent pattern",
+      "example": "enough consistent information",
+      "sentenceId": "s18",
+      "isCore": true,
+      "note": "本文强调“稳定的、前后一致的”，不是“坚持不懈的”。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "consistent vs constant",
+          "items": [
+            {
+              "term": "constant",
+              "pos": "adj.",
+              "meaningEn": "happening all the time or staying the same",
+              "zhHint": "持续不断的；恒定的",
+              "note": "constant 强调“不间断”；consistent 强调“前后一致、稳定”。a constant noise 是持续不断的噪音；a consistent result 是稳定的结果。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "consistency",
+              "pos": "n.",
+              "meaningEn": "the quality of staying the same or behaving in the same way",
+              "zhHint": "一致性；稳定性"
+            },
+            {
+              "term": "consistently",
+              "pos": "adv.",
+              "meaningEn": "in a way that does not change",
+              "zhHint": "一贯地"
+            },
+            {
+              "term": "inconsistent",
+              "pos": "adj.",
+              "meaningEn": "changing or not matching",
+              "zhHint": "不一致的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be consistent with",
+              "meaningEn": "to match or agree with something",
+              "zhHint": "与…一致"
+            },
+            {
+              "term": "consistent quality",
+              "meaningEn": "quality that stays at the same level",
+              "zhHint": "稳定的质量"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "exhausting",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ɪɡˈzɔːstɪŋ/",
+      "surfaceForms": ["exhausting"],
+      "meaningInContext": "making you feel extremely tired",
+      "zhHint": "令人疲惫的",
+      "collocation": "an exhausting week / emotionally exhausting",
+      "example": "A student may sleep later after an exhausting week.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "exhausting 修饰事物（事让人累）；exhausted 修饰人（人感到累）。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "exhausted",
+              "pos": "adj.",
+              "meaningEn": "feeling extremely tired",
+              "zhHint": "筋疲力尽的",
+              "note": "人感到累用 exhausted：I was exhausted. 事令人累用 exhausting：an exhausting week."
+            },
+            {
+              "term": "exhaustion",
+              "pos": "n.",
+              "meaningEn": "extreme tiredness",
+              "zhHint": "极度疲劳"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "易混词",
+          "items": [
+            {
+              "term": "exhaustive",
+              "pos": "adj.",
+              "meaningEn": "complete and thorough, covering everything",
+              "zhHint": "详尽的；彻底的",
+              "note": "exhaustive = 详尽的，不是“令人疲惫的”。an exhaustive review 是“详尽的综述”。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "an exhausting week",
+              "meaningEn": "a week that leaves you extremely tired",
+              "zhHint": "令人疲惫的一周"
+            },
+            {
+              "term": "emotionally exhausting",
+              "meaningEn": "making you very tired emotionally",
+              "zhHint": "令人心力交瘁的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "shift",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ʃɪft/",
+      "surfaceForms": ["shift"],
+      "meaningInContext": "a change in position or timing; here, a large difference in sleep timing",
+      "zhHint": "变化；时间落差",
+      "collocation": "a shift in / shift work",
+      "example": "a very large shift between weekdays and weekends",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "这里不是“轮班”，而是“变化、落差”；shift work 才是“轮班工作”。"
+    },
+    {
+      "id": "v15",
+      "term": "adapt",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/əˈdæpt/",
+      "surfaceForms": ["adapt"],
+      "meaningInContext": "to change in order to suit new conditions",
+      "zhHint": "适应",
+      "collocation": "adapt to / adapt sth. for",
+      "example": "These small signals help the circadian rhythm adapt.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "adapt to 后面接环境/条件；adapt sth. for 表示“为…改编”。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "adapt vs adopt",
+          "items": [
+            {
+              "term": "adopt",
+              "pos": "v.",
+              "meaningEn": "to take something as your own; to take a child into your family",
+              "zhHint": "采纳；收养",
+              "note": "adapt 是适应/改编；adopt 是采纳/收养。六级阅读常把两者放在一起设干扰。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "adaptation",
+              "pos": "n.",
+              "meaningEn": "the process of changing to suit a new situation",
+              "zhHint": "适应；改编"
+            },
+            {
+              "term": "adaptable",
+              "pos": "adj.",
+              "meaningEn": "able to change to suit new conditions",
+              "zhHint": "适应性强的"
+            },
+            {
+              "term": "adaptive",
+              "pos": "adj.",
+              "meaningEn": "relating to adaptation",
+              "zhHint": "适应性的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "adapt to a new environment",
+              "meaningEn": "to become used to a new place or situation",
+              "zhHint": "适应新环境"
+            },
+            {
+              "term": "be well adapted to",
+              "meaningEn": "to be well suited to a particular situation",
+              "zhHint": "很好地适应"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v16",
+      "term": "matter",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈmætə(r)/",
+      "surfaceForms": ["matter"],
+      "meaningInContext": "to be important or have an effect",
+      "zhHint": "要紧；有影响",
+      "collocation": "matter as much as / a matter of time",
+      "example": "A regular schedule can therefore matter as much as one unusually long night of sleep.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "这里是动词“要紧”，不是名词“物质/事情”。matter as much as = 和…同样重要；count 也可表示“要紧”。"
+    },
+    {
+      "id": "v17",
+      "term": "break down",
+      "type": "phrasal_verb",
+      "pos": "phr. v.",
+      "ipa": "/ˌbreɪk ˈdaʊn/",
+      "surfaceForms": ["breaks down", "break down"],
+      "meaningInContext": "to separate into smaller parts through a natural or chemical process",
+      "zhHint": "分解",
+      "collocation": "break down adenosine / break down food",
+      "example": "During sleep, the body breaks down adenosine.",
+      "sentenceId": "s7",
+      "isCore": true,
+      "note": "break down 还可表示“出故障”和“情绪崩溃”；breakdown 是名词。",
+      "expansionGroups": [
+        {
+          "kind": "contrast",
+          "title": "break 短语辨析",
+          "items": [
+            {
+              "term": "break out",
+              "meaningEn": "to start suddenly (war, fire, disease)",
+              "zhHint": "爆发"
+            },
+            {
+              "term": "break up",
+              "meaningEn": "to end a relationship or split into smaller parts",
+              "zhHint": "分手；解散"
+            },
+            {
+              "term": "break off",
+              "meaningEn": "to stop suddenly or separate by breaking",
+              "zhHint": "中断；折断"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "名词形式",
+          "items": [
+            {
+              "term": "breakdown",
+              "pos": "n.",
+              "meaningEn": "a mechanical failure or a collapse",
+              "zhHint": "故障；崩溃",
+              "note": "breakdown 连写是名词；break down 分开写是动词短语。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v18",
+      "term": "caffeine",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈkæfiːn/",
+      "surfaceForms": ["caffeine"],
+      "meaningInContext": "a stimulating substance found in coffee, tea, and some soft drinks",
+      "zhHint": "咖啡因",
+      "collocation": "caffeine intake / cut down on caffeine",
+      "example": "less caffeine late in the day",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "caffeine 是名词，不可数；caffeinated 含咖啡因的，decaffeinated 脱咖啡因的。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "睡眠与提神物质",
+          "items": [
+            {
+              "term": "stimulant",
+              "pos": "n.",
+              "meaningEn": "a substance that makes you feel more awake",
+              "zhHint": "兴奋剂"
+            },
+            {
+              "term": "nicotine",
+              "pos": "n.",
+              "meaningEn": "a stimulating substance found in tobacco",
+              "zhHint": "尼古丁"
+            },
+            {
+              "term": "alcohol",
+              "pos": "n.",
+              "meaningEn": "a drink that can disturb sleep quality",
+              "zhHint": "酒精"
+            },
+            {
+              "term": "addiction",
+              "pos": "n.",
+              "meaningEn": "the inability to stop using something",
+              "zhHint": "成瘾"
+            },
+            {
+              "term": "jet lag",
+              "pos": "n.",
+              "meaningEn": "tiredness caused by travelling across time zones",
+              "zhHint": "时差反应"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "caffeinated",
+              "pos": "adj.",
+              "meaningEn": "containing caffeine",
+              "zhHint": "含咖啡因的"
+            },
+            {
+              "term": "decaffeinated",
+              "pos": "adj.",
+              "meaningEn": "with caffeine removed",
+              "zhHint": "脱咖啡因的"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Circadian rhythm is controlled only by light.",
+        "answer": false,
+        "evidenceSentenceId": "s3",
+        "explanation": "原文列举了 light, darkness, meals, exercise, and daily habits；光只是“最强的信号”（s8），不是唯一控制因素。"
+      },
+      {
+        "id": "tf2",
+        "statement": "Adenosine builds up during the day and makes rest more attractive by evening.",
+        "answer": true,
+        "evidenceSentenceId": "s5",
+        "explanation": "s5 说 adenosine gradually increases in the brain during the day；s6 接着说 growing pressure makes rest more attractive。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Bright screens in the evening help melatonin be released earlier.",
+        "answer": false,
+        "evidenceSentenceId": "s10",
+        "explanation": "原文说 bright screens and strong indoor lights can delay this process，是延迟释放，不是提前。"
+      },
+      {
+        "id": "tf4",
+        "statement": "You can feel tired even if the total number of sleeping hours is the same, when you sleep at different times.",
+        "answer": true,
+        "evidenceSentenceId": "s14",
+        "explanation": "原文说 shift work、late-night study、travel across time zones 会 disturb the rhythm，即使 total number of sleeping hours seems sufficient，也会 create tiredness。"
+      },
+      {
+        "id": "tf5",
+        "statement": "One unusually long night of sleep is more important than a regular schedule.",
+        "answer": false,
+        "evidenceSentenceId": "s12",
+        "explanation": "原文说 a regular schedule can matter as much as one unusually long night of sleep，是“同样重要”，不是“一夜长睡更重要”。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "The body's internal clock follows a roughly 24-hour cycle called the ______ rhythm.",
+        "answer": "circadian",
+        "acceptedAnswers": ["circadian"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s2",
+        "explanation": "circadian 表示“约二十四小时周期的”，circadian rhythm 是固定搭配。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "During sleep, the body ______ down adenosine, so sleep pressure falls.",
+        "answer": "breaks",
+        "acceptedAnswers": ["breaks"],
+        "wordId": "v17",
+        "evidenceSentenceId": "s7",
+        "explanation": "break down 是动词短语；主语 the body 是第三人称单数，所以用 breaks。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Bright screens and strong indoor lights can ______ the release of melatonin.",
+        "answer": "delay",
+        "acceptedAnswers": ["delay"],
+        "wordId": "v07",
+        "evidenceSentenceId": "s10",
+        "explanation": "delay = make something happen later；这里指屏幕光让褪黑素释放得更晚。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "Going to bed at similar times gives the body ______ signals.",
+        "answer": "predictable",
+        "acceptedAnswers": ["predictable"],
+        "wordId": "v09",
+        "evidenceSentenceId": "s13",
+        "explanation": "predictable = expected because it follows a regular pattern；可预测的信号让身体知道什么时候该睡。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "A very large ______ between weekday and weekend sleep can act like jet lag.",
+        "answer": "shift",
+        "acceptedAnswers": ["shift"],
+        "wordId": "v14",
+        "evidenceSentenceId": "s20",
+        "explanation": "a large shift = a big difference in timing；这里不是“轮班”，轮班是 shift work。"
+      }
+    ],
+    "wordBank": [
+      "circadian",
+      "breaks",
+      "delay",
+      "predictable",
+      "shift",
+      "reset",
+      "alert",
+      "consistent",
+      "release",
+      "disturb"
+    ]
+  }
+}

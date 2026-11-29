@@ -1,0 +1,527 @@
+{
+  "id": "kp04-origin",
+  "category": "时间与起源",
+  "title": "必考点 04｜「起源于 / 可以追溯到 / 始建于」",
+  "pattern": "originated in / can be traced back (to) / was first built in / began",
+  "image": "/translations/kp04-00.png",
+  "rule": "三个中文说法对应三套英文：① 起源于 → originate in / begin in（主语是事物本身，主动过去式）；② 历史可以追溯到 → can be traced back (to) / date back to（主语常是 history / customs，必须用被动）；③ 始建于 → was first built in / was constructed in（过去某一时点，用一般过去时被动）。朝代译 the Zhou Dynasty / the Sui Dynasty，世纪译 the third century BC。",
+  "pitfalls": [
+    "trace back 用被动：The history ... can be traced back，不写 can trace back",
+    "课件写法 can be traced back thousands of years：back 后直接接时间段，不再加 to",
+    "「始建于」用一般过去时被动，不用现在完成时",
+    "BC 放在世纪之后：the third century BC",
+    "朝代名前加 the、首字母大写"
+  ],
+  "examples": [
+    {
+      "id": "kp04-e01",
+      "title": null,
+      "sourceZh": "农历起源于中国，其历史可以追溯到数千年前。",
+      "image": "/translations/kp04-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e01-s1",
+          "zh": "农历起源于中国，其历史可以追溯到数千年前。",
+          "reference": "The lunar calendar originated in China and can be traced back thousands of years.",
+          "focus": "originated in + can be traced back（被动）并列",
+          "note": "两个分句共用一个主语转换：前句主动过去式，后句「其历史」作主语用被动。注意 back 后直接接 thousands of years。",
+          "wordCards": [
+            {
+              "term": "lunar",
+              "pos": "adj.",
+              "meaningInContext": "relating to the moon",
+              "zhHint": "农历的；月亮的",
+              "collocation": "the lunar calendar / lunar New Year",
+              "note": "农历固定译法 the lunar calendar。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "lunaring",
+                "lunared",
+                "lunars",
+                "lunar"
+              ]
+            },
+            {
+              "term": "calendar",
+              "pos": "n.",
+              "meaningInContext": "a system for dividing and naming the days of a year",
+              "zhHint": "历法；日历",
+              "collocation": "the lunar calendar / the solar calendar",
+              "note": "与 solar calendar（阳历）相对。",
+              "surfaceForms": [
+                "calendaring",
+                "calendared",
+                "calendars",
+                "calendar"
+              ]
+            },
+            {
+              "term": "originate",
+              "pos": "v.",
+              "meaningInContext": "to have its beginning in a place or time",
+              "zhHint": "起源于",
+              "collocation": "originate in China / originate from",
+              "note": "主语是事物本身，用主动过去式 originated in。",
+              "surfaceForms": [
+                "originating",
+                "originates",
+                "originated",
+                "originate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "date back to",
+                      "pos": "phr.",
+                      "meaningEn": "to have existed since",
+                      "zhHint": "追溯到"
+                    },
+                    {
+                      "term": "begin in",
+                      "pos": "phr.",
+                      "meaningEn": "to start in a place",
+                      "zhHint": "始于"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "trace",
+              "pos": "v.",
+              "meaningInContext": "to follow the origin or development of something",
+              "zhHint": "追溯",
+              "collocation": "can be traced back / trace back to",
+              "note": "「历史可以追溯到」必须用被动 can be traced back。",
+              "surfaceForms": [
+                "tracing",
+                "traces",
+                "traced",
+                "trace"
+              ]
+            },
+            {
+              "term": "thousand",
+              "pos": "num.",
+              "meaningInContext": "the number 1,000",
+              "zhHint": "千",
+              "collocation": "thousands of years / two thousand years",
+              "note": "概数用 thousands of，具体数字不加 s。",
+              "surfaceForms": [
+                "thousanding",
+                "thousanded",
+                "thousands",
+                "thousand"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp04-e02",
+      "title": null,
+      "sourceZh": "太极拳起源于中国，最初是一种武术。",
+      "image": "/translations/kp04-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e02-s1",
+          "zh": "太极拳起源于中国，最初是一种武术。",
+          "reference": "Tai Chi originated in China and was originally practiced as a martial art.",
+          "focus": "originated in + was originally practiced as",
+          "note": "「最初是一种武术」不说 was a martial art，而用 be practiced as 表「最初被当作……来练」。",
+          "wordCards": [
+            {
+              "term": "originate",
+              "pos": "v.",
+              "meaningInContext": "to have its beginning in a place or time",
+              "zhHint": "起源于",
+              "collocation": "originate in China / originate from",
+              "note": "主语是事物本身，用主动过去式 originated in。",
+              "surfaceForms": [
+                "originating",
+                "originates",
+                "originated",
+                "originate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "date back to",
+                      "pos": "phr.",
+                      "meaningEn": "to have existed since",
+                      "zhHint": "追溯到"
+                    },
+                    {
+                      "term": "begin in",
+                      "pos": "phr.",
+                      "meaningEn": "to start in a place",
+                      "zhHint": "始于"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "originally",
+              "pos": "adv.",
+              "meaningInContext": "at first; in the beginning",
+              "zhHint": "最初；原本",
+              "collocation": "was originally practiced as",
+              "note": "修饰过去分词，说明最初用途。",
+              "surfaceForms": [
+                "originallying",
+                "originallies",
+                "originallyed",
+                "originally"
+              ]
+            },
+            {
+              "term": "practice",
+              "pos": "v.",
+              "meaningInContext": "to do something regularly or as a skill",
+              "zhHint": "练习；从事",
+              "collocation": "be practiced as a martial art",
+              "note": "「最初是一种武术」用被动 was originally practiced as。",
+              "surfaceForms": [
+                "practicing",
+                "practiced",
+                "practices",
+                "practice"
+              ]
+            },
+            {
+              "term": "martial",
+              "pos": "adj.",
+              "meaningInContext": "connected with fighting or war",
+              "zhHint": "武术的；军事的",
+              "collocation": "a martial art / martial arts",
+              "note": " martial art 是固定搭配。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "martialing",
+                "martialed",
+                "martials",
+                "martial"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp04-e03",
+      "title": null,
+      "sourceZh": "中国戏曲的历史可以追溯到数百年前。",
+      "image": "/translations/kp04-03.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e03-s1",
+          "zh": "中国戏曲的历史可以追溯到数百年前。",
+          "reference": "The history of Chinese opera can be traced back hundreds of years.",
+          "focus": "The history of ... can be traced back + 时间段",
+          "note": "主语是 The history，不是「中国戏曲」本身；课件把 back hundreds of years 用红笔圈出，提醒时间段直接跟在 back 后。",
+          "wordCards": [
+            {
+              "term": "history",
+              "pos": "n.",
+              "meaningInContext": "all the events of the past",
+              "zhHint": "历史",
+              "collocation": "the history of Chinese opera / a history of 1,400 years",
+              "note": "作「追溯」主语时谓语用被动。",
+              "surfaceForms": [
+                "historying",
+                "histories",
+                "historyed",
+                "history"
+              ]
+            },
+            {
+              "term": "opera",
+              "pos": "n.",
+              "meaningInContext": "a play in which the words are sung",
+              "zhHint": "戏曲；歌剧",
+              "collocation": "Chinese opera / Beijing opera",
+              "note": "中国戏曲固定译法 Chinese opera。",
+              "surfaceForms": [
+                "operaing",
+                "operaed",
+                "operas",
+                "opera"
+              ]
+            },
+            {
+              "term": "trace",
+              "pos": "v.",
+              "meaningInContext": "to follow the origin or development of something",
+              "zhHint": "追溯",
+              "collocation": "can be traced back / trace back to",
+              "note": "「历史可以追溯到」必须用被动 can be traced back。",
+              "surfaceForms": [
+                "tracing",
+                "traces",
+                "traced",
+                "trace"
+              ]
+            },
+            {
+              "term": "hundred",
+              "pos": "num.",
+              "meaningInContext": "the number 100",
+              "zhHint": "百",
+              "collocation": "hundreds of years / three hundred years",
+              "note": "概数 hundreds of。",
+              "surfaceForms": [
+                "hundreding",
+                "hundreded",
+                "hundreds",
+                "hundred"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp04-e04",
+      "title": null,
+      "sourceZh": "中国传统婚礼习俗可以追溯到周代。",
+      "image": "/translations/kp04-03.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e04-s1",
+          "zh": "中国传统婚礼习俗可以追溯到周代。",
+          "reference": "Traditional Chinese wedding customs can be traced back to the Zhou Dynasty.",
+          "focus": "can be traced back to + 具体朝代",
+          "note": "课件截图只给了中文（下半页被裁），译文为补全。接具体时间点时用 to：back to the Zhou Dynasty。",
+          "wordCards": [
+            {
+              "term": "traditional",
+              "pos": "adj.",
+              "meaningInContext": "following customs passed down over time",
+              "zhHint": "传统的",
+              "collocation": "traditional Chinese culture / traditional customs",
+              "note": "形容词顺序：traditional 在 Chinese 前。",
+              "surfaceForms": [
+                "traditionaling",
+                "traditionaled",
+                "traditionals",
+                "traditional"
+              ]
+            },
+            {
+              "term": "wedding",
+              "pos": "n./adj.",
+              "meaningInContext": "a marriage ceremony",
+              "zhHint": "婚礼的",
+              "collocation": "wedding customs / a wedding ceremony",
+              "note": "作定语修饰 customs。",
+              "surfaceForms": [
+                "weddinging",
+                "weddinged",
+                "weddings",
+                "wedding"
+              ]
+            },
+            {
+              "term": "custom",
+              "pos": "n.",
+              "meaningInContext": "a traditional way of behaving",
+              "zhHint": "习俗",
+              "collocation": "an important custom / wedding customs",
+              "note": "「重要习俗」把 part 换成 custom。",
+              "surfaceForms": [
+                "customing",
+                "customed",
+                "customs",
+                "custom"
+              ]
+            },
+            {
+              "term": "trace",
+              "pos": "v.",
+              "meaningInContext": "to follow the origin or development of something",
+              "zhHint": "追溯",
+              "collocation": "can be traced back / trace back to",
+              "note": "「历史可以追溯到」必须用被动 can be traced back。",
+              "surfaceForms": [
+                "tracing",
+                "traces",
+                "traced",
+                "trace"
+              ]
+            },
+            {
+              "term": "dynasty",
+              "pos": "n.",
+              "meaningInContext": "a line of rulers from the same family",
+              "zhHint": "朝代；王朝",
+              "collocation": "the Ming Dynasty / the Sui Dynasty",
+              "note": "朝代名前加 the、首字母大写。",
+              "surfaceForms": [
+                "dynasty",
+                "dynasties"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp04-e05",
+      "title": null,
+      "sourceZh": "都江堰始建于公元前 3 世纪。",
+      "image": "/translations/kp04-04.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e05-s1",
+          "zh": "都江堰始建于公元前 3 世纪。",
+          "reference": "Dujiangyan was first built in the third century BC.",
+          "focus": "was first built in + 时间",
+          "note": "「始建于」= was first built in，first 是副词修饰过去分词；BC 放最后。",
+          "wordCards": [
+            {
+              "term": "build",
+              "pos": "v.",
+              "meaningInContext": "to construct something",
+              "zhHint": "建造",
+              "collocation": "was first built in / be built of",
+              "note": "「始建于」用一般过去时被动 was first built in。",
+              "surfaceForms": [
+                "building",
+                "builded",
+                "builds",
+                "built",
+                "build"
+              ]
+            },
+            {
+              "term": "century",
+              "pos": "n.",
+              "meaningInContext": "a period of 100 years",
+              "zhHint": "世纪",
+              "collocation": "the third century BC / the 21st century",
+              "note": "BC 放在世纪之后。",
+              "surfaceForms": [
+                "centurying",
+                "centuryed",
+                "centuries",
+                "century"
+              ]
+            },
+            {
+              "term": "first",
+              "pos": "adv./adj.",
+              "meaningInContext": "before anything else",
+              "zhHint": "最初；第一",
+              "collocation": "was first built / first of all",
+              "note": "first built = 始建，副词修饰过去分词。",
+              "surfaceForms": [
+                "firsting",
+                "firsted",
+                "firsts",
+                "first"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp04-e06",
+      "title": null,
+      "sourceZh": "赵州桥始建于隋代，距今已有 1400 多年的历史。",
+      "image": "/translations/kp04-04.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp04-e06-s1",
+          "zh": "赵州桥始建于隋代，距今已有 1400 多年的历史。",
+          "reference": "Zhaozhou Bridge was first built in the Sui Dynasty and has a history of more than 1,400 years.",
+          "focus": "一般过去时被动 + and has a history of ...",
+          "note": "课件只给了中文，译文为补全。前半句「始建于」用过去时，后半句「距今已有」用现在时 has a history of，时态不必强行统一。",
+          "wordCards": [
+            {
+              "term": "build",
+              "pos": "v.",
+              "meaningInContext": "to construct something",
+              "zhHint": "建造",
+              "collocation": "was first built in / be built of",
+              "note": "「始建于」用一般过去时被动 was first built in。",
+              "surfaceForms": [
+                "building",
+                "builded",
+                "builds",
+                "built",
+                "build"
+              ]
+            },
+            {
+              "term": "dynasty",
+              "pos": "n.",
+              "meaningInContext": "a line of rulers from the same family",
+              "zhHint": "朝代；王朝",
+              "collocation": "the Ming Dynasty / the Sui Dynasty",
+              "note": "朝代名前加 the、首字母大写。",
+              "surfaceForms": [
+                "dynasty",
+                "dynasties"
+              ]
+            },
+            {
+              "term": "history",
+              "pos": "n.",
+              "meaningInContext": "all the events of the past",
+              "zhHint": "历史",
+              "collocation": "the history of Chinese opera / a history of 1,400 years",
+              "note": "作「追溯」主语时谓语用被动。",
+              "surfaceForms": [
+                "historying",
+                "histories",
+                "historyed",
+                "history"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+@media print {
+  :root {
+    --text: #111111;
+    --text-2: #333333;
+    --muted: #555555;
+    --line: #dddddd;
+    --line-strong: #cccccc;
+    --bg: #ffffff;
+    --surface: #ffffff;
+  }
+
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    font-size: 10.5pt;
+  }
+
+  body::before,
+  body::after,
+  .topbar,
+  .no-print,
+  .notes-lane,
+  .reader-head .head-actions,
+  .reader-tabs,
+  .page-transition-enter-active,
+  .page-transition-leave-active {
+    display: none !important;
+  }
+
+  .page {
+    width: 100%;
+    padding: 0;
+  }
+
+  .reader-grid {
+    display: block !important;
+  }
+
+  .article-flow {
+    max-width: none !important;
+    font-size: 11pt !important;
+    line-height: 1.7 !important;
+    color: #111111 !important;
+  }
+
+  .sentence,
+  .vocab-hit {
+    color: #111111 !important;
+    background: transparent !important;
+    text-decoration: none !important;
+  }
+
+  .card,
+  .note-card,
+  .word-card,
+  .inline-translation {
+    background: #ffffff !important;
+    border-color: #dddddd !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .inline-text {
+    color: #333333 !important;
+  }
+
+  .vocab-table th,
+  .vocab-table td {
+    border-color: #dddddd !important;
+    color: #111111 !important;
+  }
+
+  .vocab-table th {
+    background: #f4f4f4 !important;
+  }
+
+  .answer-feedback,
+  .score-panel,
+  .review-actions {
+    display: none !important;
+  }
+
+  a[href]::after {
+    content: "";
+  }
+}

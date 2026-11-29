@@ -1,0 +1,629 @@
+{
+  "id": "kp06-known-as",
+  "category": "评价与称谓",
+  "title": "必考点 06｜「被誉为 / 被称为 / 以……闻名」",
+  "pattern": "be known as + 称号 / be famous for + 出名的原因",
+  "image": "/translations/kp06-00.png",
+  "rule": "口诀：as 后面是「身份 / 称号」，for 后面是「原因 / 特色」。be known as the Father of Hybrid Rice（称号）；be famous for its oddly shaped pine trees（原因）。「被誉为」也可用 be regarded as / be honoured as，但六级最稳是 be known as。称号里的实词首字母大写：the Roof of the World / the Kite Capital of the World。",
+  "pitfalls": [
+    "as 与 for 不能互换：is known as the Kite Capital ✓ / is famous as its rocks ✗",
+    "「被誉为」是被动，别写主动 people praise ... as",
+    "称号实词首字母大写：the Father of Hybrid Rice",
+    "「以……闻名」介词用 for，不用 with / by"
+  ],
+  "examples": [
+    {
+      "id": "kp06-e01",
+      "title": null,
+      "sourceZh": "袁隆平被誉为「杂交水稻之父」。",
+      "image": "/translations/kp06-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e01-s1",
+          "zh": "袁隆平被誉为「杂交水稻之父」。",
+          "reference": "Yuan Longping is known as the Father of Hybrid Rice.",
+          "focus": "be known as + 称号",
+          "note": "课件高亮了 is known as；称号中实词大写。",
+          "wordCards": [
+            {
+              "term": "know",
+              "pos": "v.",
+              "meaningInContext": "to have information or be familiar with",
+              "zhHint": "知道；熟知",
+              "collocation": "be known as / be known for",
+              "note": "be known as + 称号，be known for + 原因。",
+              "surfaceForms": [
+                "knowing",
+                "knowed",
+                "knows",
+                "known",
+                "knew",
+                "know"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "contrast",
+                  "title": "结构辨析",
+                  "items": [
+                    {
+                      "term": "be known as",
+                      "pos": "phr.",
+                      "meaningEn": "to have a particular name or title",
+                      "zhHint": "被称为 / 誉为"
+                    },
+                    {
+                      "term": "be famous for",
+                      "pos": "phr.",
+                      "meaningEn": "to be well known because of something",
+                      "zhHint": "以……闻名"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "hybrid",
+              "pos": "adj./n.",
+              "meaningInContext": "produced by crossing two different varieties",
+              "zhHint": "杂交的",
+              "collocation": "hybrid rice / the Father of Hybrid Rice",
+              "note": "专有称号中实词首字母大写。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "hybriding",
+                "hybrided",
+                "hybrids",
+                "hybrid"
+              ]
+            },
+            {
+              "term": "rice",
+              "pos": "n.",
+              "meaningInContext": "a common grain used as food",
+              "zhHint": "水稻；大米",
+              "collocation": "hybrid rice / rice production",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "ricing",
+                "riced",
+                "rices",
+                "rice"
+              ]
+            },
+            {
+              "term": "father",
+              "pos": "n.",
+              "meaningInContext": "a man who begins or invents something",
+              "zhHint": "之父；奠基者",
+              "collocation": "the Father of Hybrid Rice",
+              "note": "引申义「创始人」，称号大写。",
+              "surfaceForms": [
+                "fathering",
+                "fathered",
+                "fathers",
+                "father"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e02",
+      "title": null,
+      "sourceZh": "青藏高原被誉为「世界屋脊」。",
+      "image": "/translations/kp06-01.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e02-s1",
+          "zh": "青藏高原被誉为「世界屋脊」。",
+          "reference": "The Qinghai-Tibet Plateau is known as the Roof of the World.",
+          "focus": "be known as + 别称",
+          "note": "截图被剪贴板提示遮挡，按课件上下文补全为 the Roof of the World。",
+          "wordCards": [
+            {
+              "term": "plateau",
+              "pos": "n.",
+              "meaningInContext": "a large flat area of high land",
+              "zhHint": "高原",
+              "collocation": "the Qinghai-Tibet Plateau",
+              "note": "专有地名大写。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "plateauing",
+                "plateaued",
+                "plateaus",
+                "plateau"
+              ]
+            },
+            {
+              "term": "roof",
+              "pos": "n.",
+              "meaningInContext": "the top covering of a building",
+              "zhHint": "屋顶",
+              "collocation": "the Roof of the World",
+              "note": "「世界屋脊」固定译法，实词大写。",
+              "surfaceForms": [
+                "roofing",
+                "roofed",
+                "roofs",
+                "roof"
+              ]
+            },
+            {
+              "term": "know",
+              "pos": "v.",
+              "meaningInContext": "to have information or be familiar with",
+              "zhHint": "知道；熟知",
+              "collocation": "be known as / be known for",
+              "note": "be known as + 称号，be known for + 原因。",
+              "surfaceForms": [
+                "knowing",
+                "knowed",
+                "knows",
+                "known",
+                "knew",
+                "know"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "contrast",
+                  "title": "结构辨析",
+                  "items": [
+                    {
+                      "term": "be known as",
+                      "pos": "phr.",
+                      "meaningEn": "to have a particular name or title",
+                      "zhHint": "被称为 / 誉为"
+                    },
+                    {
+                      "term": "be famous for",
+                      "pos": "phr.",
+                      "meaningEn": "to be well known because of something",
+                      "zhHint": "以……闻名"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e03",
+      "title": null,
+      "sourceZh": "延安被誉为「中国革命博物馆城」。",
+      "image": "/translations/kp06-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e03-s1",
+          "zh": "延安被誉为「中国革命博物馆城」。",
+          "reference": "Yan'an is known as a museum city of the Chinese revolution.",
+          "focus": "be known as + 描述性别称",
+          "note": "不是唯一专名，故用 a museum city of ...，不加 the。",
+          "wordCards": [
+            {
+              "term": "museum",
+              "pos": "n.",
+              "meaningInContext": "a building where historical or artistic objects are kept",
+              "zhHint": "博物馆",
+              "collocation": "more and more museums / museum exhibitions",
+              "note": "可数名词，越来越多人/馆都用复数。",
+              "surfaceForms": [
+                "museuming",
+                "museumed",
+                "museums",
+                "museum"
+              ]
+            },
+            {
+              "term": "revolution",
+              "pos": "n.",
+              "meaningInContext": "a major political or social change",
+              "zhHint": "革命",
+              "collocation": "the Chinese revolution",
+              "note": "此处作定语名词的补语。",
+              "surfaceForms": [
+                "revolutioning",
+                "revolutioned",
+                "revolutions",
+                "revolution"
+              ]
+            },
+            {
+              "term": "know",
+              "pos": "v.",
+              "meaningInContext": "to have information or be familiar with",
+              "zhHint": "知道；熟知",
+              "collocation": "be known as / be known for",
+              "note": "be known as + 称号，be known for + 原因。",
+              "surfaceForms": [
+                "knowing",
+                "knowed",
+                "knows",
+                "known",
+                "knew",
+                "know"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "contrast",
+                  "title": "结构辨析",
+                  "items": [
+                    {
+                      "term": "be known as",
+                      "pos": "phr.",
+                      "meaningEn": "to have a particular name or title",
+                      "zhHint": "被称为 / 誉为"
+                    },
+                    {
+                      "term": "be famous for",
+                      "pos": "phr.",
+                      "meaningEn": "to be well known because of something",
+                      "zhHint": "以……闻名"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e04",
+      "title": null,
+      "sourceZh": "潍坊被称为「世界风筝之都」。",
+      "image": "/translations/kp06-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e04-s1",
+          "zh": "潍坊被称为「世界风筝之都」。",
+          "reference": "Weifang is known as the Kite Capital of the World.",
+          "focus": "be known as + the ... Capital of the World",
+          "note": "「……之都」固定用 the ... Capital of the World。",
+          "wordCards": [
+            {
+              "term": "kite",
+              "pos": "n.",
+              "meaningInContext": "a light frame flown in the wind",
+              "zhHint": "风筝",
+              "collocation": "the Kite Capital of the World",
+              "note": "「世界风筝之都」固定译法。",
+              "surfaceForms": [
+                "kiting",
+                "kites",
+                "kited",
+                "kite"
+              ]
+            },
+            {
+              "term": "capital",
+              "pos": "n.",
+              "meaningInContext": "a city or place regarded as the centre of an activity",
+              "zhHint": "之都；首都",
+              "collocation": "the Kite Capital / the capital city",
+              "note": "易混：也有「资本」「大写字母」义。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "capitaling",
+                "capitaled",
+                "capitals",
+                "capital"
+              ]
+            },
+            {
+              "term": "know",
+              "pos": "v.",
+              "meaningInContext": "to have information or be familiar with",
+              "zhHint": "知道；熟知",
+              "collocation": "be known as / be known for",
+              "note": "be known as + 称号，be known for + 原因。",
+              "surfaceForms": [
+                "knowing",
+                "knowed",
+                "knows",
+                "known",
+                "knew",
+                "know"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "contrast",
+                  "title": "结构辨析",
+                  "items": [
+                    {
+                      "term": "be known as",
+                      "pos": "phr.",
+                      "meaningEn": "to have a particular name or title",
+                      "zhHint": "被称为 / 誉为"
+                    },
+                    {
+                      "term": "be famous for",
+                      "pos": "phr.",
+                      "meaningEn": "to be well known because of something",
+                      "zhHint": "以……闻名"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e05",
+      "title": null,
+      "sourceZh": "太湖以形态各异的太湖石而闻名。",
+      "image": "/translations/kp06-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e05-s1",
+          "zh": "太湖以形态各异的太湖石而闻名。",
+          "reference": "Taihu Lake is famous for its uniquely shaped Taihu rocks.",
+          "focus": "be famous for + 特色（名词短语）",
+          "note": "对比上一组：这里 for 后是「出名的原因」，不是称号。",
+          "wordCards": [
+            {
+              "term": "famous",
+              "pos": "adj.",
+              "meaningInContext": "known about by many people",
+              "zhHint": "著名的",
+              "collocation": "be famous for / a famous writer",
+              "note": "for 后接出名的原因。",
+              "surfaceForms": [
+                "famousing",
+                "famouses",
+                "famoused",
+                "famous"
+              ]
+            },
+            {
+              "term": "uniquely",
+              "pos": "adv.",
+              "meaningInContext": "in a way that is unlike anything else",
+              "zhHint": "独特地",
+              "collocation": "uniquely shaped rocks",
+              "note": "修饰过去分词 shaped。",
+              "surfaceForms": [
+                "uniquelying",
+                "uniquelies",
+                "uniquelyed",
+                "uniquely"
+              ]
+            },
+            {
+              "term": "shape",
+              "pos": "v./n.",
+              "meaningInContext": "to give a particular form; the form itself",
+              "zhHint": "形状；使成形",
+              "collocation": "uniquely shaped / in the shape of",
+              "note": "过去分词 shaped 作定语。",
+              "surfaceForms": [
+                "shaping",
+                "shapes",
+                "shaped",
+                "shape"
+              ]
+            },
+            {
+              "term": "rock",
+              "pos": "n.",
+              "meaningInContext": "a hard piece of stone",
+              "zhHint": "岩石；石头",
+              "collocation": "Taihu rocks / grotesque rocks",
+              "note": "形态各异 → uniquely shaped。",
+              "surfaceForms": [
+                "rocking",
+                "rocked",
+                "rocks",
+                "rock"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e06",
+      "title": null,
+      "sourceZh": "黄山以奇松、怪石、云海和温泉而闻名。",
+      "image": "/translations/kp06-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e06-s1",
+          "zh": "黄山以奇松、怪石、云海和温泉而闻名。",
+          "reference": "Huangshan is famous for its oddly shaped pine trees, grotesque rocks, sea of clouds, and hot springs.",
+          "focus": "be famous for + 四个并列名词短语",
+          "note": "课件里 grotesque 有词典批注（怪诞的、奇形怪状的），是难词；四项并列时最后一项前加 and。",
+          "wordCards": [
+            {
+              "term": "famous",
+              "pos": "adj.",
+              "meaningInContext": "known about by many people",
+              "zhHint": "著名的",
+              "collocation": "be famous for / a famous writer",
+              "note": "for 后接出名的原因。",
+              "surfaceForms": [
+                "famousing",
+                "famouses",
+                "famoused",
+                "famous"
+              ]
+            },
+            {
+              "term": "oddly",
+              "pos": "adv.",
+              "meaningInContext": "in a strange or unusual way",
+              "zhHint": "奇特地",
+              "collocation": "oddly shaped pine trees",
+              "note": "「奇松」译 oddly shaped pine trees。",
+              "surfaceForms": [
+                "oddlying",
+                "oddlies",
+                "oddlyed",
+                "oddly"
+              ]
+            },
+            {
+              "term": "grotesque",
+              "pos": "adj.",
+              "meaningInContext": "strangely shaped in an unnatural way",
+              "zhHint": "怪诞的；奇形怪状的",
+              "collocation": "grotesque rocks",
+              "note": "「怪石」课件用词，属难词。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "grotesquing",
+                "grotesqued",
+                "grotesques",
+                "grotesque"
+              ]
+            },
+            {
+              "term": "pine",
+              "pos": "n.",
+              "meaningInContext": "an evergreen tree with needles",
+              "zhHint": "松树",
+              "collocation": "oddly shaped pine trees",
+              "note": "作定语修饰 trees。",
+              "surfaceForms": [
+                "pining",
+                "pined",
+                "pines",
+                "pine"
+              ]
+            },
+            {
+              "term": "spring",
+              "pos": "n.",
+              "meaningInContext": "a place where water comes up naturally from the ground",
+              "zhHint": "泉；温泉",
+              "collocation": "hot springs",
+              "note": "易混：春天 / 弹簧 / 泉水，此处是温泉。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "springing",
+                "springed",
+                "springs",
+                "spring"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp06-e07",
+      "title": null,
+      "sourceZh": "茅台酒以独特的香味和口感而闻名。",
+      "image": "/translations/kp06-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp06-e07-s1",
+          "zh": "茅台酒以独特的香味和口感而闻名。",
+          "reference": "Moutai is famous for its distinctive aroma and taste.",
+          "focus": "be famous for + 抽象特色",
+          "note": "aroma 指香气，taste 指口感，两者并列作 for 的宾语。",
+          "wordCards": [
+            {
+              "term": "famous",
+              "pos": "adj.",
+              "meaningInContext": "known about by many people",
+              "zhHint": "著名的",
+              "collocation": "be famous for / a famous writer",
+              "note": "for 后接出名的原因。",
+              "surfaceForms": [
+                "famousing",
+                "famouses",
+                "famoused",
+                "famous"
+              ]
+            },
+            {
+              "term": "distinctive",
+              "pos": "adj.",
+              "meaningInContext": "clearly different and easy to recognise",
+              "zhHint": "独特的",
+              "collocation": "a distinctive aroma / distinctive features",
+              "note": "比 special 更强调辨识度。",
+              "surfaceForms": [
+                "distinctiving",
+                "distinctives",
+                "distinctived",
+                "distinctive"
+              ]
+            },
+            {
+              "term": "aroma",
+              "pos": "n.",
+              "meaningInContext": "a pleasant, distinctive smell",
+              "zhHint": "香味；香气",
+              "collocation": "a distinctive aroma",
+              "note": "多指食物/酒的香。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "aromaing",
+                "aromaed",
+                "aromas",
+                "aroma"
+              ]
+            },
+            {
+              "term": "taste",
+              "pos": "n.",
+              "meaningInContext": "the flavour of food or drink",
+              "zhHint": "口感；味道",
+              "collocation": "aroma and taste / a sweet taste",
+              "note": "与 aroma 并列作 for 的宾语。",
+              "surfaceForms": [
+                "tasting",
+                "tasted",
+                "tastes",
+                "taste"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

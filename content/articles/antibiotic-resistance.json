@@ -1,0 +1,1331 @@
+{
+  "schemaVersion": 1,
+  "id": "antibiotic-resistance",
+  "title": "Antibiotic Resistance: When Medicines Stop Working",
+  "titleZh": "抗生素耐药性：当药物失效时",
+  "source": "U.S. Centers for Disease Control and Prevention · About Antimicrobial Resistance",
+  "difficulty": "CET-6",
+  "wordCount": 287,
+  "tags": ["public health", "antibiotics", "resistance"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Antibiotics have made many dangerous bacterial infections treatable.",
+          "translation": "抗生素让许多危险的细菌感染变得可以治疗。"
+        },
+        {
+          "id": "s2",
+          "text": "However, bacteria can change over time.",
+          "translation": "然而，细菌会随着时间发生改变。"
+        },
+        {
+          "id": "s3",
+          "text": "When they develop the ability to survive a drug that once killed them, the result is antibiotic resistance.",
+          "translation": "当它们获得在曾经能杀死它们的药物中存活下来的能力时，结果就是抗生素耐药性。"
+        },
+        {
+          "id": "s4",
+          "text": "The person does not become resistant; the germs do.",
+          "translation": "变得耐药的并不是人，而是细菌。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "text": "Resistance is a natural biological process, but human behavior can accelerate it.",
+          "translation": "耐药性是一个自然的生物过程，但人类行为会加速它。"
+        },
+        {
+          "id": "s6",
+          "text": "Unnecessary prescriptions expose bacteria to medicines without a clear benefit.",
+          "translation": "不必要的处方让细菌接触药物，却没有带来明确的益处。"
+        },
+        {
+          "id": "s7",
+          "text": "Stopping treatment too early, using the wrong drug, and poor infection control can also give resistant germs more opportunities to survive and spread.",
+          "translation": "过早停止治疗、使用错误的药物以及感染控制不力，也会给耐药菌更多存活和传播的机会。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "text": "The problem reaches far beyond a single patient.",
+          "translation": "这个问题远远超出一个病人的范围。"
+        },
+        {
+          "id": "s9",
+          "text": "Modern surgery, cancer treatment, organ transplants, and care for chronic disease all depend on reliable ways to control infection.",
+          "translation": "现代外科手术、癌症治疗、器官移植和慢性病护理，都依赖于控制感染的可靠方法。"
+        },
+        {
+          "id": "s10",
+          "text": "If common medicines lose their effectiveness, routine medical procedures become more risky and expensive.",
+          "translation": "如果常用药物失去有效性，常规医疗操作就会变得风险更高、费用更贵。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s11",
+          "text": "Antimicrobial resistance also connects human health with animals, farming, and the environment.",
+          "translation": "抗微生物药物耐药性还把人类健康与动物、农业和环境联系在一起。"
+        },
+        {
+          "id": "s12",
+          "text": "Germs and resistance genes can move through communities, food systems, hospitals, and international travel.",
+          "translation": "细菌和耐药基因可以通过社区、食品系统、医院和国际旅行传播。"
+        },
+        {
+          "id": "s13",
+          "text": "This is why experts often use a One Health approach, which treats these areas as parts of the same system.",
+          "translation": "这正是专家常常采用“同一健康”方法的原因，该方法把这些领域视为同一个系统的组成部分。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s14",
+          "text": "Slowing resistance requires several actions at once: prevent infections, improve sanitation, use medicines only when needed, finish treatment as directed, and develop better tests and new drugs.",
+          "translation": "减缓耐药性需要同时采取多项行动：预防感染、改善卫生条件、只在需要时使用药物、按医嘱完成治疗，以及开发更好的检测手段和新药。"
+        },
+        {
+          "id": "s15",
+          "text": "No individual can solve the problem alone, but careful decisions by patients, doctors, farms, laboratories, and governments can reduce the pressure that drives it.",
+          "translation": "没有哪个人能独自解决这个问题，但患者、医生、农场、实验室和政府的谨慎决策可以减轻推动它的压力。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s16",
+          "text": "Surveillance helps experts see the problem beyond individual prescriptions.",
+          "translation": "监测帮助专家看到单张处方之外的问题。"
+        },
+        {
+          "id": "s17",
+          "text": "Laboratories can compare resistant germs from hospitals, communities, food systems, animals, and wastewater.",
+          "translation": "实验室可以比较来自医院、社区、食品系统、动物和废水的耐药菌。"
+        },
+        {
+          "id": "s18",
+          "text": "The pattern may reveal where resistance is increasing and which medicine is still likely to work.",
+          "translation": "这些模式可能揭示耐药性在哪些地方上升，以及哪种药物仍然可能有效。"
+        },
+        {
+          "id": "s19",
+          "text": "Good data does not replace infection control, sanitation, or careful treatment; it directs those actions toward the places where they can reduce the greatest risk.",
+          "translation": "可靠的数据并不能替代感染控制、卫生措施或谨慎治疗；它的作用是把这些行动引导到最能降低风险的地方。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s4",
+      "kind": "grammar",
+      "title": "分号 + do 的替代用法",
+      "body": "分号连接两个独立分句，形成 the person vs the germs 的对比。the germs do 中的 do 替代前面重复的谓语 become resistant，避免啰嗦：the germs do (become resistant)。这种“助动词替代”是英语避免重复的常见手段，阅读题里也常靠它设置同义改写。",
+      "example": "The machine did not break because the workers were careless; the software did."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s5",
+      "kind": "cohesion",
+      "title": "转折对比 + it 指代",
+      "body": "前半句承认 resistance is a natural biological process（自然过程），but 转折强调 human behavior can accelerate it——真正可控的是人的行为。it 指代前半句的主语 resistance。读懂这个转折，才能理解后文为什么重点写处方、用药和卫生。",
+      "example": "Aging is a natural process, but lifestyle can accelerate it."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s7",
+      "kind": "exam-tip",
+      "title": "三项并列主语 + give sb opportunities to do",
+      "body": "Stopping treatment too early、using the wrong drug、poor infection control 三个名词性短语并列作主语，谓语用 can also give。give resistant germs more opportunities to survive and spread 是“给某人更多做某事的机会”的高频写作句型，opportunities 后接不定式。",
+      "example": "Missing deadlines, ignoring feedback, and poor planning can give competitors more opportunities to win."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s10",
+      "kind": "grammar",
+      "title": "真实条件句：If + 现在时，主句现在时",
+      "body": "这里描述的是普遍规律（零条件句），所以 if 从句用一般现在时 lose，主句也用一般现在时 become，不用 will。become 后接形容词比较级 more risky and expensive，表示“变得更…”。考试中常见干扰项是把主句改成 will become。",
+      "example": "If prices rise, demand usually falls."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s14",
+      "kind": "writing",
+      "title": "冒号 + 祈使句并列清单",
+      "body": "冒号引出具体做法，后面五个动词原形并列：prevent、improve、use、finish、develop，全部省略主语，构成“行动清单”句式，非常适合写作中的建议段。另注意 use medicines only when needed 中 when needed 是省略形式，完整为 when they are needed。",
+      "example": "Improving a city requires several actions at once: build more parks, repair roads, and control traffic."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s19",
+      "kind": "cohesion",
+      "title": "分号对比：否定—修正的论证",
+      "body": "分号连接两个独立分句：先否定 good data does not replace infection control, sanitation, or careful treatment，再用 it directs those actions... 修正读者可能的误解。those actions 指回前面三项措施，toward 表示“朝向”。这是学术写作里典型的“先排除误解、再给出正确定位”的论证结构。",
+      "example": "A map does not replace a journey; it guides the traveler toward the right road."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "treatable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈtriːtəbl/",
+      "surfaceForms": ["treatable"],
+      "meaningInContext": "able to be cured or controlled with medical treatment",
+      "zhHint": "可治疗的",
+      "collocation": "a treatable condition / treatable disease",
+      "example": "Antibiotics have made many dangerous bacterial infections treatable.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "treatable 多作表语：be treatable。反义 untreatable。注意 treat 是“治疗（过程）”，cure 是“治愈（结果）”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "treat",
+              "pos": "v.",
+              "meaningEn": "to give medical care to a person or illness",
+              "zhHint": "治疗"
+            },
+            {
+              "term": "treatment",
+              "pos": "n.",
+              "meaningEn": "medical care given to a patient",
+              "zhHint": "治疗；疗程"
+            },
+            {
+              "term": "untreatable",
+              "pos": "adj.",
+              "meaningEn": "impossible to cure with available medicine",
+              "zhHint": "无法治疗的",
+              "note": "un- 否定前缀；untreatable infections 常见于公共卫生报道。"
+            }
+          ]
+        },
+        {
+          "kind": "contrast",
+          "title": "treat vs cure vs heal",
+          "items": [
+            {
+              "term": "cure",
+              "pos": "v./n.",
+              "meaningEn": "to make a disease or patient completely healthy again",
+              "zhHint": "治愈",
+              "note": "强调结果“治好”；treatable 不等于 curable，这正是阅读题常见的偷换。"
+            },
+            {
+              "term": "heal",
+              "pos": "v.",
+              "meaningEn": "to become healthy again, especially of a wound",
+              "zhHint": "愈合",
+              "note": "多用于伤口、组织自身愈合；heal the patient 较少见。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "resistance",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˈzɪstəns/",
+      "surfaceForms": ["resistance"],
+      "meaningInContext": "the ability of bacteria to survive a drug that would normally kill them",
+      "zhHint": "耐药性；抵抗力",
+      "collocation": "antibiotic resistance / drug resistance",
+      "example": "When they develop the ability to survive a drug that once killed them, the result is antibiotic resistance.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "中文“耐药性/抗药性”指细菌的属性，不是人的属性。原文 s4 特意纠正 the person does not become resistant; the germs do。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "resistant",
+              "pos": "adj.",
+              "meaningEn": "not affected or harmed by something such as a drug",
+              "zhHint": "耐药的；抵抗的",
+              "note": "be resistant to + 名词：resistant to antibiotics。"
+            },
+            {
+              "term": "resist",
+              "pos": "v.",
+              "meaningEn": "to refuse to accept or be changed by something",
+              "zhHint": "抵抗；抵制"
+            },
+            {
+              "term": "irresistible",
+              "pos": "adj.",
+              "meaningEn": "too attractive or strong to be resisted",
+              "zhHint": "无法抗拒的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "develop resistance",
+              "meaningEn": "to gradually become able to survive a drug",
+              "zhHint": "产生耐药性"
+            },
+            {
+              "term": "resistance genes",
+              "meaningEn": "genes that allow bacteria to survive drugs and can pass between germs",
+              "zhHint": "耐药基因"
+            },
+            {
+              "term": "drug-resistant bacteria",
+              "meaningEn": "bacteria that medicines can no longer kill easily",
+              "zhHint": "耐药菌"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "susceptibility",
+              "pos": "n.",
+              "meaningEn": "the state of being easily affected or killed by a drug",
+              "zhHint": "敏感性；易受药物作用",
+              "note": "公共卫生里与 resistance 相对：drug susceptibility 表示细菌仍对药物敏感。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "accelerate",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/əkˈseləreɪt/",
+      "surfaceForms": ["accelerate"],
+      "meaningInContext": "to make a natural process happen faster than it otherwise would",
+      "zhHint": "加速",
+      "collocation": "accelerate the process / accelerate the spread",
+      "example": "Resistance is a natural biological process, but human behavior can accelerate it.",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "比 speed up 正式，学术写作常用。反义 slow down / decelerate。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "acceleration",
+              "pos": "n.",
+              "meaningEn": "the act of making something happen faster",
+              "zhHint": "加速；加速度"
+            },
+            {
+              "term": "accelerator",
+              "pos": "n.",
+              "meaningEn": "a device or factor that makes a process go faster",
+              "zhHint": "加速器；促进因素"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "同义替换",
+          "items": [
+            {
+              "term": "speed up",
+              "meaningEn": "to make something happen more quickly",
+              "zhHint": "加快",
+              "note": "口语和写作都可；正式文里 accelerate 更佳。"
+            },
+            {
+              "term": "hasten",
+              "pos": "v.",
+              "meaningEn": "to make an event happen sooner",
+              "zhHint": "促使…提早发生",
+              "note": "常与 decline / death / end 搭配：hasten the decline。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "accelerate the decline",
+              "meaningEn": "to make a gradual worsening happen faster",
+              "zhHint": "加速衰退"
+            },
+            {
+              "term": "accelerate the spread",
+              "meaningEn": "to make something spread more quickly",
+              "zhHint": "加速传播"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "expose",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪkˈspəʊz/",
+      "surfaceForms": ["expose"],
+      "meaningInContext": "to put bacteria in contact with a medicine so that they may be affected by it",
+      "zhHint": "使接触；使暴露于",
+      "collocation": "expose sb to sth / be exposed to sth",
+      "example": "Unnecessary prescriptions expose bacteria to medicines without a clear benefit.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "固定结构 expose A to B，被动 be exposed to。名词 exposure 也常考。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "exposure",
+              "pos": "n.",
+              "meaningEn": "the state of being placed in contact with something harmful",
+              "zhHint": "接触；暴露"
+            },
+            {
+              "term": "exposed",
+              "pos": "adj.",
+              "meaningEn": "not protected from something harmful",
+              "zhHint": "暴露的；无防护的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be exposed to radiation",
+              "meaningEn": "to be placed in contact with radiation",
+              "zhHint": "暴露于辐射"
+            },
+            {
+              "term": "expose children to new ideas",
+              "meaningEn": "to let children experience new ideas",
+              "zhHint": "让孩子接触新观念",
+              "note": "未必有害，也可指“让…接触/体验”。"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "expose vs reveal",
+          "items": [
+            {
+              "term": "reveal",
+              "pos": "v.",
+              "meaningEn": "to make information that was hidden known",
+              "zhHint": "揭示；透露",
+              "note": "reveal 强调“让信息被知道”；expose 既可指“揭露”，也可指物理上的“使暴露于某物”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "infection control",
+      "type": "collocation",
+      "pos": "n.",
+      "surfaceForms": ["infection control"],
+      "meaningInContext": "the practices used to prevent infections from starting or spreading, especially in hospitals",
+      "zhHint": "感染控制",
+      "collocation": "poor infection control / infection control measures",
+      "example": "Stopping treatment too early, using the wrong drug, and poor infection control can also give resistant germs more opportunities to survive and spread.",
+      "sentenceId": "s7",
+      "isCore": true,
+      "note": "这是公共卫生领域的固定术语，指一套防止感染传播的措施，不是动词短语“控制某次感染”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "infect",
+              "pos": "v.",
+              "meaningEn": "to give a disease to someone or something",
+              "zhHint": "感染"
+            },
+            {
+              "term": "infection",
+              "pos": "n.",
+              "meaningEn": "a disease caused by germs entering the body",
+              "zhHint": "感染"
+            },
+            {
+              "term": "infectious",
+              "pos": "adj.",
+              "meaningEn": "able to be passed from one person to another",
+              "zhHint": "传染性的"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "infection prevention and control (IPC)",
+              "meaningEn": "the official term for measures that stop infections spreading in health care",
+              "zhHint": "感染预防与控制"
+            },
+            {
+              "term": "hygiene",
+              "pos": "n.",
+              "meaningEn": "practices that keep people and places clean to prevent disease",
+              "zhHint": "卫生（多指个人卫生习惯）"
+            },
+            {
+              "term": "sterilization",
+              "pos": "n.",
+              "meaningEn": "the process of killing all germs on equipment",
+              "zhHint": "灭菌"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "reliable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/rɪˈlaɪəbl/",
+      "surfaceForms": ["reliable"],
+      "meaningInContext": "dependable and likely to work correctly every time",
+      "zhHint": "可靠的",
+      "collocation": "a reliable way / reliable data",
+      "example": "Modern surgery, cancer treatment, organ transplants, and care for chronic disease all depend on reliable ways to control infection.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "rely on 依赖；reliable 是“可信赖的”。注意与 reliant（依赖的）区分：be reliant on。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "rely",
+              "pos": "v.",
+              "meaningEn": "to depend on someone or something",
+              "zhHint": "依赖",
+              "note": "rely on + 名词/动名词。"
+            },
+            {
+              "term": "reliance",
+              "pos": "n.",
+              "meaningEn": "the state of depending on something",
+              "zhHint": "依赖"
+            },
+            {
+              "term": "reliability",
+              "pos": "n.",
+              "meaningEn": "the quality of being trustworthy and consistent",
+              "zhHint": "可靠性"
+            },
+            {
+              "term": "reliant",
+              "pos": "adj.",
+              "meaningEn": "depending on something or someone",
+              "zhHint": "依赖的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "同义替换",
+          "items": [
+            {
+              "term": "dependable",
+              "pos": "adj.",
+              "meaningEn": "able to be trusted to do what is expected",
+              "zhHint": "可靠的；靠得住的"
+            },
+            {
+              "term": "trustworthy",
+              "pos": "adj.",
+              "meaningEn": "able to be relied on as honest and correct",
+              "zhHint": "值得信赖的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a reliable source",
+              "meaningEn": "a source of information that can be trusted",
+              "zhHint": "可靠来源"
+            },
+            {
+              "term": "reliable evidence",
+              "meaningEn": "evidence that is strong enough to support a conclusion",
+              "zhHint": "可靠的证据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "effectiveness",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪˈfektɪvnəs/",
+      "surfaceForms": ["effectiveness"],
+      "meaningInContext": "the degree to which a medicine produces the intended medical result",
+      "zhHint": "有效性",
+      "collocation": "lose effectiveness / the effectiveness of a drug",
+      "example": "If common medicines lose their effectiveness, routine medical procedures become more risky and expensive.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "effective 有效的；efficient 高效的。effectiveness 关心“有没有达到效果”，efficiency 关心“投入产出比”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "effective",
+              "pos": "adj.",
+              "meaningEn": "successful in producing the result you want",
+              "zhHint": "有效的"
+            },
+            {
+              "term": "effectively",
+              "pos": "adv.",
+              "meaningEn": "in a way that produces the intended result",
+              "zhHint": "有效地"
+            },
+            {
+              "term": "effect",
+              "pos": "n.",
+              "meaningEn": "a change that results from an action",
+              "zhHint": "效果；影响"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "effective vs efficient",
+          "items": [
+            {
+              "term": "efficient",
+              "pos": "adj.",
+              "meaningEn": "working well without wasting time, money, or energy",
+              "zhHint": "高效的",
+              "note": "effective 看“结果对不对”；efficient 看“过程省不省”。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "lose effectiveness",
+              "meaningEn": "to stop working as well as before",
+              "zhHint": "失去有效性"
+            },
+            {
+              "term": "prove effective",
+              "meaningEn": "to be shown to work well in practice",
+              "zhHint": "被证明有效"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "chronic",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈkrɒnɪk/",
+      "surfaceForms": ["chronic"],
+      "meaningInContext": "lasting for a long time and difficult to cure",
+      "zhHint": "慢性的；长期的",
+      "collocation": "chronic disease / chronic pain",
+      "example": "Modern surgery, cancer treatment, organ transplants, and care for chronic disease all depend on reliable ways to control infection.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "与 acute（急性的）相对。也可引申为“长期存在的”：chronic shortage/problem。",
+      "expansionGroups": [
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "acute",
+              "pos": "adj.",
+              "meaningEn": "sudden, severe, and lasting for a short time",
+              "zhHint": "急性的；严重的",
+              "note": "acute pain 剧痛（急性）；chronic pain 慢性疼痛。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "chronic disease",
+              "meaningEn": "an illness that lasts for a long time",
+              "zhHint": "慢性病"
+            },
+            {
+              "term": "a chronic shortage",
+              "meaningEn": "a serious lack of something that continues for a long time",
+              "zhHint": "长期短缺"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "chronically",
+              "pos": "adv.",
+              "meaningEn": "in a way that continues for a long time",
+              "zhHint": "长期地；慢性地"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "prescription",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/prɪˈskrɪpʃn/",
+      "surfaceForms": ["prescription", "prescriptions"],
+      "meaningInContext": "a doctor's written order allowing a patient to receive a particular medicine",
+      "zhHint": "处方",
+      "collocation": "write a prescription / prescription drugs",
+      "example": "Unnecessary prescriptions expose bacteria to medicines without a clear benefit.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "prescription drugs 处方药；over-the-counter (OTC) drugs 非处方药。prescribe 是“开处方”，subscribe 才是“订阅”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "prescribe",
+              "pos": "v.",
+              "meaningEn": "to order a medicine or treatment for a patient",
+              "zhHint": "开处方"
+            },
+            {
+              "term": "prescriber",
+              "pos": "n.",
+              "meaningEn": "a doctor who legally writes prescriptions",
+              "zhHint": "开方者（医生）"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "prescribe vs subscribe vs describe",
+          "items": [
+            {
+              "term": "subscribe",
+              "pos": "v.",
+              "meaningEn": "to pay regularly to receive a service or publication",
+              "zhHint": "订阅",
+              "note": "subscribe to a journal 订阅期刊；别与 prescribe 混。"
+            },
+            {
+              "term": "describe",
+              "pos": "v.",
+              "meaningEn": "to say what someone or something is like",
+              "zhHint": "描述"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "unnecessary prescriptions",
+              "meaningEn": "medicines ordered when they are not clearly needed",
+              "zhHint": "不必要的处方"
+            },
+            {
+              "term": "prescription drug abuse",
+              "meaningEn": "using prescribed medicine in a harmful or improper way",
+              "zhHint": "处方药滥用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "procedure",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/prəˈsiːdʒə/",
+      "surfaceForms": ["procedure", "procedures"],
+      "meaningInContext": "a medical operation, or a fixed series of steps for doing something",
+      "zhHint": "医疗操作；程序",
+      "collocation": "medical procedure / routine procedure",
+      "example": "If common medicines lose their effectiveness, routine medical procedures become more risky and expensive.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "procedure 强调“按步骤走的流程”；process 强调“自然发展的过程”；proceeding 常指诉讼或会议程序。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义辨析",
+          "items": [
+            {
+              "term": "process",
+              "pos": "n.",
+              "meaningEn": "a series of changes that happen naturally",
+              "zhHint": "过程",
+              "note": "the aging process 衰老过程，不宜替换成 procedure。"
+            },
+            {
+              "term": "operation",
+              "pos": "n.",
+              "meaningEn": "a medical treatment in which a doctor cuts into the body",
+              "zhHint": "手术",
+              "note": "procedure 范围更大：operation 是手术，procedure 还包括内镜、插管等操作。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "routine medical procedures",
+              "meaningEn": "common medical operations that are done regularly",
+              "zhHint": "常规医疗操作"
+            },
+            {
+              "term": "undergo a procedure",
+              "meaningEn": "to have a medical operation or treatment",
+              "zhHint": "接受某项操作"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "proceed",
+              "pos": "v.",
+              "meaningEn": "to continue doing something or go in a particular direction",
+              "zhHint": "继续进行；前往"
+            },
+            {
+              "term": "procedural",
+              "pos": "adj.",
+              "meaningEn": "relating to the official steps of a process",
+              "zhHint": "程序上的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "antimicrobial",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌæntimaɪˈkrəʊbiəl/",
+      "surfaceForms": ["antimicrobial"],
+      "meaningInContext": "able to kill or stop the growth of microorganisms such as bacteria",
+      "zhHint": "抗微生物的",
+      "collocation": "antimicrobial resistance (AMR)",
+      "example": "Antimicrobial resistance also connects human health with animals, farming, and the environment.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "anti- + microbial。antibiotic 特指“抗细菌的”，antimicrobial 范畴更大，还包括抗真菌、抗病毒等——原文标题用 antibiotic，正文用 antimicrobial，是包含关系。",
+      "expansionGroups": [
+        {
+          "kind": "root",
+          "title": "词根拆解",
+          "items": [
+            {
+              "term": "anti-",
+              "meaningEn": " against",
+              "zhHint": "反对；抗",
+              "note": "antibiotic、antibody、antibacterial 都含此前缀。"
+            },
+            {
+              "term": "microorganism",
+              "pos": "n.",
+              "meaningEn": "a living thing that is too small to see without a microscope",
+              "zhHint": "微生物",
+              "note": "micro-（微小）+ organism（生物）。"
+            },
+            {
+              "term": "microbial",
+              "pos": "adj.",
+              "meaningEn": "relating to microorganisms",
+              "zhHint": "微生物的"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同类术语",
+          "items": [
+            {
+              "term": "antibiotic",
+              "pos": "n./adj.",
+              "meaningEn": "a medicine that kills bacteria",
+              "zhHint": "抗生素；抗细菌的",
+              "note": "只针对细菌；antimicrobial 是更大的集合。"
+            },
+            {
+              "term": "antiviral",
+              "pos": "adj.",
+              "meaningEn": "acting against viruses",
+              "zhHint": "抗病毒的"
+            },
+            {
+              "term": "antifungal",
+              "pos": "adj.",
+              "meaningEn": "acting against fungi",
+              "zhHint": "抗真菌的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "surveillance",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/səˈveɪləns/",
+      "surfaceForms": ["surveillance"],
+      "meaningInContext": "the continuous watching and recording of cases and data over time to find trends",
+      "zhHint": "监测；监控",
+      "collocation": "disease surveillance / surveillance data",
+      "example": "Surveillance helps experts see the problem beyond individual prescriptions.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "公共卫生里指“持续收集、分析数据以发现趋势”，不是监视某个人；under surveillance 才偏“被监视”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "surveil",
+              "pos": "v.",
+              "meaningEn": "to watch and record something over time",
+              "zhHint": "监测",
+              "note": "动词形式较正式，日常更常用 monitor。"
+            },
+            {
+              "term": "surveillance system",
+              "meaningEn": "an organized system for collecting and tracking data",
+              "zhHint": "监测系统"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "同义替换",
+          "items": [
+            {
+              "term": "monitoring",
+              "pos": "n.",
+              "meaningEn": "the act of regularly checking a situation",
+              "zhHint": "监测；监控"
+            },
+            {
+              "term": "observation",
+              "pos": "n.",
+              "meaningEn": "the act of watching something carefully",
+              "zhHint": "观察"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "disease surveillance",
+              "meaningEn": "the ongoing collection of data on the spread of disease",
+              "zhHint": "疾病监测"
+            },
+            {
+              "term": "under surveillance",
+              "meaningEn": "being watched by authorities",
+              "zhHint": "受到监视"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "sanitation",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌsænɪˈteɪʃn/",
+      "surfaceForms": ["sanitation"],
+      "meaningInContext": "systems and practices for keeping places clean and safe, especially sewage and waste disposal",
+      "zhHint": "卫生设施；环境卫生",
+      "collocation": "poor sanitation / improve sanitation",
+      "example": "Slowing resistance requires several actions at once: prevent infections, improve sanitation, use medicines only when needed, finish treatment as directed, and develop better tests and new drugs.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "sanitation 多指供水、排污等公共基础设施；hygiene 更偏个人卫生习惯。s14 与 s19 都把 sanitation 与 infection control 并列。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "sanitary",
+              "pos": "adj.",
+              "meaningEn": "clean and free from germs",
+              "zhHint": "卫生的",
+              "note": "sanitary conditions / sanitary products。"
+            },
+            {
+              "term": "sanitize",
+              "pos": "v.",
+              "meaningEn": "to clean something thoroughly to remove germs",
+              "zhHint": "消毒；清洁"
+            },
+            {
+              "term": "sanitizer",
+              "pos": "n.",
+              "meaningEn": "a substance used to clean the hands or surfaces",
+              "zhHint": "消毒剂",
+              "note": "hand sanitizer 免洗洗手液。"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "sanitation vs hygiene",
+          "items": [
+            {
+              "term": "hygiene",
+              "pos": "n.",
+              "meaningEn": "practices that keep the body and places clean",
+              "zhHint": "卫生",
+              "note": "hygiene 是可数/不可数都常见的名词：personal hygiene；sanitation 更强调公共设施与排污系统。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "access to sanitation",
+              "meaningEn": "the ability to use clean water and safe toilets",
+              "zhHint": "获得卫生设施"
+            },
+            {
+              "term": "sanitation facilities",
+              "meaningEn": "toilets and systems for dealing with waste safely",
+              "zhHint": "卫生设施"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "as directed",
+      "type": "collocation",
+      "pos": "phrase",
+      "surfaceForms": ["as directed"],
+      "meaningInContext": "in the way that a doctor or the instructions tell you to",
+      "zhHint": "按医嘱；按说明",
+      "collocation": "take the medicine as directed / use as directed",
+      "example": "Slowing resistance requires several actions at once: prevent infections, improve sanitation, use medicines only when needed, finish treatment as directed, and develop better tests and new drugs.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "as directed 是省略结构，完整为 as (you are) directed。同类：as required、as prescribed、as instructed。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "同类表达",
+          "items": [
+            {
+              "term": "as prescribed",
+              "meaningEn": "in the way a doctor has ordered",
+              "zhHint": "按处方",
+              "note": "比 as directed 更具体，强调“按医生开的方子”。"
+            },
+            {
+              "term": "as instructed",
+              "meaningEn": "following the instructions given",
+              "zhHint": "按指示"
+            },
+            {
+              "term": "according to instructions",
+              "meaningEn": "in the way the instructions say",
+              "zhHint": "按照说明"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "direct",
+              "pos": "v./adj.",
+              "meaningEn": "to guide or control something; going straight",
+              "zhHint": "指导；直接的"
+            },
+            {
+              "term": "direction",
+              "pos": "n.",
+              "meaningEn": "the way something moves or is aimed",
+              "zhHint": "方向；指导"
+            },
+            {
+              "term": "directive",
+              "pos": "n.",
+              "meaningEn": "an official instruction",
+              "zhHint": "指令"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "finish the course as directed",
+              "meaningEn": "to complete the full treatment exactly as instructed",
+              "zhHint": "按医嘱完成疗程"
+            },
+            {
+              "term": "take as directed",
+              "meaningEn": "to use the medicine exactly as told",
+              "zhHint": "按说明服用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "reduce",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/rɪˈdjuːs/",
+      "surfaceForms": ["reduce"],
+      "meaningInContext": "to make the pressure or risk driving resistance smaller",
+      "zhHint": "减少；降低",
+      "collocation": "reduce the risk / reduce the pressure",
+      "example": "No individual can solve the problem alone, but careful decisions by patients, doctors, farms, laboratories, and governments can reduce the pressure that drives it.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "及物动词，直接接宾语，不说 reduce down。reduce by 减少了多少；reduce to 减少到多少。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reduction",
+              "pos": "n.",
+              "meaningEn": "the act of making something smaller or less",
+              "zhHint": "减少；削减"
+            },
+            {
+              "term": "reduced",
+              "pos": "adj.",
+              "meaningEn": "made smaller in amount or degree",
+              "zhHint": "减少了的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "同义替换",
+          "items": [
+            {
+              "term": "lower",
+              "pos": "v.",
+              "meaningEn": "to make something smaller in amount or level",
+              "zhHint": "降低",
+              "note": "lower the risk 与 reduce the risk 常可互换。"
+            },
+            {
+              "term": "diminish",
+              "pos": "v.",
+              "meaningEn": "to become or make smaller or less important",
+              "zhHint": "减弱；减少",
+              "note": "更正式，常与 effect / value / risk 搭配。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "reduce the risk of infection",
+              "meaningEn": "to make infection less likely",
+              "zhHint": "降低感染风险"
+            },
+            {
+              "term": "reduce the burden",
+              "meaningEn": "to make a heavy load or cost smaller",
+              "zhHint": "减轻负担"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Antibiotics have made all bacterial infections completely curable.",
+        "answer": false,
+        "evidenceSentenceId": "s1",
+        "explanation": "原文是 many dangerous bacterial infections treatable：many 不等于 all，treatable（可治疗）也不等于 curable（可治愈）。all / completely 都是典型的绝对化偷换。"
+      },
+      {
+        "id": "tf2",
+        "statement": "When a patient takes antibiotics too often, the patient's body becomes resistant to the drug.",
+        "answer": false,
+        "evidenceSentenceId": "s4",
+        "explanation": "s4 明确纠正：The person does not become resistant; the germs do. 耐药性属于细菌，不属于人体。这是本篇最常被误解的考点。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Stopping treatment too early can give resistant germs more chances to survive and spread.",
+        "answer": true,
+        "evidenceSentenceId": "s7",
+        "explanation": "s7 把 Stopping treatment too early 与 using the wrong drug、poor infection control 并列，说明它们都会 give resistant germs more opportunities to survive and spread。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Antibiotic resistance is mainly a problem for the individual patient who takes the medicine.",
+        "answer": false,
+        "evidenceSentenceId": "s8",
+        "explanation": "s8 用 reaches far beyond a single patient 直接否定“只影响个人”。s9 进一步说明手术、癌症治疗、器官移植和慢性病护理都依赖可靠的感染控制。mainly 与 far beyond 冲突。"
+      },
+      {
+        "id": "tf5",
+        "statement": "Surveillance data can show experts where resistance is rising and which medicine may still work.",
+        "answer": true,
+        "evidenceSentenceId": "s18",
+        "explanation": "s18 原句：The pattern may reveal where resistance is increasing and which medicine is still likely to work，题干把 pattern 具体化为 surveillance data，把 may reveal 改写为 can show，意思一致。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "Antibiotics have made many dangerous bacterial infections ______.",
+        "answer": "treatable",
+        "acceptedAnswers": ["treatable"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s1",
+        "explanation": "make + 宾语 + 形容词作宾补：make infections treatable（使感染变得可治疗）。treatable 是形容词，不能用 treat。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "Unnecessary prescriptions ______ bacteria to medicines without a clear benefit.",
+        "answer": "expose",
+        "acceptedAnswers": ["expose"],
+        "wordId": "v04",
+        "evidenceSentenceId": "s6",
+        "explanation": "expose A to B = 让 A 接触 B；主语 prescriptions 是复数，一般现在时用动词原形 expose。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Modern surgery and cancer treatment depend on ______ ways to control infection.",
+        "answer": "reliable",
+        "acceptedAnswers": ["reliable"],
+        "wordId": "v06",
+        "evidenceSentenceId": "s9",
+        "explanation": "depend on reliable ways = 依赖可靠的方法。reliable 修饰 ways，表示“靠得住、每次都能奏效”。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "Slowing resistance requires better ______ as well as new drugs and tests.",
+        "answer": "sanitation",
+        "acceptedAnswers": ["sanitation"],
+        "wordId": "v13",
+        "evidenceSentenceId": "s14",
+        "explanation": "s14 的并列行动清单里包括 improve sanitation（改善卫生条件）。sanitation 是不可数名词，不加 -s。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "______ helps experts see the problem beyond individual prescriptions.",
+        "answer": "surveillance",
+        "acceptedAnswers": ["surveillance"],
+        "wordId": "v12",
+        "evidenceSentenceId": "s16",
+        "explanation": "s16 原句以 Surveillance helps experts... 开头，句首需要名词作主语；surveillance 指持续的数据监测。"
+      }
+    ],
+    "wordBank": [
+      "treatable",
+      "expose",
+      "reliable",
+      "sanitation",
+      "surveillance",
+      "accelerate",
+      "effectiveness",
+      "prescription",
+      "reduce",
+      "chronic"
+    ]
+  }
+}

@@ -1,0 +1,1523 @@
+{
+  "schemaVersion": 1,
+  "id": "exercise-aging-brain",
+  "title": "How Exercise Protects an Aging Brain",
+  "titleZh": "运动如何保护衰老的大脑",
+  "source": "NIH / National Institute on Aging — Lifelong exercise promotes brain health in older adults",
+  "difficulty": "CET-6",
+  "wordCount": 323,
+  "tags": ["exercise", "brain health", "aging"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Exercise is usually discussed in relation to the heart, lungs, and muscles, but the brain also benefits from movement.",
+          "translation": "运动通常被拿来与心脏、肺和肌肉联系起来讨论，但大脑同样能从活动中受益。"
+        },
+        {
+          "id": "s2",
+          "text": "Research on healthy adults suggests that people who remain physically active across their lives may preserve important features of the brain as they grow older.",
+          "translation": "对健康成年人的研究表明，一生中保持身体活跃的人，在变老的过程中可能保住大脑的重要特征。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "text": "One focus is white matter, the tissue that allows different brain regions to communicate.",
+          "translation": "其中一个关注点是白质，也就是让不同大脑区域得以交流的组织。"
+        },
+        {
+          "id": "s4",
+          "text": "It contains myelin, a fatty layer that protects nerve cells and helps messages travel quickly.",
+          "translation": "白质中含有髓鞘，这是一层脂肪性的包裹层，保护神经细胞并帮助信息快速传递。"
+        },
+        {
+          "id": "s5",
+          "text": "Myelin often declines with age.",
+          "translation": "髓鞘往往会随着年龄增长而退化。"
+        },
+        {
+          "id": "s6",
+          "text": "Better cardiorespiratory fitness has been associated with healthier white matter, although researchers continue to study the exact relationship.",
+          "translation": "更好的心肺适能与更健康的白质相关，尽管研究者仍在研究确切的关系。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "text": "Physical activity may support the brain in several ways.",
+          "translation": "身体活动可能通过几种方式支持大脑。"
+        },
+        {
+          "id": "s8",
+          "text": "It improves blood flow, influences inflammation, and changes chemical signals between cells.",
+          "translation": "它能改善血流、影响炎症，并改变细胞之间的化学信号。"
+        },
+        {
+          "id": "s9",
+          "text": "Exercise is also linked with better mood and sleep, which can indirectly strengthen attention and memory.",
+          "translation": "运动还与更好的情绪和睡眠相关，而这会间接增强注意力和记忆力。"
+        },
+        {
+          "id": "s10",
+          "text": "These effects are not a promise that disease will never occur, but they may improve resilience.",
+          "translation": "这些效果并不意味着疾病永远不会发生，但它们可能提升韧性。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s11",
+          "text": "The useful lesson is that activity does not have to be extreme.",
+          "translation": "有用的启示是：活动不必达到极端强度。"
+        },
+        {
+          "id": "s12",
+          "text": "Brisk walking, cycling, swimming, dancing, and many sports can raise the heart rate.",
+          "translation": "快走、骑车、游泳、跳舞以及许多运动都能提高心率。"
+        },
+        {
+          "id": "s13",
+          "text": "Strength and balance exercises add other benefits.",
+          "translation": "力量和平衡练习会带来其他益处。"
+        },
+        {
+          "id": "s14",
+          "text": "The best routine is usually one that is safe, repeated, and realistic enough to continue for years.",
+          "translation": "最好的日常方案通常是这样一种：安全、可重复，并且足够现实，能坚持多年。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s15",
+          "text": "Scientists are careful about cause and effect.",
+          "translation": "科学家对因果关系保持谨慎。"
+        },
+        {
+          "id": "s16",
+          "text": "Active people may also have different diets, education, or access to health care.",
+          "translation": "活跃的人也可能有不同饮食、教育背景或医疗资源。"
+        },
+        {
+          "id": "s17",
+          "text": "Even so, a growing body of evidence supports movement as part of healthy aging.",
+          "translation": "即便如此，越来越多的证据支持把运动作为健康老龄化的一部分。"
+        },
+        {
+          "id": "s18",
+          "text": "Exercise is not only training for the body we can see; it is also an investment in the network inside the brain.",
+          "translation": "运动不只是对看得见的身体进行训练；它也是对大脑内部网络的投资。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s19",
+          "text": "Movement also works best as a varied habit.",
+          "translation": "运动也最好作为一种多样化的习惯。"
+        },
+        {
+          "id": "s20",
+          "text": "Aerobic activity challenges the heart and blood flow, strength work protects muscle and bone, and balance practice supports safe movement.",
+          "translation": "有氧活动挑战心脏和血流，力量训练保护肌肉和骨骼，平衡练习支持安全活动。"
+        },
+        {
+          "id": "s21",
+          "text": "Social forms of exercise may add motivation because another person expects us to arrive.",
+          "translation": "社交形式的运动可能增加动力，因为另一个人期待我们到场。"
+        },
+        {
+          "id": "s22",
+          "text": "The important feature is continuity: a realistic routine repeated for years is more likely to protect resilience than an extreme program that is abandoned after a month.",
+          "translation": "重要的特征是连续性：坚持多年的现实方案，比一个月后就放弃的极端计划更可能保护韧性。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s3",
+      "kind": "grammar",
+      "title": "同位语 + 定语从句：white matter, the tissue that...",
+      "body": "the tissue 是 white matter 的同位语，用逗号隔开，作用是把专业名词“翻译”成读者能懂的解释；that allows... 是定语从句修饰 tissue。阅读时遇到“A, B that...”结构，先把 B 当作 A 的定义，再抓从句里的关键动词。",
+      "example": "One focus is the hippocampus, the region that stores memories."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s6",
+      "kind": "exam-tip",
+      "title": "has been associated with ≠ 证明因果",
+      "body": "has been associated with 是现在完成时的被动结构，表示“一直被发现与…有关联”。although researchers continue to study the exact relationship 明确说明关系尚未确定。六级阅读常在此设 T/F 陷阱：把 associated with 偷换成 causes / proves。",
+      "example": "Coffee drinking has been associated with longer life, but causality is still debated."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s10",
+      "kind": "writing",
+      "title": "not a promise that... but...：限定 + 转折",
+      "body": "not a promise that disease will never occur 用“不是承诺”来降低语气强度，避免绝对化；but 引出真正想强调的结论 they may improve resilience。写作中可用“X is not a promise that..., but it may...”表达谨慎的乐观。",
+      "example": "Exercise is not a guarantee of perfect health, but it may improve quality of life."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s14",
+      "kind": "grammar",
+      "title": "one that...：用 one 代替前面名词",
+      "body": "one 指代 routine，that is safe, repeated, and realistic 是定语从句。三个形容词并列，最后 realistic enough to continue for years 用 enough to 表“足够…以至于能…”。用 one 避免重复名词，是六级写作的加分点。",
+      "example": "A good habit is one that is simple, repeated, and realistic enough to last."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s18",
+      "kind": "writing",
+      "title": "分号并列 + not only：适合收尾的升华句",
+      "body": "分号连接两个结构对称的分句：is not only training for..., it is also an investment in...。the body we can see 中省略了关系代词 that（the body that we can see）。not only... but also 的变体常用来把具体事实上升到结论。",
+      "example": "Reading is not only a way to pass exams; it is also an investment in how we think."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s22",
+      "kind": "grammar",
+      "title": "冒号解释 + more likely to... than...",
+      "body": "冒号后的内容解释 continuity 的含义。比较结构 A is more likely to do X than B 中，A 是 a realistic routine repeated for years，B 是 an extreme program that is abandoned after a month；repeated / abandoned 都是过去分词作后置定语。整句可以直接当写作模板。",
+      "example": "A small habit kept for years is more likely to change you than an intense plan abandoned after a week."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "preserve",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/prɪˈzɜːv/",
+      "surfaceForms": ["preserve"],
+      "meaningInContext": "to keep an important quality or function in good condition as you grow older",
+      "zhHint": "保住；保留（功能）",
+      "collocation": "preserve brain function / preserve traditions",
+      "example": "People who remain physically active across their lives may preserve important features of the brain.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "preserve / reserve / conserve 三兄弟：preserve 保持原状不损坏；reserve 预订、保留；conserve 节约、保护资源。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "preserve vs reserve vs conserve",
+          "items": [
+            {
+              "term": "reserve",
+              "pos": "v.",
+              "meaningEn": "to arrange for something to be kept for you, or to keep something for later use",
+              "zhHint": "预订；保留",
+              "note": "reserve a table 订桌；reserve judgment 暂不下判断。强调“留起来给以后用”。"
+            },
+            {
+              "term": "conserve",
+              "pos": "v.",
+              "meaningEn": "to use something carefully so that it is not wasted",
+              "zhHint": "节约；保护（资源）",
+              "note": "conserve energy/water 强调“省着用、别浪费”；preserve 强调“让…不受损坏”。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "preservation",
+              "pos": "n.",
+              "meaningEn": "the act of keeping something in its original state",
+              "zhHint": "保存；保护"
+            },
+            {
+              "term": "preservative",
+              "pos": "n./adj.",
+              "meaningEn": "a substance used to stop food from decaying",
+              "zhHint": "防腐剂；防腐的"
+            },
+            {
+              "term": "well-preserved",
+              "pos": "adj.",
+              "meaningEn": "kept in good condition despite age",
+              "zhHint": "保存完好的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "preserve brain function",
+              "meaningEn": "to keep the brain working well",
+              "zhHint": "保住大脑功能"
+            },
+            {
+              "term": "preserve the environment",
+              "meaningEn": "to protect nature from damage",
+              "zhHint": "保护环境"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "tissue",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈtɪsjuː/",
+      "surfaceForms": ["tissue"],
+      "meaningInContext": "a group of similar cells in the body that work together",
+      "zhHint": "组织（细胞组织）",
+      "collocation": "brain tissue / soft tissue",
+      "example": "One focus is white matter, the tissue that allows different brain regions to communicate.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "在医学语境中 tissue 是不可数名词，指“组织”；a tissue 才是“一张纸巾”。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "身体组织与结构",
+          "items": [
+            {
+              "term": "cell",
+              "pos": "n.",
+              "meaningEn": "the smallest basic unit of a living body",
+              "zhHint": "细胞"
+            },
+            {
+              "term": "organ",
+              "pos": "n.",
+              "meaningEn": "a part of the body with a specific function, such as the heart",
+              "zhHint": "器官"
+            },
+            {
+              "term": "nerve",
+              "pos": "n.",
+              "meaningEn": "a fiber that carries signals between the brain and the body",
+              "zhHint": "神经"
+            },
+            {
+              "term": "blood vessel",
+              "pos": "n.",
+              "meaningEn": "a tube through which blood flows",
+              "zhHint": "血管"
+            },
+            {
+              "term": "muscle",
+              "pos": "n.",
+              "meaningEn": "body tissue that produces movement",
+              "zhHint": "肌肉"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "soft tissue",
+              "meaningEn": "tissue that is not bone, such as muscle or skin",
+              "zhHint": "软组织"
+            },
+            {
+              "term": "tissue damage",
+              "meaningEn": "harm done to cells or body tissue",
+              "zhHint": "组织损伤"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "myelin",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈmaɪəlɪn/",
+      "surfaceForms": ["myelin"],
+      "meaningInContext": "a fatty covering around nerve fibers that helps signals travel quickly",
+      "zhHint": "髓鞘",
+      "collocation": "myelin sheath / myelin loss",
+      "example": "It contains myelin, a fatty layer that protects nerve cells and helps messages travel quickly.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "专业术语，认识即可。myelin sheath 是“髓鞘”，像电线外面的绝缘层；它退化，信号就变慢。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "神经系统词群",
+          "items": [
+            {
+              "term": "neuron",
+              "pos": "n.",
+              "meaningEn": "a nerve cell that carries signals in the brain",
+              "zhHint": "神经元"
+            },
+            {
+              "term": "nerve cell",
+              "pos": "n.",
+              "meaningEn": "a cell that sends signals through the body",
+              "zhHint": "神经细胞"
+            },
+            {
+              "term": "axon",
+              "pos": "n.",
+              "meaningEn": "the long part of a nerve cell that carries signals",
+              "zhHint": "轴突"
+            },
+            {
+              "term": "white matter",
+              "pos": "n.",
+              "meaningEn": "brain tissue that contains nerve fibers covered by myelin",
+              "zhHint": "白质"
+            },
+            {
+              "term": "gray matter",
+              "pos": "n.",
+              "meaningEn": "brain tissue where most neurons are packed",
+              "zhHint": "灰质"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "myelin sheath",
+              "meaningEn": "the protective covering around a nerve fiber",
+              "zhHint": "髓鞘"
+            },
+            {
+              "term": "myelin loss",
+              "meaningEn": "the gradual loss of this protective covering",
+              "zhHint": "髓鞘流失"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "decline",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/dɪˈklaɪn/",
+      "surfaceForms": ["decline", "declines"],
+      "meaningInContext": "to become gradually weaker, lower, or worse over time",
+      "zhHint": "下降；退化",
+      "collocation": "decline with age / a sharp decline",
+      "example": "Myelin often declines with age.",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "熟词多义：decline 还可表示“婉拒”（decline an invitation），比 refuse 更礼貌。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "decline vs refuse vs reject",
+          "items": [
+            {
+              "term": "refuse",
+              "pos": "v.",
+              "meaningEn": "to say firmly that you will not do or accept something",
+              "zhHint": "拒绝",
+              "note": "refuse 最直接；decline 更礼貌（decline an offer）；reject 常指“否定某个方案/申请”。"
+            },
+            {
+              "term": "reject",
+              "pos": "v.",
+              "meaningEn": "to refuse to accept an idea, plan, or application",
+              "zhHint": "否决；驳回"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "decline",
+              "pos": "n.",
+              "meaningEn": "a gradual decrease in number, quality, or strength",
+              "zhHint": "下降；衰退"
+            },
+            {
+              "term": "declining",
+              "pos": "adj.",
+              "meaningEn": "becoming weaker or less",
+              "zhHint": "下降中的"
+            },
+            {
+              "term": "decline to do sth.",
+              "meaningEn": "to politely refuse to do something",
+              "zhHint": "婉言拒绝做某事"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义与反义",
+          "items": [
+            {
+              "term": "decrease",
+              "pos": "v./n.",
+              "meaningEn": "to become less in size or number",
+              "zhHint": "减少"
+            },
+            {
+              "term": "diminish",
+              "pos": "v.",
+              "meaningEn": "to become gradually smaller or less important",
+              "zhHint": "减弱；缩小",
+              "note": "比 decrease 更书面，常搭配 ability/effect/importance。"
+            },
+            {
+              "term": "increase",
+              "pos": "v./n.",
+              "meaningEn": "to become larger in number or amount",
+              "zhHint": "增加（反义）"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "decline with age",
+              "meaningEn": "to become weaker as a person gets older",
+              "zhHint": "随年龄退化"
+            },
+            {
+              "term": "cognitive decline",
+              "meaningEn": "the gradual loss of thinking abilities",
+              "zhHint": "认知衰退"
+            },
+            {
+              "term": "on the decline",
+              "meaningEn": "becoming less common or lower",
+              "zhHint": "在下降中"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "cardiorespiratory fitness",
+      "type": "collocation",
+      "pos": "n.",
+      "ipa": "/ˌkɑːdiəʊrɪˈspɪrətəri ˈfɪtnəs/",
+      "surfaceForms": ["cardiorespiratory fitness"],
+      "meaningInContext": "the ability of the heart and lungs to supply oxygen to the body during sustained activity",
+      "zhHint": "心肺适能",
+      "collocation": "improve / maintain cardiorespiratory fitness",
+      "example": "Better cardiorespiratory fitness has been associated with healthier white matter.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "cardiorespiratory = cardio-（心）+ respiratory（呼吸的）。fitness 在此是生理学上的“适能”，不是“健身”或“合适”。",
+      "expansionGroups": [
+        {
+          "kind": "root",
+          "title": "cardio- / respir- 词根",
+          "items": [
+            {
+              "term": "cardio-",
+              "meaningEn": "a prefix meaning heart",
+              "zhHint": "心（前缀）",
+              "note": "cardiac 心脏的；cardiovascular 心血管的；cardiogram 心电图。"
+            },
+            {
+              "term": "respir-",
+              "meaningEn": "a root meaning to breathe",
+              "zhHint": "呼吸（词根）",
+              "note": "respiration 呼吸；respiratory 呼吸的；respirator 呼吸器。"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "体适能五要素",
+          "items": [
+            {
+              "term": "endurance",
+              "pos": "n.",
+              "meaningEn": "the ability to keep doing something difficult for a long time",
+              "zhHint": "耐力"
+            },
+            {
+              "term": "strength",
+              "pos": "n.",
+              "meaningEn": "the physical power of muscles",
+              "zhHint": "力量"
+            },
+            {
+              "term": "flexibility",
+              "pos": "n.",
+              "meaningEn": "the ability to move joints through a full range",
+              "zhHint": "柔韧性"
+            },
+            {
+              "term": "balance",
+              "pos": "n.",
+              "meaningEn": "the ability to stay steady without falling",
+              "zhHint": "平衡"
+            },
+            {
+              "term": "aerobic capacity",
+              "pos": "n.",
+              "meaningEn": "the maximum amount of oxygen the body can use during exercise",
+              "zhHint": "有氧能力"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "improve cardiorespiratory fitness",
+              "meaningEn": "to make the heart and lungs work more efficiently",
+              "zhHint": "提升心肺适能"
+            },
+            {
+              "term": "aerobic fitness",
+              "meaningEn": "the ability to exercise using oxygen for a long time",
+              "zhHint": "有氧适能"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "inflammation",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌɪnfləˈmeɪʃn/",
+      "surfaceForms": ["inflammation"],
+      "meaningInContext": "a reaction of the body's immune system that can cause swelling, heat, or damage",
+      "zhHint": "炎症",
+      "collocation": "reduce inflammation / chronic inflammation",
+      "example": "It improves blood flow, influences inflammation, and changes chemical signals between cells.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "动词 inflame；形容词 inflamed；anti-inflammatory 抗炎的。chronic inflammation（慢性炎症）是健康类文章高频搭配。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "inflame",
+              "pos": "v.",
+              "meaningEn": "to cause a part of the body to become red, hot, and painful",
+              "zhHint": "使发炎"
+            },
+            {
+              "term": "inflamed",
+              "pos": "adj.",
+              "meaningEn": "red, hot, and painful because of infection or injury",
+              "zhHint": "发炎的"
+            },
+            {
+              "term": "inflammatory",
+              "pos": "adj.",
+              "meaningEn": "causing inflammation",
+              "zhHint": "炎症性的"
+            },
+            {
+              "term": "anti-inflammatory",
+              "pos": "adj./n.",
+              "meaningEn": "reducing inflammation",
+              "zhHint": "抗炎的；消炎药"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "chronic inflammation",
+              "meaningEn": "inflammation that lasts for a long time",
+              "zhHint": "慢性炎症"
+            },
+            {
+              "term": "reduce inflammation",
+              "meaningEn": "to make inflammation less severe",
+              "zhHint": "减轻炎症"
+            },
+            {
+              "term": "low-grade inflammation",
+              "meaningEn": "mild inflammation that continues for a long period",
+              "zhHint": "低度炎症"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "免疫与疾病词群",
+          "items": [
+            {
+              "term": "immune system",
+              "pos": "n.",
+              "meaningEn": "the body's defense system against disease",
+              "zhHint": "免疫系统"
+            },
+            {
+              "term": "infection",
+              "pos": "n.",
+              "meaningEn": "a disease caused by bacteria or viruses",
+              "zhHint": "感染"
+            },
+            {
+              "term": "swelling",
+              "pos": "n.",
+              "meaningEn": "an area of the body that becomes larger because of injury",
+              "zhHint": "肿胀"
+            },
+            {
+              "term": "chronic disease",
+              "pos": "n.",
+              "meaningEn": "a disease that lasts a long time",
+              "zhHint": "慢性病"
+            },
+            {
+              "term": "risk factor",
+              "pos": "n.",
+              "meaningEn": "something that increases the chance of a problem",
+              "zhHint": "风险因素"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "indirectly",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/ˌɪndəˈrektli/",
+      "surfaceForms": ["indirectly"],
+      "meaningInContext": "in a way that is not direct, but happens through another effect or person",
+      "zhHint": "间接地",
+      "collocation": "indirectly affect / indirectly lead to",
+      "example": "Exercise is also linked with better mood and sleep, which can indirectly strengthen attention and memory.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "构词：in-（不）+ direct（直接）+ -ly。反义 directly。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "indirect",
+              "pos": "adj.",
+              "meaningEn": "not going straight or not happening in a direct way",
+              "zhHint": "间接的"
+            },
+            {
+              "term": "directly",
+              "pos": "adv.",
+              "meaningEn": "in a straight or immediate way",
+              "zhHint": "直接地"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义表达",
+          "items": [
+            {
+              "term": "directly",
+              "pos": "adv.",
+              "meaningEn": "with no intermediate step",
+              "zhHint": "直接地"
+            },
+            {
+              "term": "immediately",
+              "pos": "adv.",
+              "meaningEn": "at once, without delay",
+              "zhHint": "立即"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "indirectly affect",
+              "meaningEn": "to have an effect through another factor",
+              "zhHint": "间接影响"
+            },
+            {
+              "term": "indirectly contribute to",
+              "meaningEn": "to help cause something in an indirect way",
+              "zhHint": "间接促成"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "resilience",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˈzɪliəns/",
+      "surfaceForms": ["resilience"],
+      "meaningInContext": "the ability to stay healthy or recover quickly when facing stress, injury, or difficulty",
+      "zhHint": "韧性；恢复力",
+      "collocation": "build / improve resilience",
+      "example": "These effects are not a promise that disease will never occur, but they may improve resilience.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "词根 re-（向后）+ salire（跳）→ 原义“弹回去”，引申为“韧性、恢复力”。形容词 resilient。",
+      "expansionGroups": [
+        {
+          "kind": "root",
+          "title": "re- + sal-（跳）",
+          "items": [
+            {
+              "term": "re-",
+              "meaningEn": "a prefix meaning back or again",
+              "zhHint": "向后；再次"
+            },
+            {
+              "term": "sal- / sult-",
+              "meaningEn": "a root meaning to leap or jump",
+              "zhHint": "跳",
+              "note": "resilience 原义“弹回”；result 也来自“弹回来”的结果；assault 是“跳上去攻击”。"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "resilient",
+              "pos": "adj.",
+              "meaningEn": "able to recover quickly from difficulties",
+              "zhHint": "有韧性的；能恢复的"
+            },
+            {
+              "term": "resiliently",
+              "pos": "adv.",
+              "meaningEn": "in a way that shows resilience",
+              "zhHint": "有韧性地"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "resilience vs resistance",
+          "items": [
+            {
+              "term": "resistance",
+              "pos": "n.",
+              "meaningEn": "the ability to fight against something or refuse to accept it",
+              "zhHint": "抵抗；阻力",
+              "note": "resistance 是“顶住、抵抗”；resilience 是“受挫后恢复”。本文强调恢复能力，不是抵抗疾病。"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义表达",
+          "items": [
+            {
+              "term": "toughness",
+              "pos": "n.",
+              "meaningEn": "the ability to deal with difficult conditions",
+              "zhHint": "坚韧"
+            },
+            {
+              "term": "adaptability",
+              "pos": "n.",
+              "meaningEn": "the ability to change to suit new conditions",
+              "zhHint": "适应力"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "brisk walking",
+      "type": "collocation",
+      "pos": "n.",
+      "ipa": "/ˌbrɪsk ˈwɔːkɪŋ/",
+      "surfaceForms": ["brisk walking"],
+      "meaningInContext": "walking at a quick, energetic pace that raises the heart rate",
+      "zhHint": "快走",
+      "collocation": "a brisk walk / brisk walking",
+      "example": "Brisk walking, cycling, swimming, dancing, and many sports can raise the heart rate.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "brisk 不只修饰走路：brisk business 生意兴隆；brisk weather 天气清冷。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "brisk vs fast vs quick",
+          "items": [
+            {
+              "term": "fast",
+              "pos": "adj./adv.",
+              "meaningEn": "moving or happening at high speed",
+              "zhHint": "快的（地）",
+              "note": "fast 只强调速度；brisk 还带“轻快、有活力”的感觉。"
+            },
+            {
+              "term": "quick",
+              "pos": "adj.",
+              "meaningEn": "taking a short time",
+              "zhHint": "迅速的",
+              "note": "quick 强调用时短；brisk walking 强调步速快而有力。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a brisk walk",
+              "meaningEn": "a walk at a quick, energetic pace",
+              "zhHint": "一次快走"
+            },
+            {
+              "term": "brisk business",
+              "meaningEn": "a high level of activity in business",
+              "zhHint": "生意兴隆"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "常见运动方式",
+          "items": [
+            {
+              "term": "jogging",
+              "pos": "n.",
+              "meaningEn": "running slowly for exercise",
+              "zhHint": "慢跑"
+            },
+            {
+              "term": "cycling",
+              "pos": "n.",
+              "meaningEn": "riding a bicycle",
+              "zhHint": "骑车"
+            },
+            {
+              "term": "swimming",
+              "pos": "n.",
+              "meaningEn": "moving through water for exercise",
+              "zhHint": "游泳"
+            },
+            {
+              "term": "hiking",
+              "pos": "n.",
+              "meaningEn": "walking a long distance in nature",
+              "zhHint": "徒步"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "realistic",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/riːˈlɪstɪk/",
+      "surfaceForms": ["realistic"],
+      "meaningInContext": "sensible and possible to achieve in real life",
+      "zhHint": "现实的；可行的",
+      "collocation": "a realistic goal / be realistic about",
+      "example": "The best routine is usually one that is safe, repeated, and realistic enough to continue for years.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "这里不是“现实的=功利的”，而是“符合实际、可执行”。名词 realism，形容词 unrealistic。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "realism",
+              "pos": "n.",
+              "meaningEn": "the belief that things should be dealt with as they really are",
+              "zhHint": "现实主义；务实"
+            },
+            {
+              "term": "realist",
+              "pos": "n.",
+              "meaningEn": "a person who accepts situations as they really are",
+              "zhHint": "现实主义者"
+            },
+            {
+              "term": "realistically",
+              "pos": "adv.",
+              "meaningEn": "in a way that is sensible and possible",
+              "zhHint": "现实地"
+            },
+            {
+              "term": "unrealistic",
+              "pos": "adj.",
+              "meaningEn": "not sensible or not likely to be achieved",
+              "zhHint": "不切实际的"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "realistic vs practical vs feasible",
+          "items": [
+            {
+              "term": "practical",
+              "pos": "adj.",
+              "meaningEn": "useful and suitable for real situations",
+              "zhHint": "实用的；务实的",
+              "note": "practical 强调“好用、能落地”；realistic 强调“符合实际预期”。"
+            },
+            {
+              "term": "feasible",
+              "pos": "adj.",
+              "meaningEn": "possible to do successfully",
+              "zhHint": "可行的",
+              "note": "feasible 多用于方案、计划是否技术或资源上可行；realistic 也可用于目标和期待。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a realistic goal",
+              "meaningEn": "a goal that can actually be achieved",
+              "zhHint": "现实的目标"
+            },
+            {
+              "term": "be realistic about sth.",
+              "meaningEn": "to accept the true facts about a situation",
+              "zhHint": "对…保持现实态度"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "cause and effect",
+      "type": "collocation",
+      "pos": "n.",
+      "ipa": "/ˌkɔːz ænd ɪˈfekt/",
+      "surfaceForms": ["cause and effect"],
+      "meaningInContext": "the relationship between an action and the result it produces",
+      "zhHint": "因果（关系）",
+      "collocation": "cause and effect relationship",
+      "example": "Scientists are careful about cause and effect.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "科研语境的关键区分：correlation（相关）≠ causation（因果）。“Correlation does not imply causation.” 是高频学术表达。",
+      "expansionGroups": [
+        {
+          "kind": "contrast",
+          "title": "相关 vs 因果",
+          "items": [
+            {
+              "term": "correlation",
+              "pos": "n.",
+              "meaningEn": "a connection between two things that change together",
+              "zhHint": "相关性",
+              "note": "两件事同时变化不代表其中一个导致另一个。"
+            },
+            {
+              "term": "causation",
+              "pos": "n.",
+              "meaningEn": "the process by which one thing causes another",
+              "zhHint": "因果关系"
+            },
+            {
+              "term": "association",
+              "pos": "n.",
+              "meaningEn": "a link between two things, without proof of cause",
+              "zhHint": "关联",
+              "note": "be associated with 只说明“有关联”，不说明谁导致谁。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "cause and effect relationship",
+              "meaningEn": "a relationship in which one thing makes another happen",
+              "zhHint": "因果关系"
+            },
+            {
+              "term": "establish cause and effect",
+              "meaningEn": "to prove that one thing causes another",
+              "zhHint": "确立因果关系"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "科研论证词群",
+          "items": [
+            {
+              "term": "evidence",
+              "pos": "n.",
+              "meaningEn": "facts that show whether something is true",
+              "zhHint": "证据"
+            },
+            {
+              "term": "variable",
+              "pos": "n.",
+              "meaningEn": "a factor that can change in an experiment",
+              "zhHint": "变量"
+            },
+            {
+              "term": "bias",
+              "pos": "n.",
+              "meaningEn": "a factor that unfairly influences a result",
+              "zhHint": "偏差"
+            },
+            {
+              "term": "sample",
+              "pos": "n.",
+              "meaningEn": "a group of people or things studied in research",
+              "zhHint": "样本"
+            },
+            {
+              "term": "hypothesis",
+              "pos": "n.",
+              "meaningEn": "an idea that is tested by research",
+              "zhHint": "假设"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "investment",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪnˈvestmənt/",
+      "surfaceForms": ["investment"],
+      "meaningInContext": "a use of time, effort, or money that is expected to bring future benefit",
+      "zhHint": "投资；长期投入",
+      "collocation": "make an investment in / invest in",
+      "example": "It is also an investment in the network inside the brain.",
+      "sentenceId": "s18",
+      "isCore": true,
+      "note": "本文不是金融投资，而是“对大脑网络的长期投入”。invest in 可接时间、健康、教育。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "invest",
+              "pos": "v.",
+              "meaningEn": "to put money, time, or effort into something for future benefit",
+              "zhHint": "投资；投入"
+            },
+            {
+              "term": "investor",
+              "pos": "n.",
+              "meaningEn": "a person who invests money",
+              "zhHint": "投资者"
+            },
+            {
+              "term": "investing",
+              "pos": "n.",
+              "meaningEn": "the activity of putting money into something",
+              "zhHint": "投资行为"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "invest in",
+              "meaningEn": "to put money, time, or effort into something",
+              "zhHint": "在…上投入"
+            },
+            {
+              "term": "return on investment",
+              "meaningEn": "the benefit gained compared with what was put in",
+              "zhHint": "投资回报"
+            }
+          ]
+        },
+        {
+          "kind": "contrast",
+          "title": "investment vs expense",
+          "items": [
+            {
+              "term": "expense",
+              "pos": "n.",
+              "meaningEn": "money spent on something, seen as a cost",
+              "zhHint": "开支；花费",
+              "note": "expense 只看“花出去”；investment 强调“未来有回报”。本文用 investment 是为了说明运动有长期收益。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "aerobic activity",
+      "type": "collocation",
+      "pos": "n.",
+      "ipa": "/eəˈrəʊbɪk ækˈtɪvəti/",
+      "surfaceForms": ["aerobic activity"],
+      "meaningInContext": "exercise that raises the heart rate and makes the body use more oxygen",
+      "zhHint": "有氧活动",
+      "collocation": "aerobic exercise / aerobic capacity",
+      "example": "Aerobic activity challenges the heart and blood flow.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "aerobic 有氧的；anaerobic 无氧的。构词 aero-（空气）+ bio（生命）。",
+      "expansionGroups": [
+        {
+          "kind": "root",
+          "title": "aero- / bio- 词根",
+          "items": [
+            {
+              "term": "aero-",
+              "meaningEn": "a prefix meaning air",
+              "zhHint": "空气（前缀）",
+              "note": "aerobic 需要氧气；aeroplane 飞机；aerosol 气雾剂。"
+            },
+            {
+              "term": "bio-",
+              "meaningEn": "a prefix meaning life",
+              "zhHint": "生命（前缀）",
+              "note": "biology 生物学；biography 传记；antibiotic 抗生素。"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "aerobic vs anaerobic",
+          "items": [
+            {
+              "term": "anaerobic",
+              "pos": "adj.",
+              "meaningEn": "happening without oxygen",
+              "zhHint": "无氧的",
+              "note": "an-（无）+ aerobic。短跑、举重常被归为 anaerobic exercise。"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "训练类型",
+          "items": [
+            {
+              "term": "aerobic training",
+              "meaningEn": "training that improves the heart and lungs",
+              "zhHint": "有氧训练"
+            },
+            {
+              "term": "strength training",
+              "meaningEn": "training that makes muscles stronger",
+              "zhHint": "力量训练"
+            },
+            {
+              "term": "balance training",
+              "meaningEn": "training that improves steadiness",
+              "zhHint": "平衡训练"
+            },
+            {
+              "term": "flexibility training",
+              "meaningEn": "training that improves range of movement",
+              "zhHint": "柔韧训练"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "continuity",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌkɒntɪˈnjuːəti/",
+      "surfaceForms": ["continuity"],
+      "meaningInContext": "the quality of continuing without stopping or changing",
+      "zhHint": "连续性；持续性",
+      "collocation": "maintain continuity / break the continuity",
+      "example": "The important feature is continuity: a realistic routine repeated for years.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "与 consistency 易混：continuity 强调“不断、连续”；consistency 强调“前后一致、稳定”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "continue",
+              "pos": "v.",
+              "meaningEn": "to keep happening or doing something",
+              "zhHint": "继续"
+            },
+            {
+              "term": "continuous",
+              "pos": "adj.",
+              "meaningEn": "happening without a break",
+              "zhHint": "连续不断的"
+            },
+            {
+              "term": "continual",
+              "pos": "adj.",
+              "meaningEn": "happening repeatedly, often in an annoying way",
+              "zhHint": "反复不断的",
+              "note": "continuous 是“中间不停”；continual 是“一次又一次”。"
+            },
+            {
+              "term": "continuously",
+              "pos": "adv.",
+              "meaningEn": "without stopping",
+              "zhHint": "连续地"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "continuity vs consistency",
+          "items": [
+            {
+              "term": "consistency",
+              "pos": "n.",
+              "meaningEn": "the quality of staying the same or behaving in the same way",
+              "zhHint": "一致性；稳定性",
+              "note": "本文用 continuity，因为重点是“多年不断”；consistency 更强调标准、表现前后一致。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "maintain continuity",
+              "meaningEn": "to keep something going without interruption",
+              "zhHint": "保持连续性"
+            },
+            {
+              "term": "a sense of continuity",
+              "meaningEn": "the feeling that something continues steadily",
+              "zhHint": "连续感"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "abandon",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/əˈbændən/",
+      "surfaceForms": ["abandoned", "abandon"],
+      "meaningInContext": "to stop doing something or give it up completely",
+      "zhHint": "放弃；抛弃",
+      "collocation": "abandon a plan / abandon ship",
+      "example": "an extreme program that is abandoned after a month.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "abandon 比 give up 更彻底、更正式，也可指“遗弃（人/物）”。abandoned 被遗弃的；abandonment 放弃。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "abandoned",
+              "pos": "adj.",
+              "meaningEn": "left empty or no longer cared for",
+              "zhHint": "被遗弃的"
+            },
+            {
+              "term": "abandonment",
+              "pos": "n.",
+              "meaningEn": "the act of leaving something or giving it up",
+              "zhHint": "放弃；遗弃"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "abandon vs quit vs give up",
+          "items": [
+            {
+              "term": "quit",
+              "pos": "v.",
+              "meaningEn": "to leave a job or stop doing something",
+              "zhHint": "辞职；停止",
+              "note": "quit 多指辞去工作或戒掉习惯；abandon 指彻底丢下计划、项目或人。"
+            },
+            {
+              "term": "give up",
+              "pos": "phr. v.",
+              "meaningEn": "to stop trying to do something",
+              "zhHint": "放弃（努力）",
+              "note": "give up 更口语，侧重“不再努力”；abandon 更书面、更彻底。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "abandon a plan",
+              "meaningEn": "to stop carrying out a plan",
+              "zhHint": "放弃计划"
+            },
+            {
+              "term": "abandon ship",
+              "meaningEn": "to leave a ship that is sinking",
+              "zhHint": "弃船"
+            },
+            {
+              "term": "abandon hope",
+              "meaningEn": "to stop believing that something good will happen",
+              "zhHint": "放弃希望"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Exercise is usually discussed in relation to the heart, lungs, and muscles, so it does not affect the brain.",
+        "answer": false,
+        "evidenceSentenceId": "s1",
+        "explanation": "原文用 but 转折：the brain also benefits from movement。前半句只是“通常这样讨论”，不是结论；but 后面才是作者真正的观点。"
+      },
+      {
+        "id": "tf2",
+        "statement": "Myelin is a fatty layer that protects nerve cells and helps messages travel quickly.",
+        "answer": true,
+        "evidenceSentenceId": "s4",
+        "explanation": "s4 原句：myelin, a fatty layer that protects nerve cells and helps messages travel quickly，与题干完全对应。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Research has proven that better fitness directly causes healthier white matter.",
+        "answer": false,
+        "evidenceSentenceId": "s6",
+        "explanation": "原文是 has been associated with（与…相关），并且 although researchers continue to study the exact relationship 说明关系尚未确定。相关不等于因果，proven / directly causes 都属于过度推断。"
+      },
+      {
+        "id": "tf4",
+        "statement": "To protect the brain, exercise must be extreme and exhausting.",
+        "answer": false,
+        "evidenceSentenceId": "s11",
+        "explanation": "s11 明确说 activity does not have to be extreme；s12 还列举了快走、骑车、游泳等中等强度活动。"
+      },
+      {
+        "id": "tf5",
+        "statement": "A realistic routine repeated for years is more likely to protect resilience than an extreme program that is abandoned.",
+        "answer": true,
+        "evidenceSentenceId": "s22",
+        "explanation": "s22 原句：a realistic routine repeated for years is more likely to protect resilience than an extreme program that is abandoned after a month，题干只是压缩了时间状语。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "People who stay physically active may ______ important features of the brain as they age.",
+        "answer": "preserve",
+        "acceptedAnswers": ["preserve"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s2",
+        "explanation": "preserve = keep something in good condition；may 后接动词原形，所以用 preserve。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "Myelin often ______ with age, which can slow down communication between brain regions.",
+        "answer": "declines",
+        "acceptedAnswers": ["declines", "decline"],
+        "wordId": "v04",
+        "evidenceSentenceId": "s5",
+        "explanation": "decline with age = 随年龄退化；主语 myelin 是不可数名词，一般现在时用第三人称单数 declines。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Exercise can ______ strengthen attention and memory by improving mood and sleep.",
+        "answer": "indirectly",
+        "acceptedAnswers": ["indirectly"],
+        "wordId": "v07",
+        "evidenceSentenceId": "s9",
+        "explanation": "indirectly = 间接地；修饰动词 strengthen，说明运动不是直接作用于注意力，而是通过情绪和睡眠起作用。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "The best routine is safe, repeated, and ______ enough to continue for years.",
+        "answer": "realistic",
+        "acceptedAnswers": ["realistic"],
+        "wordId": "v10",
+        "evidenceSentenceId": "s14",
+        "explanation": "realistic = 符合实际、可执行的；realistic enough to continue for years 表示“现实到足以坚持多年”。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "Scientists are careful about cause and ______ when they compare active and inactive people.",
+        "answer": "effect",
+        "acceptedAnswers": ["effect"],
+        "wordId": "v11",
+        "evidenceSentenceId": "s15",
+        "explanation": "cause and effect 是固定搭配“因果关系”；s16 提到活跃者可能还有饮食、教育等差异，正说明不能简单归因。"
+      }
+    ],
+    "wordBank": [
+      "preserve",
+      "declines",
+      "indirectly",
+      "realistic",
+      "effect",
+      "resilience",
+      "inflammation",
+      "investment",
+      "continuity",
+      "abandon"
+    ]
+  }
+}

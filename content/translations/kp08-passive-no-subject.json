@@ -1,0 +1,703 @@
+{
+  "id": "kp08-passive-no-subject",
+  "category": "语态与句式",
+  "title": "必考点 08｜无主句（被动语态）",
+  "pattern": "加主语 people / we → 换成被动 be done → 或 There be",
+  "image": "/translations/kp08-00.png",
+  "rule": "中文常省略主语（「人们……」「把……」「创作了……」），英文必须补齐。课件三步：① 加主语（people / we / one）② 换成被动语态 be + 过去分词（六级翻译最常用）③ 或用 There be 句型。「被认为 / 被视为 / 被广泛用于」分别是 be regarded as / be viewed as / be widely used。",
+  "pitfalls": [
+    "中文无主语不等于英文可以没有主语",
+    "被动别漏 be 或用错分词：have been created，不是 have created（除非补主语）",
+    "「把鱼作为礼物送给」用 fish is often given to ... as a gift，被动后不再加直接宾语",
+    "widely 等副词放在 be 与过去分词之间：are widely used",
+    "完成时被动 have/has been done：The Beidou system has been widely used"
+  ],
+  "examples": [
+    {
+      "id": "kp08-e01",
+      "title": null,
+      "sourceZh": "人们创作了大量诗歌和绘画作品来赞美牡丹。",
+      "image": "/translations/kp08-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e01-s1",
+          "zh": "人们创作了大量诗歌和绘画作品来赞美牡丹。",
+          "reference": "A large number of poems and paintings have been created in praise of the peony.",
+          "focus": "无主句 → 完成时被动 have been created",
+          "note": "课件把 have been created 用红笔圈出；也可写 to honor the peony。",
+          "wordCards": [
+            {
+              "term": "create",
+              "pos": "v.",
+              "meaningInContext": "to make something new",
+              "zhHint": "创作；创造",
+              "collocation": "have been created / create jobs",
+              "note": "完成时被动 have been created。",
+              "surfaceForms": [
+                "creating",
+                "creates",
+                "created",
+                "create"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "creation",
+                      "pos": "n.",
+                      "meaningEn": "the act of making something new",
+                      "zhHint": "创作"
+                    },
+                    {
+                      "term": "creative",
+                      "pos": "adj.",
+                      "meaningEn": "able to produce new ideas",
+                      "zhHint": "有创造力的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "poem",
+              "pos": "n.",
+              "meaningInContext": "a piece of writing in verse",
+              "zhHint": "诗歌",
+              "collocation": "a large number of poems",
+              "note": "可数，用复数。",
+              "surfaceForms": [
+                "poeming",
+                "poemed",
+                "poems",
+                "poem"
+              ]
+            },
+            {
+              "term": "painting",
+              "pos": "n.",
+              "meaningInContext": "a picture made with paint",
+              "zhHint": "绘画作品",
+              "collocation": "poems and paintings",
+              "note": "与 poems 并列复数。",
+              "surfaceForms": [
+                "paintinging",
+                "paintinged",
+                "paintings",
+                "painting"
+              ]
+            },
+            {
+              "term": "praise",
+              "pos": "n./v.",
+              "meaningInContext": "to express admiration for someone or something",
+              "zhHint": "赞美",
+              "collocation": "in praise of / praise highly",
+              "note": "in praise of the peony = 来赞美牡丹。",
+              "surfaceForms": [
+                "praising",
+                "praises",
+                "praised",
+                "praise"
+              ]
+            },
+            {
+              "term": "peony",
+              "pos": "n.",
+              "meaningInContext": "a large showy garden flower",
+              "zhHint": "牡丹",
+              "collocation": "in praise of the peony",
+              "note": "中国文化高频意象。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "peonying",
+                "peonies",
+                "peonyed",
+                "peony"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "创作了大量诗歌和绘画作品",
+          "en": "A large number of poems and paintings have been created",
+          "note": "补主语或换被动，此处用完成时被动"
+        },
+        {
+          "chunk": "来赞美牡丹",
+          "en": "in praise of the peony",
+          "note": "目的状语，用介词短语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e02",
+      "title": null,
+      "sourceZh": "人们常用梅花装饰传统绘画和工艺品。",
+      "image": "/translations/kp08-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e02-s1",
+          "zh": "人们常用梅花装饰传统绘画和工艺品。",
+          "reference": "Plum blossoms are often used to decorate traditional paintings and handicrafts.",
+          "focus": "「人们常用……」→ be used to do",
+          "note": "把宾语「梅花」提前作主语，用 are often used to decorate，比补 people 更简洁。",
+          "wordCards": [
+            {
+              "term": "plum",
+              "pos": "n.",
+              "meaningInContext": "a small fruit tree with white or pink blossoms",
+              "zhHint": "梅；梅花",
+              "collocation": "plum blossoms",
+              "note": "plum blossoms 梅花。",
+              "surfaceForms": [
+                "pluming",
+                "plumed",
+                "plums",
+                "plum"
+              ]
+            },
+            {
+              "term": "decorate",
+              "pos": "v.",
+              "meaningInContext": "to make something look more attractive",
+              "zhHint": "装饰",
+              "collocation": "be used to decorate / decorate with",
+              "note": "被动 + 不定式 to decorate。",
+              "surfaceForms": [
+                "decorating",
+                "decorates",
+                "decorated",
+                "decorate"
+              ]
+            },
+            {
+              "term": "traditional",
+              "pos": "adj.",
+              "meaningInContext": "following customs passed down over time",
+              "zhHint": "传统的",
+              "collocation": "traditional Chinese culture / traditional customs",
+              "note": "形容词顺序：traditional 在 Chinese 前。",
+              "surfaceForms": [
+                "traditionaling",
+                "traditionaled",
+                "traditionals",
+                "traditional"
+              ]
+            },
+            {
+              "term": "handicraft",
+              "pos": "n.",
+              "meaningInContext": "an object made skilfully by hand",
+              "zhHint": "工艺品",
+              "collocation": "traditional paintings and handicrafts",
+              "note": "常用复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "handicrafting",
+                "handicrafted",
+                "handicrafts",
+                "handicraft"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e03",
+      "title": null,
+      "sourceZh": "方言通常被视为地方文化的载体。",
+      "image": "/translations/kp08-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e03-s1",
+          "zh": "方言通常被视为地方文化的载体。",
+          "reference": "Dialects are generally regarded as carriers of local culture.",
+          "focus": "be regarded as + 复数表语",
+          "note": "主语复数 Dialects，表语 carriers 也用复数。",
+          "wordCards": [
+            {
+              "term": "dialect",
+              "pos": "n.",
+              "meaningInContext": "a regional variety of a language",
+              "zhHint": "方言",
+              "collocation": "local dialects / dialect areas",
+              "note": "复数主语 Dialects 搭配 are。",
+              "surfaceForms": [
+                "dialecting",
+                "dialected",
+                "dialects",
+                "dialect"
+              ]
+            },
+            {
+              "term": "generally",
+              "pos": "adv.",
+              "meaningInContext": "in most cases; usually",
+              "zhHint": "通常；一般地",
+              "collocation": "are generally regarded as",
+              "note": "频度副词放在 be 与过去分词之间。",
+              "surfaceForms": [
+                "generallying",
+                "generallies",
+                "generallyed",
+                "generally"
+              ]
+            },
+            {
+              "term": "regard",
+              "pos": "v.",
+              "meaningInContext": "to consider or think of in a particular way",
+              "zhHint": "把……看作",
+              "collocation": "be regarded as / be viewed as",
+              "note": "「被认为」用被动 be regarded as，后面接名词短语。",
+              "surfaceForms": [
+                "regarding",
+                "regarded",
+                "regards",
+                "regard"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "consider",
+                      "pos": "v.",
+                      "meaningEn": "to think of as",
+                      "zhHint": "认为"
+                    },
+                    {
+                      "term": "view",
+                      "pos": "v.",
+                      "meaningEn": "to regard in a certain way",
+                      "zhHint": "视作"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "carrier",
+              "pos": "n.",
+              "meaningInContext": "something that carries or conveys something",
+              "zhHint": "载体",
+              "collocation": "carriers of local culture",
+              "note": "复数与复数主语 Dialects 呼应。",
+              "surfaceForms": [
+                "carriering",
+                "carriered",
+                "carriers",
+                "carrier"
+              ]
+            },
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e04",
+      "title": null,
+      "sourceZh": "成语在日常交流和文学作品中被广泛使用。",
+      "image": "/translations/kp08-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e04-s1",
+          "zh": "成语在日常交流和文学作品中被广泛使用。",
+          "reference": "Chinese idioms are widely used in daily communication and literary works.",
+          "focus": "are widely used in + 并列场合",
+          "note": "副词 widely 位于 be 与过去分词之间。",
+          "wordCards": [
+            {
+              "term": "idiom",
+              "pos": "n.",
+              "meaningInContext": "a fixed expression with a special meaning",
+              "zhHint": "成语",
+              "collocation": "Chinese idioms / a common idiom",
+              "note": "可数名词用复数。",
+              "surfaceForms": [
+                "idioming",
+                "idiomed",
+                "idioms",
+                "idiom"
+              ]
+            },
+            {
+              "term": "widely",
+              "pos": "adv.",
+              "meaningInContext": "by many people or in many places",
+              "zhHint": "广泛地",
+              "collocation": "are widely used / widely known",
+              "note": "副词位置在 be 与过去分词之间。",
+              "surfaceForms": [
+                "widelying",
+                "widelies",
+                "widelyed",
+                "widely"
+              ]
+            },
+            {
+              "term": "daily",
+              "pos": "adj.",
+              "meaningInContext": "happening every day",
+              "zhHint": "日常的",
+              "collocation": "daily communication / daily life",
+              "note": "daily 是形容词不是副词。",
+              "surfaceForms": [
+                "dailying",
+                "dailies",
+                "dailyed",
+                "daily"
+              ]
+            },
+            {
+              "term": "communication",
+              "pos": "n.",
+              "meaningInContext": "the act of sharing information",
+              "zhHint": "交流",
+              "collocation": "daily communication / communication skills",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "communicationing",
+                "communicationed",
+                "communications",
+                "communication"
+              ]
+            },
+            {
+              "term": "literary",
+              "pos": "adj.",
+              "meaningInContext": "connected with literature",
+              "zhHint": "文学的",
+              "collocation": "literary works / literary criticism",
+              "note": "易混：literal 是「字面的」，literary 是「文学的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "literarying",
+                "literaryed",
+                "literaries",
+                "literary"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "literary",
+                      "pos": "adj.",
+                      "meaningEn": "relating to literature",
+                      "zhHint": "文学的"
+                    },
+                    {
+                      "term": "literal",
+                      "pos": "adj.",
+                      "meaningEn": "following the exact meaning of words",
+                      "zhHint": "字面的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e05",
+      "title": null,
+      "sourceZh": "北斗系统已被广泛应用于交通、农业和灾害预警等领域。",
+      "image": "/translations/kp08-00.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e05-s1",
+          "zh": "北斗系统已被广泛应用于交通、农业和灾害预警等领域。",
+          "reference": "The Beidou system has been widely used in fields such as transportation, agriculture, and disaster warning.",
+          "focus": "has been widely used（完成时被动）",
+          "note": "课件只给了中文（截图底部被裁），译文为补全。「等领域」用 fields such as ...。",
+          "wordCards": [
+            {
+              "term": "widely",
+              "pos": "adv.",
+              "meaningInContext": "by many people or in many places",
+              "zhHint": "广泛地",
+              "collocation": "are widely used / widely known",
+              "note": "副词位置在 be 与过去分词之间。",
+              "surfaceForms": [
+                "widelying",
+                "widelies",
+                "widelyed",
+                "widely"
+              ]
+            },
+            {
+              "term": "transportation",
+              "pos": "n.",
+              "meaningInContext": "the moving of people or goods",
+              "zhHint": "交通；运输",
+              "collocation": "a transportation route / public transportation",
+              "note": "美式常用，英式 transport。",
+              "surfaceForms": [
+                "transportationing",
+                "transportationed",
+                "transportations",
+                "transportation"
+              ]
+            },
+            {
+              "term": "agriculture",
+              "pos": "n.",
+              "meaningInContext": "the practice of farming",
+              "zhHint": "农业",
+              "collocation": "transportation, agriculture and disaster warning",
+              "note": "与 transportation 并列。",
+              "surfaceForms": [
+                "agriculturing",
+                "agricultured",
+                "agricultures",
+                "agriculture"
+              ]
+            },
+            {
+              "term": "disaster",
+              "pos": "n.",
+              "meaningInContext": "a sudden event causing great damage",
+              "zhHint": "灾害",
+              "collocation": "disaster warning / natural disasters",
+              "note": "作定语修饰 warning。",
+              "surfaceForms": [
+                "disastering",
+                "disastered",
+                "disasters",
+                "disaster"
+              ]
+            },
+            {
+              "term": "warning",
+              "pos": "n.",
+              "meaningInContext": "a notice telling people about possible danger",
+              "zhHint": "预警",
+              "collocation": "disaster warning / early warning",
+              "note": "不可数或单数作定语。",
+              "surfaceForms": [
+                "warninging",
+                "warninged",
+                "warnings",
+                "warning"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e06",
+      "title": null,
+      "sourceZh": "春节期间，常把鱼作为礼物送给亲朋好友。",
+      "image": "/translations/kp08-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e06-s1",
+          "zh": "春节期间，常把鱼作为礼物送给亲朋好友。",
+          "reference": "During the Spring Festival, fish is often given to relatives and friends as a gift.",
+          "focus": "「把……送给」→ be given to ... as a gift",
+          "note": "「把」字句无主语，把宾语 fish 提前作主语；被动后不再加直接宾语。",
+          "wordCards": [
+            {
+              "term": "relative",
+              "pos": "n.",
+              "meaningInContext": "a member of your family",
+              "zhHint": "亲戚",
+              "collocation": "relatives and friends",
+              "note": "「亲朋好友」relatives and friends。",
+              "surfaceForms": [
+                "relativing",
+                "relatived",
+                "relatives",
+                "relative"
+              ]
+            },
+            {
+              "term": "gift",
+              "pos": "n.",
+              "meaningInContext": "something given to someone",
+              "zhHint": "礼物",
+              "collocation": "as a gift / give a gift",
+              "note": "as a gift 作状语。",
+              "surfaceForms": [
+                "gifting",
+                "gifted",
+                "gifts",
+                "gift"
+              ]
+            },
+            {
+              "term": "give",
+              "pos": "v.",
+              "meaningInContext": "to hand something to someone",
+              "zhHint": "给；赠送",
+              "collocation": "is often given to / give as a gift",
+              "note": "被动 is given to，后面不再加直接宾语。",
+              "surfaceForms": [
+                "giving",
+                "given",
+                "gives",
+                "gived",
+                "give",
+                "gave"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp08-e07",
+      "title": null,
+      "sourceZh": "南京长江大桥被认为是中国桥梁建设史上的一座里程碑。",
+      "image": "/translations/kp08-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp08-e07-s1",
+          "zh": "南京长江大桥被认为是中国桥梁建设史上的一座里程碑。",
+          "reference": "The Nanjing Yangtze River Bridge is regarded as a milestone in the history of bridge construction in China.",
+          "focus": "be regarded as + a milestone in the history of",
+          "note": "课件高亮了 is regarded as；「桥梁建设史」the history of bridge construction。",
+          "wordCards": [
+            {
+              "term": "regard",
+              "pos": "v.",
+              "meaningInContext": "to consider or think of in a particular way",
+              "zhHint": "把……看作",
+              "collocation": "be regarded as / be viewed as",
+              "note": "「被认为」用被动 be regarded as，后面接名词短语。",
+              "surfaceForms": [
+                "regarding",
+                "regarded",
+                "regards",
+                "regard"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "consider",
+                      "pos": "v.",
+                      "meaningEn": "to think of as",
+                      "zhHint": "认为"
+                    },
+                    {
+                      "term": "view",
+                      "pos": "v.",
+                      "meaningEn": "to regard in a certain way",
+                      "zhHint": "视作"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "milestone",
+              "pos": "n.",
+              "meaningInContext": "an important event or stage in development",
+              "zhHint": "里程碑",
+              "collocation": "a milestone in the history of",
+              "note": "常搭配 in the history of。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "milestoning",
+                "milestoned",
+                "milestones",
+                "milestone"
+              ]
+            },
+            {
+              "term": "construction",
+              "pos": "n.",
+              "meaningInContext": "the process of building something",
+              "zhHint": "建设；建造",
+              "collocation": "bridge construction / under construction",
+              "note": "桥梁建设史 the history of bridge construction。",
+              "surfaceForms": [
+                "constructioning",
+                "constructioned",
+                "constructions",
+                "construction"
+              ]
+            },
+            {
+              "term": "bridge",
+              "pos": "n.",
+              "meaningInContext": "a structure built over a river or road",
+              "zhHint": "桥",
+              "collocation": "the Nanjing Yangtze River Bridge",
+              "note": "专有名词大写。",
+              "surfaceForms": [
+                "bridging",
+                "bridges",
+                "bridged",
+                "bridge"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "id": "kp01-one-of-plural",
+  "category": "数量与范围",
+  "title": "必考点 01｜「……之一」one of + 名词复数",
+  "pattern": "one of + the + (最高级/数词) + 复数名词 + 单数谓语",
+  "image": "/translations/kp01-00.png",
+  "rule": "中文「……之一」固定译作 one of + 复数名词；of 前后都是名词，of 后必须用可数名词复数，主句谓语与 one 保持一致用单数。修饰成分里若带动词，改写成定语从句 which/that 或分词短语，不要硬塞两个谓语。课件三步法：① 找主干（谁是什么 / 谁做什么 / 什么被做，先定句型）② 添枝加叶（挂上「统治中国 276 年」「社会较为稳定」等修饰成分）③ 检查回读（主谓一致、单复数、时态）。常用形容词：stable / ancient / natural / rich / prosperous。",
+  "pitfalls": [
+    "one of 后必须接复数名词：one of the four classic novels，不能写 one of the four classic novel",
+    "主句谓语用单数：The Ming Dynasty is regarded as one of ...；只有定语从句的谓语才随复数名词",
+    "「被认为 / 被视为」用被动 be regarded as / be known as，别写主动",
+    "修饰成分带动词时用定语从句或非谓语（making it one of ...），不要连写两个谓语",
+    "最高级前加 the：one of the longest man-made rivers"
+  ],
+  "examples": [
+    {
+      "id": "kp01-e01",
+      "title": null,
+      "sourceZh": "《水浒传》是中国文学四大经典小说之一。",
+      "image": "/translations/kp01-00.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e01-s1",
+          "zh": "《水浒传》是中国文学四大经典小说之一。",
+          "reference": "Water Margin is one of the four great classic novels of Chinese literature.",
+          "focus": "one of + the + 数词 + 复数名词",
+          "note": "课件只给了中文，译文为补全。「四大经典小说」是 of 的宾语，必须用复数 novels；《水浒传》通用译名 Water Margin。",
+          "wordCards": [
+            {
+              "term": "classic",
+              "pos": "adj./n.",
+              "meaningInContext": "of lasting value and recognised excellence; a work of that kind",
+              "zhHint": "经典的；经典作品",
+              "collocation": "a classic novel / classic literature",
+              "note": "四大经典小说 = the four great classic novels，名词必须复数。",
+              "surfaceForms": [
+                "classicing",
+                "classiced",
+                "classics",
+                "classic"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "canonical",
+                      "pos": "adj.",
+                      "meaningEn": "belonging to an accepted standard",
+                      "zhHint": "典范的"
+                    },
+                    {
+                      "term": "timeless",
+                      "pos": "adj.",
+                      "meaningEn": "not affected by the passage of time",
+                      "zhHint": "经久不衰的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "novel",
+              "pos": "n.",
+              "meaningInContext": "a long fictional story in book form",
+              "zhHint": "小说",
+              "collocation": "a classic novel / historical novels",
+              "note": "one of 后接复数 novels。",
+              "surfaceForms": [
+                "noveling",
+                "noveled",
+                "novels",
+                "novel"
+              ]
+            },
+            {
+              "term": "literature",
+              "pos": "n.",
+              "meaningInContext": "written works considered as an art form",
+              "zhHint": "文学；文学作品",
+              "collocation": "Chinese literature / literary works",
+              "note": "不可数名词，不加 s。",
+              "surfaceForms": [
+                "literaturing",
+                "literatures",
+                "literatured",
+                "literature"
+              ]
+            },
+            {
+              "term": "great",
+              "pos": "adj.",
+              "meaningInContext": "of outstanding importance or quality",
+              "zhHint": "重大的；伟大的",
+              "collocation": "the four great classic novels",
+              "note": "固定译法里用 great 不用 big。",
+              "surfaceForms": [
+                "greating",
+                "greated",
+                "greats",
+                "great"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "《水浒传》",
+          "en": "Water Margin",
+          "note": "主语，书名用通用译名"
+        },
+        {
+          "chunk": "是……之一",
+          "en": "is one of",
+          "note": "谓语用单数 is"
+        },
+        {
+          "chunk": "四大经典小说",
+          "en": "the four great classic novels",
+          "note": "复数名词，前面加 the"
+        },
+        {
+          "chunk": "中国文学",
+          "en": "of Chinese literature",
+          "note": "范围定语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp01-e02",
+      "title": null,
+      "sourceZh": "明朝统治中国 276 年，被认为是中国历史上社会较为稳定的时期之一。",
+      "image": "/translations/kp01-01.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e02-s1",
+          "zh": "明朝统治中国 276 年，被认为是中国历史上社会较为稳定的时期之一。",
+          "reference": "The Ming Dynasty, which ruled China for 276 years, is regarded as one of the relatively stable periods in Chinese history.",
+          "focus": "定语从句 + be regarded as + one of + 复数名词",
+          "note": "前半句含动词「统治」，用 which 引导定语从句挂到主语后；主句仍是单数 is regarded。课件标注的 Be done 就是提醒用被动。截图英文被截断，此处按中文补全。",
+          "wordCards": [
+            {
+              "term": "dynasty",
+              "pos": "n.",
+              "meaningInContext": "a line of rulers from the same family",
+              "zhHint": "朝代；王朝",
+              "collocation": "the Ming Dynasty / the Sui Dynasty",
+              "note": "朝代名前加 the、首字母大写。",
+              "surfaceForms": [
+                "dynasty",
+                "dynasties"
+              ]
+            },
+            {
+              "term": "rule",
+              "pos": "v.",
+              "meaningInContext": "to govern a country or people",
+              "zhHint": "统治；治理",
+              "collocation": "rule China for 276 years",
+              "note": "前半句带动词，用 which ruled 定语从句挂到主语后。",
+              "surfaceForms": [
+                "ruling",
+                "rules",
+                "ruled",
+                "rule"
+              ]
+            },
+            {
+              "term": "regard",
+              "pos": "v.",
+              "meaningInContext": "to consider or think of in a particular way",
+              "zhHint": "把……看作",
+              "collocation": "be regarded as / be viewed as",
+              "note": "「被认为」用被动 be regarded as，后面接名词短语。",
+              "surfaceForms": [
+                "regarding",
+                "regarded",
+                "regards",
+                "regard"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "consider",
+                      "pos": "v.",
+                      "meaningEn": "to think of as",
+                      "zhHint": "认为"
+                    },
+                    {
+                      "term": "view",
+                      "pos": "v.",
+                      "meaningEn": "to regard in a certain way",
+                      "zhHint": "视作"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "relatively",
+              "pos": "adv.",
+              "meaningInContext": "in comparison with something else; fairly",
+              "zhHint": "相对地；比较地",
+              "collocation": "relatively stable / relatively low",
+              "note": "修饰形容词，别写成 relative stable。",
+              "surfaceForms": [
+                "relativelying",
+                "relativelyed",
+                "relativelies",
+                "relatively"
+              ]
+            },
+            {
+              "term": "stable",
+              "pos": "adj.",
+              "meaningInContext": "not likely to change or fail",
+              "zhHint": "稳定的",
+              "collocation": "a relatively stable period / stable society",
+              "note": "课件给的常用形容词之一。",
+              "surfaceForms": [
+                "stabling",
+                "stables",
+                "stabled",
+                "stable"
+              ]
+            },
+            {
+              "term": "period",
+              "pos": "n.",
+              "meaningInContext": "a length of time in history",
+              "zhHint": "时期",
+              "collocation": "a stable period / periods in Chinese history",
+              "note": "one of 后必须用复数 periods。",
+              "surfaceForms": [
+                "perioding",
+                "perioded",
+                "periods",
+                "period"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp01-e03",
+      "title": null,
+      "sourceZh": "珠江三角洲已成为中国乃至世界主要经济区域和制造业中心之一。",
+      "image": "/translations/kp01-02.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e03-s1",
+          "zh": "珠江三角洲已成为中国乃至世界主要经济区域和制造业中心之一。",
+          "reference": "The Pearl River Delta has become one of the major economic regions and manufacturing centers in China and even the world.",
+          "focus": "has become（现在完成时）+ one of + 并列复数名词",
+          "note": "「已成为」强调对现在的影响，用 has become（become / became / become）；of 后接两个并列复数名词 regions and centers。截图右侧截掉了「乃至世界」，已补全。",
+          "wordCards": [
+            {
+              "term": "delta",
+              "pos": "n.",
+              "meaningInContext": "a triangular area where a river splits before reaching the sea",
+              "zhHint": "三角洲",
+              "collocation": "the Pearl River Delta",
+              "note": "专有名词各词首字母大写。",
+              "surfaceForms": [
+                "deltaing",
+                "deltaed",
+                "deltas",
+                "delta"
+              ]
+            },
+            {
+              "term": "become",
+              "pos": "v.",
+              "meaningInContext": "to start to be something",
+              "zhHint": "成为",
+              "collocation": "has become one of / become popular",
+              "note": "「已成为」用现在完成时 has become；三态 become/became/become。",
+              "surfaceForms": [
+                "becoming",
+                "becomes",
+                "becomed",
+                "become",
+                "became"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "不规则变化",
+                  "items": [
+                    {
+                      "term": "become",
+                      "pos": "v.",
+                      "meaningEn": "原形",
+                      "zhHint": "成为"
+                    },
+                    {
+                      "term": "became",
+                      "pos": "v.",
+                      "meaningEn": "过去式",
+                      "zhHint": "成为了"
+                    },
+                    {
+                      "term": "become",
+                      "pos": "v.",
+                      "meaningEn": "过去分词",
+                      "zhHint": "已成为"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "major",
+              "pos": "adj.",
+              "meaningInContext": "important or large in scale",
+              "zhHint": "主要的；重大的",
+              "collocation": "major economic regions / a major role",
+              "note": "比 important 更强调规模。",
+              "surfaceForms": [
+                "majoring",
+                "majored",
+                "majors",
+                "major"
+              ]
+            },
+            {
+              "term": "economic",
+              "pos": "adj.",
+              "meaningInContext": "connected with the economy",
+              "zhHint": "经济的",
+              "collocation": "economic regions / economic growth",
+              "note": "易混：economical 是「节约的」，不是「经济的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "economicing",
+                "economiced",
+                "economics",
+                "economic"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "economic",
+                      "pos": "adj.",
+                      "meaningEn": "relating to the economy",
+                      "zhHint": "经济上的"
+                    },
+                    {
+                      "term": "economical",
+                      "pos": "adj.",
+                      "meaningEn": "not wasting money or resources",
+                      "zhHint": "节约的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "region",
+              "pos": "n.",
+              "meaningInContext": "a large area of a country or the world",
+              "zhHint": "区域；地区",
+              "collocation": "economic regions / southern regions",
+              "note": "与 areas / zones 近义，one of 后用复数。",
+              "surfaceForms": [
+                "regioning",
+                "regioned",
+                "regions",
+                "region"
+              ]
+            },
+            {
+              "term": "manufacturing",
+              "pos": "n.",
+              "meaningInContext": "the business of making goods in factories",
+              "zhHint": "制造业",
+              "collocation": "manufacturing centers / manufacturing industry",
+              "note": "作定语修饰 centers，本身不加 s。",
+              "surfaceForms": [
+                "manufacturinging",
+                "manufacturinged",
+                "manufacturings",
+                "manufacturing"
+              ]
+            },
+            {
+              "term": "center",
+              "pos": "n.",
+              "meaningInContext": "a place where a particular activity is concentrated",
+              "zhHint": "中心",
+              "collocation": "manufacturing centers / a shopping center",
+              "note": "与 regions 并列，同样用复数。",
+              "surfaceForms": [
+                "centering",
+                "centered",
+                "centers",
+                "center"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp01-e04",
+      "title": null,
+      "sourceZh": "黄山湿润的气候适宜茶树生长，使其成为中国主要产茶区之一。",
+      "image": "/translations/kp01-03.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e04-s1",
+          "zh": "黄山湿润的气候适宜茶树生长，使其成为中国主要产茶区之一。",
+          "reference": "The humid climate of Huangshan is suitable for the growth of tea trees, making it one of China's major tea-producing areas.",
+          "focus": "结果状语 making it one of ...",
+          "note": "后半句没有主语，用现在分词 making 作结果状语，避免写成两个并列谓语；「产茶区」是复合形容词 + 复数名词。课件只给了中文，译文为补全。",
+          "wordCards": [
+            {
+              "term": "humid",
+              "pos": "adj.",
+              "meaningInContext": "containing a lot of moisture in the air",
+              "zhHint": "湿润的",
+              "collocation": "a humid climate / humid air",
+              "note": "形容气候，别与 wet（湿透）混用。",
+              "surfaceForms": [
+                "humiding",
+                "humided",
+                "humids",
+                "humid"
+              ]
+            },
+            {
+              "term": "climate",
+              "pos": "n.",
+              "meaningInContext": "the usual weather conditions of a place",
+              "zhHint": "气候",
+              "collocation": "a humid climate / climate change",
+              "note": "climate 是长期气候，weather 是短期天气。",
+              "surfaceForms": [
+                "climating",
+                "climates",
+                "climated",
+                "climate"
+              ]
+            },
+            {
+              "term": "suitable",
+              "pos": "adj.",
+              "meaningInContext": "right for a particular purpose",
+              "zhHint": "适宜的",
+              "collocation": "be suitable for / suitable for growth",
+              "note": "固定搭配 suitable for + 名词。",
+              "surfaceForms": [
+                "suitabling",
+                "suitabled",
+                "suitables",
+                "suitable"
+              ]
+            },
+            {
+              "term": "growth",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or increasing",
+              "zhHint": "生长；增长",
+              "collocation": "the growth of tea trees / economic growth",
+              "note": "with the growth of ... 常用来译「随着……的发展」。",
+              "surfaceForms": [
+                "growthing",
+                "growthed",
+                "growths",
+                "growth"
+              ]
+            },
+            {
+              "term": "tea-producing",
+              "pos": "adj.",
+              "meaningInContext": "where tea is produced",
+              "zhHint": "产茶的",
+              "collocation": "a tea-producing area",
+              "note": "复合形容词用连字符，中心词 area 用复数。",
+              "surfaceForms": [
+                "tea-producing"
+              ]
+            },
+            {
+              "term": "area",
+              "pos": "n.",
+              "meaningInContext": "a particular part of a place",
+              "zhHint": "地区；区域",
+              "collocation": "tea-producing areas / rural areas",
+              "note": "one of 后用复数 areas。",
+              "surfaceForms": [
+                "areaing",
+                "areaed",
+                "areas",
+                "area"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp01-e05",
+      "title": null,
+      "sourceZh": "京杭大运河是世界上最长的人工河流之一。",
+      "image": "/translations/kp01-04.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e05-s1",
+          "zh": "京杭大运河是世界上最长的人工河流之一。",
+          "reference": "The Beijing-Hangzhou Grand Canal is one of the longest man-made rivers in the world.",
+          "focus": "one of the + 最高级 + 复数名词",
+          "note": "最高级 longest 前必须加 the，river 用复数；「人工的」用 man-made 或 artificial。课件只给了中文，译文为补全。",
+          "wordCards": [
+            {
+              "term": "canal",
+              "pos": "n.",
+              "meaningInContext": "a man-made waterway",
+              "zhHint": "运河",
+              "collocation": "the Grand Canal / the Beijing-Hangzhou Grand Canal",
+              "note": "专有名词首字母大写。",
+              "surfaceForms": [
+                "canaling",
+                "canaled",
+                "canals",
+                "canal"
+              ]
+            },
+            {
+              "term": "man-made",
+              "pos": "adj.",
+              "meaningInContext": "made by people rather than formed naturally",
+              "zhHint": "人工的；人造的",
+              "collocation": "a man-made river / man-made lakes",
+              "note": "同义 artificial；别写成 man made（作定语需连字符）。",
+              "surfaceForms": [
+                "man-made"
+              ]
+            },
+            {
+              "term": "long",
+              "pos": "adj.",
+              "meaningInContext": "measuring a great distance or time",
+              "zhHint": "长的",
+              "collocation": "the longest river / a long history",
+              "note": "最高级 longest 前必须加 the。",
+              "surfaceForms": [
+                "long",
+                "longer",
+                "longest"
+              ]
+            },
+            {
+              "term": "river",
+              "pos": "n.",
+              "meaningInContext": "a large natural flow of water",
+              "zhHint": "河流",
+              "collocation": "man-made rivers / the Yangtze River",
+              "note": "one of the longest ... rivers 用复数。",
+              "surfaceForms": [
+                "rivering",
+                "rivered",
+                "rivers",
+                "river"
+              ]
+            },
+            {
+              "term": "world",
+              "pos": "n.",
+              "meaningInContext": "the earth and all its people",
+              "zhHint": "世界",
+              "collocation": "in the world / around the world",
+              "note": "范围状语用 in the world。",
+              "surfaceForms": [
+                "worlding",
+                "worlded",
+                "worlds",
+                "world"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp01-e06",
+      "title": null,
+      "sourceZh": "粤港澳大湾区是中国开放程度最高、经济活力最强的区域之一。",
+      "image": "/translations/kp01-05.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp01-e06-s1",
+          "zh": "粤港澳大湾区是中国开放程度最高、经济活力最强的区域之一。",
+          "reference": "The Guangdong-Hong Kong-Macao Greater Bay Area is one of the most open and economically dynamic regions in China.",
+          "focus": "并列最高级 + one of + 复数名词",
+          "note": "「开放程度最高、经济活力最强」两个最高级并列修饰同一个复数名词 regions；「经济活力强」用副词 economically 修饰 dynamic。截图只显示到 is one of the，已补全。",
+          "wordCards": [
+            {
+              "term": "bay",
+              "pos": "n.",
+              "meaningInContext": "a part of the sea partly enclosed by land",
+              "zhHint": "湾；海湾",
+              "collocation": "the Greater Bay Area",
+              "note": "粤港澳大湾区固定译名含 Greater Bay Area。",
+              "surfaceForms": [
+                "baying",
+                "bayed",
+                "bays",
+                "bay"
+              ]
+            },
+            {
+              "term": "open",
+              "pos": "adj.",
+              "meaningInContext": "welcoming outside trade, ideas or people",
+              "zhHint": "开放的",
+              "collocation": "the most open regions / an open market",
+              "note": "此处不是「打开」，是「开放程度」。",
+              "surfaceForms": [
+                "opening",
+                "opened",
+                "opens",
+                "open"
+              ]
+            },
+            {
+              "term": "dynamic",
+              "pos": "adj.",
+              "meaningInContext": "full of energy and activity",
+              "zhHint": "有活力的",
+              "collocation": "economically dynamic / a dynamic city",
+              "note": "「经济活力强」用副词 economically 修饰。",
+              "surfaceForms": [
+                "dynamicing",
+                "dynamiced",
+                "dynamics",
+                "dynamic"
+              ]
+            },
+            {
+              "term": "economically",
+              "pos": "adv.",
+              "meaningInContext": "in a way related to the economy",
+              "zhHint": "在经济上",
+              "collocation": "economically dynamic / economically developed",
+              "note": "修饰形容词用副词。",
+              "surfaceForms": [
+                "economicallying",
+                "economicallyed",
+                "economicallies",
+                "economically"
+              ]
+            },
+            {
+              "term": "region",
+              "pos": "n.",
+              "meaningInContext": "a large area of a country or the world",
+              "zhHint": "区域；地区",
+              "collocation": "economic regions / southern regions",
+              "note": "与 areas / zones 近义，one of 后用复数。",
+              "surfaceForms": [
+                "regioning",
+                "regioned",
+                "regions",
+                "region"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

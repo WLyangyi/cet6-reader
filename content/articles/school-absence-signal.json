@@ -1,0 +1,2009 @@
+{
+  "schemaVersion": 1,
+  "id": "school-absence-signal",
+  "title": "What School Absences Really Signal",
+  "titleZh": "缺课到底在发出什么信号",
+  "source": "2025 年 6 月 CET-6 第一套 · Questions 46–50",
+  "difficulty": "CET-6",
+  "wordCount": 444,
+  "tags": ["education", "school attendance", "social science"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Nationally, one in six children miss 15 or more days of school in a year.",
+          "translation": "在全美范围内，每六个孩子中就有一个一年缺课 15 天或更多。"
+        },
+        {
+          "id": "s2",
+          "text": "Education officials have deplored all this missed instruction.",
+          "translation": "教育官员对这么多被错过的教学时间表示痛惜。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "text": "These chronically absent students suffer academically because of all the classroom instruction they miss out on.",
+          "translation": "这些长期缺课的学生在学业上受损，因为他们错过了大量课堂教学。"
+        },
+        {
+          "id": "s4",
+          "text": "In 2015, the U.S. secretary of education responded to this crisis, urging communities to support every student to attend every day and be successful in school.",
+          "translation": "2015 年，美国教育部长对这一危机作出回应，敦促社区支持每个学生每天到校并在校表现良好。"
+        },
+        {
+          "id": "s5",
+          "text": "His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement.",
+          "translation": "他在公开信中指出，一年中因任何原因——无论请假与否——缺课达到 10%，都是学业成绩偏低的主要原因。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "text": "Worrying about whether children attend school makes sense.",
+          "translation": "担心孩子是否到校上课是有道理的。"
+        },
+        {
+          "id": "s7",
+          "text": "After all, if students don't show up, teachers can't teach them.",
+          "translation": "毕竟，如果学生不来，老师就没法教他们。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s8",
+          "text": "But what if America's attendance crisis is about much more than students missing class?",
+          "translation": "但如果美国的出勤危机远不只是学生缺课呢？"
+        },
+        {
+          "id": "s9",
+          "text": "What if, instead, it is a reflection of family and community crises these students face—such as being ejected from the family apartment, fearing for their safety in their neighborhood or suffering an illness?",
+          "translation": "如果它反映的其实是这些学生所面对的家庭和社区危机——比如被赶出家庭住所、担心社区里的人身安全，或遭受疾病——那又当如何？"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s10",
+          "text": "As social scientists we investigated how excused and unexcused absences relate to children's academic achievement.",
+          "translation": "作为社会科学家，我们研究了请假缺课与无故缺课分别与儿童学业成绩之间的关系。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s11",
+          "text": "We find that absences excused by a parent do little to harm children's learning.",
+          "translation": "我们发现，由家长请假的缺课几乎不会损害孩子的学习。"
+        },
+        {
+          "id": "s12",
+          "text": "In fact, children with no unexcused absences—but 15 to 18 excused absences—have test scores equal to their peers who have no absences.",
+          "translation": "事实上，没有无故缺课、但有 15 到 18 次请假缺课的孩子，其考试成绩与从未缺课的同龄人相当。"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "sentences": [
+        {
+          "id": "s13",
+          "text": "Meanwhile, the average child with even just one unexcused absence does much worse academically than peers with none.",
+          "translation": "与此同时，哪怕只有一次无故缺课，普通孩子在学业上的表现也明显差于没有无故缺课的同龄人。"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "sentences": [
+        {
+          "id": "s14",
+          "text": "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships.",
+          "translation": "我们认为，无故缺课是一个强烈信号，说明孩子和家庭面临诸多挑战，包括经济和医疗方面的困难。"
+        },
+        {
+          "id": "s15",
+          "text": "Unexcused absences can be a powerful signal of how those out-of-school challenges affect children's academic progress.",
+          "translation": "无故缺课可以有力地说明这些校外挑战如何影响孩子的学业进步。"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "sentences": [
+        {
+          "id": "s16",
+          "text": "Our evidence suggests unexcused absences are problematic, but for a different reason than people often think.",
+          "translation": "我们的证据表明，无故缺课确实有问题，但原因与人们通常以为的不同。"
+        },
+        {
+          "id": "s17",
+          "text": "Absence from school, and especially unexcused absence, matters mainly as a signal of many crises children and their families may be facing.",
+          "translation": "缺课，尤其是无故缺课，其重要性主要在于它是孩子及其家庭可能正面临诸多危机的一个信号。"
+        },
+        {
+          "id": "s18",
+          "text": "It matters less as a cause of lower student achievement due to missed instruction.",
+          "translation": "相比之下，它作为“因错过教学而导致成绩下降的原因”这一层意义较小。"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "sentences": [
+        {
+          "id": "s19",
+          "text": "How we choose to think of school absences matters for educational policy.",
+          "translation": "我们如何看待缺课，对教育政策有影响。"
+        },
+        {
+          "id": "s20",
+          "text": "School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences.",
+          "translation": "学校出勤政策通常要求学校和家庭为孩子缺课的天数负责，无论这些缺课是请假还是无故。"
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "sentences": [
+        {
+          "id": "s21",
+          "text": "These policies assume that missing school for any reason harms children academically because they are missing classroom instruction.",
+          "translation": "这些政策假定，因任何原因缺课都会损害孩子的学业，因为他们错过了课堂教学。"
+        },
+        {
+          "id": "s22",
+          "text": "They also assume that schools will be able to effectively intervene by reducing student absences.",
+          "translation": "它们还假定学校能够通过减少学生缺课来进行有效干预。"
+        },
+        {
+          "id": "s23",
+          "text": "We find neither to be the case.",
+          "translation": "我们发现这两种假设都不成立。"
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "sentences": [
+        {
+          "id": "s24",
+          "text": "As a result, these attendance policies end up disproportionately punishing families dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often.",
+          "translation": "结果，这些出勤政策最终过度惩罚了那些正在应对生活中校外危机的家庭，并向为这些家庭服务的学校施压，要求让学生更频繁地到校。"
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "sentences": [
+        {
+          "id": "s25",
+          "text": "We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most.",
+          "translation": "我们反而建议把无故缺课当作一个信号，将资源引导到最需要它们的儿童和家庭身上。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s1",
+      "kind": "exam-tip",
+      "title": "one in six 的比例表达与主谓一致",
+      "body": "one in six children 表示“每六个孩子中有一个”。虽然中心词是 one，但日常和考试英语中常按“复数群体”处理，谓语用复数 miss；正式文体也可用单数 misses。阅读时重点是比例含义：约 16.7% 的孩子一年缺课 15 天以上。",
+      "example": "One in five adults say they feel lonely."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s3",
+      "kind": "grammar",
+      "title": "because of + 名词短语，而不是从句",
+      "body": "because of all the classroom instruction they miss out on 中，because of 后接名词短语，中心词 instruction 被定语从句 they miss out on 修饰。若用 because，则必须接完整句子：because they miss out on classroom instruction。考试常在这里设错。",
+      "example": "They fell behind because of the lessons they missed."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s5",
+      "kind": "exam-tip",
+      "title": "动名词主语 + 破折号插入 + 主谓一致",
+      "body": "主语是动名词短语 missing 10% of school days in a year for any reason，谓语用单数 is。两个破折号之间的 excused or unexcused 是插入成分，补充说明 any reason，阅读时可先跳过。a primary cause of 表示“主要原因之一”，比 the main cause 留有余地。",
+      "example": "Missing a week of class for any reason—valid or not—is a warning sign."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s9",
+      "kind": "grammar",
+      "title": "What if 假设句 + such as 后的平行结构",
+      "body": "What if...? 用来提出另一种解释，相当于“如果……又当如何？”。such as 后接三个动名词短语：being ejected..., fearing..., (or) suffering...，结构平行。fearing for their safety 中 for 表示“为……担忧”。",
+      "example": "What if the problem is not laziness but a lack of support—such as working long hours, caring for family, or facing illness?"
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s12",
+      "kind": "exam-tip",
+      "title": "破折号插入 + peers who have none 的替代",
+      "body": "children with no unexcused absences—but 15 to 18 excused absences—have... 破折号中间是对前面的修正：重点不是“没缺课”，而是“没有无故缺课”。who have none 中 none 替代 no absences，避免重复。",
+      "example": "Students with no late submissions—but several approved extensions—perform as well as those with none."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s13",
+      "kind": "grammar",
+      "title": "even just one 的强调 + much worse 比较级",
+      "body": "even just one unexcused absence 用 even 和 just 双重强调“只要一次”。does much worse academically than 中 much 修饰比较级 worse，表示差距大。注意比较对象是 peers with none，即没有无故缺课的同龄人。",
+      "example": "Even just one careless error can make a report look much weaker than one with none."
+    },
+    {
+      "id": "n7",
+      "sentenceId": "s16",
+      "kind": "cohesion",
+      "title": "but for a different reason than people often think 的比较省略",
+      "body": "for a different reason than people often think 是省略结构，完整可理解为 for a different reason than the reason people often think。than 后接从句时省略了与前面重复的成分。理解这句要抓住：作者承认“有问题”，但否定“因为缺课导致成绩差”这一常见解释。",
+      "example": "The policy failed, but for a different reason than critics often assume."
+    },
+    {
+      "id": "n8",
+      "sentenceId": "s17",
+      "kind": "cohesion",
+      "title": "matters mainly as / matters less as 的对照 + it 指代",
+      "body": "s17 与 s18 用 matters mainly as... 和 matters less as... 形成对照：缺课的主要意义是“信号”，而不是“原因”。It 指代前句的 Absence from school, and especially unexcused absence。due to missed instruction 是后置定语，说明 cause 的具体内容。",
+      "example": "The symptom matters mainly as a warning sign; it matters less as a cause of the disease."
+    },
+    {
+      "id": "n9",
+      "sentenceId": "s20",
+      "kind": "writing",
+      "title": "hold sb accountable for + regardless of whether",
+      "body": "hold schools and families accountable for the days children miss 是“让某人对某事负责”的高频句型。regardless of whether they were excused or unexcused absences 中 regardless of 后接 whether 从句，表示“无论……”。这句是后文批评政策的依据。",
+      "example": "The rules hold drivers accountable for the accidents they cause, regardless of whether the damage was intentional."
+    },
+    {
+      "id": "n10",
+      "sentenceId": "s21",
+      "kind": "exam-tip",
+      "title": "assume that 并列 + neither 的指代",
+      "body": "These policies assume that... They also assume that... 两句并列两个假设：缺课因错过教学而有害、学校能通过减少缺课有效干预。We find neither to be the case 中 neither 指代这两个假设“都不成立”。阅读题常考这种指代。",
+      "example": "The plan assumes funding will arrive and staff will be available. We find neither to be the case."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "chronically",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/ˈkrɒnɪkli/",
+      "surfaceForms": ["chronically"],
+      "meaningInContext": "over a long period of time, in a way that is persistent and hard to change",
+      "zhHint": "长期地；慢性地",
+      "collocation": "chronically absent / chronically ill",
+      "example": "These chronically absent students suffer academically because of all the classroom instruction they miss out on.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "chronically 来自 chronic（慢性的、长期的）。chronically absent students 指长期缺勤的学生，不是偶尔请假。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "chronic",
+              "pos": "adj.",
+              "meaningEn": "lasting for a long time and difficult to cure or change",
+              "zhHint": "慢性的；长期的"
+            },
+            {
+              "term": "chronicity",
+              "pos": "n.",
+              "meaningEn": "the state of lasting for a long time",
+              "zhHint": "慢性；长期性",
+              "note": "医学语境常见，阅读中认识即可。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "chronically absent",
+              "meaningEn": "repeatedly missing school over a long period",
+              "zhHint": "长期缺勤"
+            },
+            {
+              "term": "chronically ill",
+              "meaningEn": "suffering from a long-term illness",
+              "zhHint": "患慢性病的"
+            },
+            {
+              "term": "chronic shortage",
+              "meaningEn": "a lack of something that continues for a long time",
+              "zhHint": "长期短缺"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "deplore",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/dɪˈplɔː(r)/",
+      "surfaceForms": ["deplored", "deplore", "deplores", "deploring"],
+      "meaningInContext": "to strongly disapprove of something and say so publicly",
+      "zhHint": "强烈谴责；对……深表痛惜",
+      "collocation": "deplore the fact that / deplore the situation",
+      "example": "Education officials have deplored all this missed instruction.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "比 complain about 正式得多，常用于官方或媒体对糟糕现状的表态。deplore 后直接接名词或 that 从句。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "deplorable",
+              "pos": "adj.",
+              "meaningEn": "very bad or unacceptable",
+              "zhHint": "令人愤慨的；糟糕透顶的",
+              "note": "第 46 题 B 项用它评价成绩，属于把官员态度安到部长公开信上。"
+            },
+            {
+              "term": "deplorably",
+              "pos": "adv.",
+              "meaningEn": "in a way that is very bad or unacceptable",
+              "zhHint": "糟糕地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "condemn",
+              "pos": "v.",
+              "meaningEn": "to say strongly that something is wrong",
+              "zhHint": "谴责"
+            },
+            {
+              "term": "lament",
+              "pos": "v.",
+              "meaningEn": "to express sadness or disappointment about something",
+              "zhHint": "哀叹；惋惜"
+            },
+            {
+              "term": "criticize",
+              "pos": "v.",
+              "meaningEn": "to say that something is bad or wrong",
+              "zhHint": "批评"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "instruction",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪnˈstrʌkʃn/",
+      "surfaceForms": ["instruction"],
+      "meaningInContext": "teaching or the activity of teaching students in a classroom",
+      "zhHint": "教学；授课",
+      "collocation": "classroom instruction / miss instruction",
+      "example": "Education officials have deplored all this missed instruction.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "熟词僻义：日常记“指示、说明”，在教育语境中 instruction 指“教学”。missed instruction = 被错过的教学时间。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "instruct",
+              "pos": "v.",
+              "meaningEn": "to teach someone or tell them what to do",
+              "zhHint": "教授；指示"
+            },
+            {
+              "term": "instructor",
+              "pos": "n.",
+              "meaningEn": "a person who teaches a subject or skill",
+              "zhHint": "教师；指导者"
+            },
+            {
+              "term": "instructional",
+              "pos": "adj.",
+              "meaningEn": "relating to teaching",
+              "zhHint": "教学的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "classroom instruction",
+              "meaningEn": "teaching that takes place in a classroom",
+              "zhHint": "课堂教学"
+            },
+            {
+              "term": "direct instruction",
+              "meaningEn": "teaching in which the teacher explains and guides clearly",
+              "zhHint": "直接教学"
+            },
+            {
+              "term": "miss instruction",
+              "meaningEn": "to be absent from teaching",
+              "zhHint": "缺课；错过教学"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "urge",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɜːdʒ/",
+      "surfaceForms": ["urged", "urging", "urge", "urges"],
+      "meaningInContext": "to strongly advise or try to persuade someone to do something",
+      "zhHint": "敦促；力劝",
+      "collocation": "urge sb to do sth / urge caution",
+      "example": "In 2015, the U.S. secretary of education responded to this crisis, urging communities to support every student to attend every day and be successful in school.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "urge sb to do sth 是高频句型；名词 urge 表示“冲动”。考试常把 urge 与 encourage 放在一起辨析，urge 语气更强、更正式。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "urgent",
+              "pos": "adj.",
+              "meaningEn": "needing immediate attention or action",
+              "zhHint": "紧急的"
+            },
+            {
+              "term": "urgency",
+              "pos": "n.",
+              "meaningEn": "the need for immediate action",
+              "zhHint": "紧迫性"
+            },
+            {
+              "term": "urgently",
+              "pos": "adv.",
+              "meaningEn": "in a way that needs immediate action",
+              "zhHint": "紧急地"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "urge sb to do sth",
+              "meaningEn": "to strongly advise someone to do something",
+              "zhHint": "敦促某人做某事"
+            },
+            {
+              "term": "urge caution",
+              "meaningEn": "to advise people to be careful",
+              "zhHint": "呼吁谨慎"
+            },
+            {
+              "term": "resist the urge",
+              "meaningEn": "to stop oneself from doing something one wants to do",
+              "zhHint": "克制冲动"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "unexcused",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌʌnɪkˈskjuːzd/",
+      "surfaceForms": ["unexcused"],
+      "meaningInContext": "not officially allowed or explained, especially of an absence from school",
+      "zhHint": "无故的；未经准假的",
+      "collocation": "unexcused absence",
+      "example": "His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement.",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "excused absence 请假缺课；unexcused absence 无故缺课。本文的核心对比就是这两类缺课，阅读题的多个选项都围绕这一区分设置。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "excuse",
+              "pos": "v./n.",
+              "meaningEn": "to forgive or allow; a reason given to explain something",
+              "zhHint": "原谅；准许离开；借口"
+            },
+            {
+              "term": "excused",
+              "pos": "adj.",
+              "meaningEn": "officially allowed to be absent",
+              "zhHint": "已请假的"
+            },
+            {
+              "term": "excusable",
+              "pos": "adj.",
+              "meaningEn": "able to be forgiven",
+              "zhHint": "可原谅的"
+            }
+          ]
+        },
+        {
+          "kind": "contrast",
+          "title": "易混辨析",
+          "items": [
+            {
+              "term": "excused absence",
+              "meaningEn": "an absence that a parent or school has approved",
+              "zhHint": "请假缺课"
+            },
+            {
+              "term": "truancy",
+              "pos": "n.",
+              "meaningEn": "the act of staying away from school without permission",
+              "zhHint": "旷课；逃学",
+              "note": "比 unexcused absence 更带负面色彩，常指违法行为。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "attendance",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/əˈtendəns/",
+      "surfaceForms": ["attendance"],
+      "meaningInContext": "the fact of being present at school or the number of times someone is present",
+      "zhHint": "出勤；出席",
+      "collocation": "school attendance / attendance rate",
+      "example": "But what if America's attendance crisis is about much more than students missing class?",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "attendance 既指“到场”这一事实，也指“出勤率”。attendance policy 指出勤政策。注意 attend 是“出席、上（学）”，不是“参加活动”的唯一含义。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "attend",
+              "pos": "v.",
+              "meaningEn": "to be present at an event or go to school regularly",
+              "zhHint": "出席；上（学）"
+            },
+            {
+              "term": "attendant",
+              "pos": "n./adj.",
+              "meaningEn": "a person who serves others; happening as a result",
+              "zhHint": "服务员；伴随的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "school attendance",
+              "meaningEn": "the fact of going to school regularly",
+              "zhHint": "学校出勤"
+            },
+            {
+              "term": "attendance rate",
+              "meaningEn": "the percentage of people present",
+              "zhHint": "出勤率"
+            },
+            {
+              "term": "take attendance",
+              "meaningEn": "to check who is present",
+              "zhHint": "点名"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "reflection",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˈflekʃn/",
+      "surfaceForms": ["reflection"],
+      "meaningInContext": "something that shows the nature of a situation or the effects of it",
+      "zhHint": "反映；体现",
+      "collocation": "a reflection of",
+      "example": "What if, instead, it is a reflection of family and community crises these students face—such as being ejected from the family apartment, fearing for their safety in their neighborhood or suffering an illness?",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "a reflection of = “……的反映”。reflection 还可表示“映像、反思”，考试常考“反映”这一抽象义。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reflect",
+              "pos": "v.",
+              "meaningEn": "to show, express, or think carefully about something",
+              "zhHint": "反映；反射；反思"
+            },
+            {
+              "term": "reflective",
+              "pos": "adj.",
+              "meaningEn": "thinking carefully; reflecting light",
+              "zhHint": "反思的；反光的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a reflection of",
+              "meaningEn": "a sign or result of something",
+              "zhHint": "……的反映"
+            },
+            {
+              "term": "on reflection",
+              "meaningEn": "after thinking about something again",
+              "zhHint": "经过反思"
+            },
+            {
+              "term": "reflect on",
+              "meaningEn": "to think carefully about something",
+              "zhHint": "反思；仔细考虑"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "eject",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪˈdʒekt/",
+      "surfaceForms": ["ejected", "eject"],
+      "meaningInContext": "to force someone to leave a place or a home",
+      "zhHint": "驱逐；赶出",
+      "collocation": "be ejected from",
+      "example": "What if, instead, it is a reflection of family and community crises these students face—such as being ejected from the family apartment, fearing for their safety in their neighborhood or suffering an illness?",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "be ejected from the family apartment 被赶出家庭住所。eject 比 remove 更强调强制，常见于被驱逐出住所、场地或比赛。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "ejection",
+              "pos": "n.",
+              "meaningEn": "the act of forcing someone or something out",
+              "zhHint": "驱逐；弹出"
+            },
+            {
+              "term": "ejector",
+              "pos": "n.",
+              "meaningEn": "a device that pushes something out",
+              "zhHint": "弹射装置"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义辨析",
+          "items": [
+            {
+              "term": "expel",
+              "pos": "v.",
+              "meaningEn": "to force someone to leave a school or country",
+              "zhHint": "开除；驱逐"
+            },
+            {
+              "term": "evict",
+              "pos": "v.",
+              "meaningEn": "to legally force someone to leave a rented home",
+              "zhHint": "驱逐（租客）"
+            },
+            {
+              "term": "throw out",
+              "meaningEn": "to force someone to leave informally",
+              "zhHint": "赶走"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "peer",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/pɪə(r)/",
+      "surfaceForms": ["peers", "peer"],
+      "meaningInContext": "a person of the same age or in the same group as someone else",
+      "zhHint": "同龄人；同辈",
+      "collocation": "peer group / peer pressure",
+      "example": "In fact, children with no unexcused absences—but 15 to 18 excused absences—have test scores equal to their peers who have no absences.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "peer 作名词是“同龄人”，peer pressure 同辈压力。注意与 pear（梨）同音不同义。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "peer group",
+              "meaningEn": "a group of people of similar age or status",
+              "zhHint": "同龄群体"
+            },
+            {
+              "term": "peer pressure",
+              "meaningEn": "influence from people of the same age group",
+              "zhHint": "同辈压力"
+            },
+            {
+              "term": "peer review",
+              "meaningEn": "evaluation of work by others in the same field",
+              "zhHint": "同行评审"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形拓展",
+          "items": [
+            {
+              "term": "peerless",
+              "pos": "adj.",
+              "meaningEn": "better than all others",
+              "zhHint": "无可匹敌的",
+              "note": "这里的 peer 取“同等者”义，peerless 即“没有同等级对手的”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "hardship",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈhɑːdʃɪp/",
+      "surfaceForms": ["hardships", "hardship"],
+      "meaningInContext": "a situation in which life is difficult because of a lack of money or comfort",
+      "zhHint": "艰难；困苦",
+      "collocation": "economic hardship / financial hardship",
+      "example": "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "economic and medical hardships 经济和医疗困难。hardship 可数，常用复数表示多重困境。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "financial hardship",
+              "meaningEn": "serious difficulty caused by a lack of money",
+              "zhHint": "经济困难"
+            },
+            {
+              "term": "suffer hardship",
+              "meaningEn": "to experience difficult conditions",
+              "zhHint": "遭受困苦"
+            },
+            {
+              "term": "undue hardship",
+              "meaningEn": "difficulty that is too great to be reasonable",
+              "zhHint": "过度困难"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "adversity",
+              "pos": "n.",
+              "meaningEn": "a difficult or unlucky situation",
+              "zhHint": "逆境"
+            },
+            {
+              "term": "deprivation",
+              "pos": "n.",
+              "meaningEn": "the lack of something necessary for comfort",
+              "zhHint": "匮乏"
+            },
+            {
+              "term": "difficulty",
+              "pos": "n.",
+              "meaningEn": "a problem or difficult situation",
+              "zhHint": "困难"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "signal",
+      "type": "word",
+      "pos": "n./v.",
+      "ipa": "/ˈsɪɡnəl/",
+      "surfaceForms": ["signal", "signals"],
+      "meaningInContext": "something that shows that a situation exists or that something is happening",
+      "zhHint": "信号；表明",
+      "collocation": "a strong signal of / signal that",
+      "example": "We believe unexcused absence is a strong signal of the many challenges children and families face, including economic and medical hardships.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "本文反复用 signal：名词“信号”，动词“表明”。a strong signal of... = “……的强烈信号”，是阅读题正确项的高频同义改写来源。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "signal",
+              "pos": "v.",
+              "meaningEn": "to show that something exists or is happening",
+              "zhHint": "表明；发信号"
+            },
+            {
+              "term": "signaling",
+              "pos": "n.",
+              "meaningEn": "the act of sending information or signals",
+              "zhHint": "信号传递"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a strong signal of",
+              "meaningEn": "a clear sign of something",
+              "zhHint": "……的强烈信号"
+            },
+            {
+              "term": "send a signal",
+              "meaningEn": "to communicate a message indirectly",
+              "zhHint": "发出信号"
+            },
+            {
+              "term": "signal that",
+              "meaningEn": "to indicate that something is true",
+              "zhHint": "表明……"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "accountable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/əˈkaʊntəbl/",
+      "surfaceForms": ["accountable"],
+      "meaningInContext": "required to explain or take responsibility for something",
+      "zhHint": "负有责任的；需作出解释的",
+      "collocation": "hold sb accountable for / be accountable to",
+      "example": "School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "hold sb accountable for sth = 让某人对某事负责。accountable 强调“问责”，与 responsible 相近但更正式，常见于政策和治理语境。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "account",
+              "pos": "n./v.",
+              "meaningEn": "a record of money; to explain or be the cause of",
+              "zhHint": "账户；解释；导致"
+            },
+            {
+              "term": "accountability",
+              "pos": "n.",
+              "meaningEn": "the state of being responsible and having to explain actions",
+              "zhHint": "问责；责任制"
+            },
+            {
+              "term": "accountant",
+              "pos": "n.",
+              "meaningEn": "a person who keeps financial records",
+              "zhHint": "会计"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "hold sb accountable for",
+              "meaningEn": "to make someone responsible for something",
+              "zhHint": "让某人对某事负责"
+            },
+            {
+              "term": "be accountable to sb",
+              "meaningEn": "to have to report to someone",
+              "zhHint": "对某人负责"
+            },
+            {
+              "term": "accountability system",
+              "meaningEn": "a system that makes people explain their actions",
+              "zhHint": "问责制度"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "intervene",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˌɪntəˈviːn/",
+      "surfaceForms": ["intervene", "intervening"],
+      "meaningInContext": "to become involved in a situation in order to improve or change it",
+      "zhHint": "干预；介入",
+      "collocation": "intervene in / intervene by doing",
+      "example": "They also assume that schools will be able to effectively intervene by reducing student absences.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "intervene by doing sth 通过做某事干预；intervene in 干预某事。名词 intervention 是阅读和写作高频词。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "intervention",
+              "pos": "n.",
+              "meaningEn": "the act of becoming involved to change a situation",
+              "zhHint": "干预；介入"
+            },
+            {
+              "term": "intervening",
+              "pos": "adj.",
+              "meaningEn": "coming between two points in time or space",
+              "zhHint": "介于其间的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "intervene in",
+              "meaningEn": "to become involved in a situation",
+              "zhHint": "干预（某事）"
+            },
+            {
+              "term": "intervene to do sth",
+              "meaningEn": "to take action in order to do something",
+              "zhHint": "介入做某事"
+            },
+            {
+              "term": "government intervention",
+              "meaningEn": "action taken by the government to change a situation",
+              "zhHint": "政府干预"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "disproportionately",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/ˌdɪsprəˈpɔːʃənətli/",
+      "surfaceForms": ["disproportionately"],
+      "meaningInContext": "in a way that is too large or too small when compared with something else",
+      "zhHint": "不成比例地；过分地",
+      "collocation": "disproportionately affect / disproportionately high",
+      "example": "As a result, these attendance policies end up disproportionately punishing families dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often.",
+      "sentenceId": "s24",
+      "isCore": true,
+      "note": "disproportionately punish 过度惩罚（与其过错不成比例）。写作中用来批评政策副作用很有力。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "proportion",
+              "pos": "n.",
+              "meaningEn": "a part or share in relation to the whole",
+              "zhHint": "比例；部分"
+            },
+            {
+              "term": "proportional",
+              "pos": "adj.",
+              "meaningEn": "changing in size or amount in relation to something else",
+              "zhHint": "成比例的"
+            },
+            {
+              "term": "disproportionate",
+              "pos": "adj.",
+              "meaningEn": "too large or small when compared with something else",
+              "zhHint": "不成比例的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "disproportionately affect",
+              "meaningEn": "to have an unfairly large effect on someone",
+              "zhHint": "对……影响过大"
+            },
+            {
+              "term": "disproportionately high",
+              "meaningEn": "much higher than is fair or expected",
+              "zhHint": "异常偏高"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "channel",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈtʃænl/",
+      "surfaceForms": ["channel"],
+      "meaningInContext": "to direct money, energy, or resources toward a particular purpose",
+      "zhHint": "引导；把……投入",
+      "collocation": "channel resources into/to",
+      "example": "We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most.",
+      "sentenceId": "s25",
+      "isCore": true,
+      "note": "熟词僻义：channel 不只是“频道”，作动词是“引导（资源、资金、精力）”。channel resources to = 把资源引向。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形拓展",
+          "items": [
+            {
+              "term": "channel",
+              "pos": "n.",
+              "meaningEn": "a television station or a way of communicating",
+              "zhHint": "频道；渠道"
+            },
+            {
+              "term": "channeling",
+              "pos": "n.",
+              "meaningEn": "the act of directing something toward a purpose",
+              "zhHint": "引导；疏导"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "channel resources into",
+              "meaningEn": "to direct resources toward a purpose",
+              "zhHint": "把资源投入"
+            },
+            {
+              "term": "channel energy into",
+              "meaningEn": "to direct energy toward something",
+              "zhHint": "把精力投入"
+            },
+            {
+              "term": "channel funds to",
+              "meaningEn": "to send money to a particular place or group",
+              "zhHint": "把资金引向"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v16",
+      "term": "investigate",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪnˈvestɪɡeɪt/",
+      "surfaceForms": ["investigated", "investigate", "investigates", "investigating"],
+      "meaningInContext": "to study something carefully in order to discover the facts about it",
+      "zhHint": "调查；研究",
+      "collocation": "investigate how/why/what / investigate a case",
+      "example": "As social scientists we investigated how excused and unexcused absences relate to children's academic achievement.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "学术语境里 investigate 不只是警察“调查案件”，也常指研究者“考察、研究”某个问题。这里 As social scientists we investigated... 就是“我们作为社会科学家研究了……”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "investigation",
+              "pos": "n.",
+              "meaningEn": "a careful examination of something to discover the facts",
+              "zhHint": "调查；研究"
+            },
+            {
+              "term": "investigator",
+              "pos": "n.",
+              "meaningEn": "a person who examines facts to discover the truth",
+              "zhHint": "调查者；研究者"
+            },
+            {
+              "term": "investigative",
+              "pos": "adj.",
+              "meaningEn": "relating to the careful examination of facts",
+              "zhHint": "调查性的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "examine",
+              "pos": "v.",
+              "meaningEn": "to study something carefully in order to understand it",
+              "zhHint": "检查；研究"
+            },
+            {
+              "term": "explore",
+              "pos": "v.",
+              "meaningEn": "to examine an idea or problem carefully",
+              "zhHint": "探究"
+            },
+            {
+              "term": "look into",
+              "pos": "phr.",
+              "meaningEn": "to try to find out the truth about something",
+              "zhHint": "调查；了解"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v17",
+      "term": "typically",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/ˈtɪpɪkli/",
+      "surfaceForms": ["typically"],
+      "meaningInContext": "usually; in most cases, but not always",
+      "zhHint": "通常；一般来说",
+      "collocation": "typically hold sb accountable / are typically held",
+      "example": "School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "typically 表示“通常情况下、一般而言”，语气比 always 弱。阅读选项里如果把 typically 改成 all 或 always，往往就是范围扩大。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "typical",
+              "pos": "adj.",
+              "meaningEn": "having the usual qualities of a particular type of person or thing",
+              "zhHint": "典型的；平常的"
+            },
+            {
+              "term": "atypical",
+              "pos": "adj.",
+              "meaningEn": "not usual or normal",
+              "zhHint": "非典型的；反常的"
+            },
+            {
+              "term": "typify",
+              "pos": "v.",
+              "meaningEn": "to be a typical example of something",
+              "zhHint": "是……的典型"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "usually",
+              "pos": "adv.",
+              "meaningEn": "in most cases",
+              "zhHint": "通常"
+            },
+            {
+              "term": "generally",
+              "pos": "adv.",
+              "meaningEn": "in most cases or by most people",
+              "zhHint": "一般来说"
+            },
+            {
+              "term": "commonly",
+              "pos": "adv.",
+              "meaningEn": "often or usually",
+              "zhHint": "通常；普遍地"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v18",
+      "term": "regardless",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/rɪˈɡɑːdləs/",
+      "surfaceForms": ["regardless"],
+      "meaningInContext": "without being affected or stopped by something",
+      "zhHint": "不管；无论",
+      "collocation": "regardless of + 名词 / whether 从句",
+      "example": "School attendance policies typically hold schools and families accountable for the days children miss, regardless of whether they were excused or unexcused absences.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "regardless of whether... = 不管……还是……。regardless 后面必须接 of 才能带名词或从句；单独说 regardless 表示“无论如何”，例如 I'll go regardless.",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "regard",
+              "pos": "v./n.",
+              "meaningEn": "to think of someone or something in a particular way; attention or concern",
+              "zhHint": "看待；关注"
+            },
+            {
+              "term": "regarding",
+              "pos": "prep.",
+              "meaningEn": "about or relating to something",
+              "zhHint": "关于",
+              "note": "regarding 是介词“关于”，不要和 regardless（不管）混淆。"
+            },
+            {
+              "term": "regardless",
+              "pos": "adv.",
+              "meaningEn": "without being affected by something",
+              "zhHint": "不管；无论"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "irrespective of",
+              "pos": "phr.",
+              "meaningEn": "without considering something; regardless of",
+              "zhHint": "不论；不考虑"
+            },
+            {
+              "term": "no matter",
+              "pos": "phr.",
+              "meaningEn": "used to say that something is true in all cases",
+              "zhHint": "无论"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "regardless of whether",
+              "meaningEn": "whether or not; in either case",
+              "zhHint": "不管是否……"
+            },
+            {
+              "term": "regardless of the cost",
+              "meaningEn": "without considering how much something costs",
+              "zhHint": "不计成本"
+            },
+            {
+              "term": "regardless of age",
+              "meaningEn": "without being affected by age",
+              "zhHint": "不论年龄"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "readingQuestions": [
+    {
+      "id": "q46",
+      "number": 46,
+      "stem": "What does the U.S. secretary of education say in his open letter?",
+      "stemZh": "美国教育部长在他的公开信里说了什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is of vital importance to respond promptly to the school absence crisis.",
+          "textZh": "迅速应对缺课危机至关重要。"
+        },
+        {
+          "label": "B",
+          "text": "The academic performance of chronically absent students is deplorable.",
+          "textZh": "长期缺课学生的学业表现令人堪忧。"
+        },
+        {
+          "label": "C",
+          "text": "Low academic achievement is mainly attributed to school absences.",
+          "textZh": "学业成绩偏低主要归因于缺课。"
+        },
+        {
+          "label": "D",
+          "text": "The effect of school absences on American education is worrisome.",
+          "textZh": "缺课对美国教育的影响令人担忧。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "定位 s5：His open letter stated that missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement。C 项的 mainly attributed to（主要归因于）正是 is a primary cause of 的同义改写。A 项把“回应危机”偷换成“迅速回应”；B 项的 deplorable 是教育官员对缺课现状的态度，不是部长公开信的评价；D 项只说“令人担忧”，没有点出公开信的因果判断。",
+      "sourceSentenceIds": ["s5"],
+      "wordCards": [
+        {
+          "term": "deplorable",
+          "pos": "adj.",
+          "ipa": "/dɪˈplɔːrəbl/",
+          "meaningInContext": "very bad or unacceptable",
+          "zhHint": "令人愤慨的；糟糕透顶的",
+          "collocation": "a deplorable condition / deplorable behavior",
+          "example": "The academic performance of chronically absent students is deplorable.",
+          "note": "deplore 的形容词。B 项用它评价长期缺课学生的成绩，但公开信并没有这样评价，属于把“官员态度”安到“部长公开信”上。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "deplore",
+                  "pos": "v.",
+                  "meaningEn": "to strongly disapprove of something and say so publicly",
+                  "zhHint": "强烈谴责；痛惜"
+                },
+                {
+                  "term": "deplorably",
+                  "pos": "adv.",
+                  "meaningEn": "in a way that is very bad or unacceptable",
+                  "zhHint": "糟糕地"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "appalling",
+                  "pos": "adj.",
+                  "meaningEn": "extremely bad or shocking",
+                  "zhHint": "骇人听闻的"
+                },
+                {
+                  "term": "lamentable",
+                  "pos": "adj.",
+                  "meaningEn": "very disappointing or unfortunate",
+                  "zhHint": "令人惋惜的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "attribute",
+          "pos": "v.",
+          "ipa": "/əˈtrɪbjuːt/",
+          "meaningInContext": "to say that something is caused by a particular thing",
+          "zhHint": "把……归因于",
+          "collocation": "attribute A to B / A is attributed to B",
+          "example": "Low academic achievement is mainly attributed to school absences.",
+          "note": "C 项的 is mainly attributed to 对应原文 is a primary cause of，是正确项的同义改写。注意动词 attribute 重音在第二音节，名词 attribute 重音在第一音节。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "attribution",
+                  "pos": "n.",
+                  "meaningEn": "the act of saying what caused something",
+                  "zhHint": "归因；归属"
+                },
+                {
+                  "term": "attributable",
+                  "pos": "adj.",
+                  "meaningEn": "able to be explained as caused by something",
+                  "zhHint": "可归因于……的"
+                }
+              ]
+            },
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "attribute success to hard work",
+                  "meaningEn": "to say that hard work caused success",
+                  "zhHint": "把成功归因于努力"
+                },
+                {
+                  "term": "be attributed to",
+                  "meaningEn": "to be considered the result of something",
+                  "zhHint": "被归因于"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "stem": "What do the authors find about school absences?",
+      "stemZh": "作者关于缺课发现了什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Excused school absences have little impact on children's learning.",
+          "textZh": "请假缺课对孩子的学习几乎没有影响。"
+        },
+        {
+          "label": "B",
+          "text": "There is little difference between unexcused and excused absences.",
+          "textZh": "无故缺课与请假缺课之间几乎没有差别。"
+        },
+        {
+          "label": "C",
+          "text": "Excused absences lead to comparatively better school performance.",
+          "textZh": "请假缺课会带来相对更好的学业表现。"
+        },
+        {
+          "label": "D",
+          "text": "Unexcused absences are a big challenge to both schools and families.",
+          "textZh": "无故缺课对学校和家庭都是巨大挑战。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "定位 s11：absences excused by a parent do little to harm children's learning，A 项的 have little impact on 是 do little to harm 的同义替换。s12 进一步说明：有 15 到 18 次请假缺课、但没有无故缺课的孩子，成绩与完全不缺课的同龄人相当，所以 B 项“几乎没有差别”把两类缺课混为一谈；C 项“请假缺课带来更好表现”属于反向推断，原文只说“不伤害”，没有说“有好处”；D 项把无故缺课说成学校家庭的挑战，偏离了“缺课是危机的信号”这一结论。",
+      "sourceSentenceIds": ["s11", "s12", "s13"],
+      "wordCards": [
+        {
+          "term": "comparatively",
+          "pos": "adv.",
+          "ipa": "/kəmˈpærətɪvli/",
+          "meaningInContext": "when compared with something else",
+          "zhHint": "相对地；比较而言",
+          "collocation": "comparatively better / comparatively little",
+          "example": "Excused absences lead to comparatively better school performance.",
+          "note": "C 项用 comparatively 修饰 better，但原文只说请假缺课“几乎不伤害学习”，并未说能带来更好表现，属于过度推断。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "compare",
+                  "pos": "v.",
+                  "meaningEn": "to examine how things are similar or different",
+                  "zhHint": "比较"
+                },
+                {
+                  "term": "comparison",
+                  "pos": "n.",
+                  "meaningEn": "the act of comparing things",
+                  "zhHint": "比较"
+                },
+                {
+                  "term": "comparative",
+                  "pos": "adj.",
+                  "meaningEn": "measured or judged by comparing",
+                  "zhHint": "比较的；相对的"
+                }
+              ]
+            },
+            {
+              "kind": "contrast",
+              "title": "近义辨析",
+              "items": [
+                {
+                  "term": "relatively",
+                  "pos": "adv.",
+                  "meaningEn": "when compared with others",
+                  "zhHint": "相对地"
+                },
+                {
+                  "term": "by comparison",
+                  "meaningEn": "when compared with something else",
+                  "zhHint": "相比之下"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "stem": "What do the authors believe concerning unexcused school absences?",
+      "stemZh": "作者对无故缺课持什么看法？",
+      "options": [
+        {
+          "label": "A",
+          "text": "They are likely to cause a decrease in students' academic achievements due to missed instruction.",
+          "textZh": "它们很可能因错过教学而导致学生学业成绩下降。"
+        },
+        {
+          "label": "B",
+          "text": "They point directly to many of the out-of-school challenges confronting children and their families.",
+          "textZh": "它们直接指向孩子及其家庭面临的许多校外挑战。"
+        },
+        {
+          "label": "C",
+          "text": "They are matters the American government typically ignores when formulating educational policies.",
+          "textZh": "它们是美国政府制定教育政策时通常忽视的问题。"
+        },
+        {
+          "label": "D",
+          "text": "They give a clear signal to children and their families of the crises they are likely to face in the future.",
+          "textZh": "它们向孩子及其家庭发出明确信号，预示他们未来可能面临的危机。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "定位 s14-s15 与 s17：unexcused absence is a strong signal of the many challenges children and families face... out-of-school challenges。B 项的 point directly to many of the out-of-school challenges confronting children and their families 是原文 signal、challenges、face 的同义整合。A 项与 s18 相反，作者明确说缺课“作为错过教学导致成绩下降的原因”意义较小；C 项“政府通常忽视”无中生有；D 项把信号方向说反了：缺课是孩子家庭当前困境的信号，不是预示未来危机的信号。",
+      "sourceSentenceIds": ["s14", "s15", "s17", "s18"],
+      "wordCards": [
+        {
+          "term": "confront",
+          "pos": "v.",
+          "ipa": "/kənˈfrʌnt/",
+          "meaningInContext": "to face or deal with a difficult situation",
+          "zhHint": "面对；遭遇",
+          "collocation": "be confronted with / confront a challenge",
+          "example": "They point directly to many of the out-of-school challenges confronting children and their families.",
+          "note": "B 项 confronting children and their families 是现在分词作后置定语，等于 challenges that children and their families confront。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "confrontation",
+                  "pos": "n.",
+                  "meaningEn": "a situation in which people oppose each other",
+                  "zhHint": "对抗；冲突"
+                },
+                {
+                  "term": "confrontational",
+                  "pos": "adj.",
+                  "meaningEn": "tending to argue or fight",
+                  "zhHint": "对抗性的"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "face",
+                  "pos": "v.",
+                  "meaningEn": "to have to deal with a problem",
+                  "zhHint": "面对"
+                },
+                {
+                  "term": "encounter",
+                  "pos": "v.",
+                  "meaningEn": "to experience something, especially a problem",
+                  "zhHint": "遭遇"
+                },
+                {
+                  "term": "tackle",
+                  "pos": "v.",
+                  "meaningEn": "to make a determined effort to deal with a problem",
+                  "zhHint": "应对；处理"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "stem": "What is the assumption underlying education policies in the U.S.?",
+      "stemZh": "美国教育政策背后的假设是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Children's academic performance depends on reducing the number of absences.",
+          "textZh": "孩子的学业表现取决于减少缺课次数。"
+        },
+        {
+          "label": "B",
+          "text": "Schools can boost children's academic performance by effective intervention.",
+          "textZh": "学校可以通过有效干预提升孩子的学业表现。"
+        },
+        {
+          "label": "C",
+          "text": "Schools as well as families should be held responsible for out-of-school crises.",
+          "textZh": "学校和家庭都应为校外危机负责。"
+        },
+        {
+          "label": "D",
+          "text": "Children's academic performance is closely related to the quality of instruction.",
+          "textZh": "孩子的学业表现与教学质量密切相关。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "定位 s21-s23：These policies assume that missing school for any reason harms children academically because they are missing classroom instruction. They also assume that schools will be able to effectively intervene by reducing student absences. We find neither to be the case。题目问政策背后的假设，B 项“学校可以通过有效干预提升孩子的学业表现”直接对应第二句 assume that schools will be able to effectively intervene。D 项是强干扰：原文只说缺课会错过 classroom instruction（课堂教学时间），并没有讨论 instruction 的“质量”，quality 属于偷换概念；A 项把“减少缺课”说成学业表现的决定因素，这是政策的做法，不是政策假设本身；C 项把“为缺课天数负责”偷换成“为校外危机负责”。",
+      "sourceSentenceIds": ["s21", "s22"],
+      "wordCards": [
+        {
+          "term": "underlying",
+          "pos": "adj.",
+          "ipa": "/ˌʌndəˈlaɪɪŋ/",
+          "meaningInContext": "existing as the basic or hidden cause of something",
+          "zhHint": "根本的；潜在的",
+          "collocation": "underlying cause / underlying assumption",
+          "example": "What is the assumption underlying education policies in the U.S.?",
+          "note": "题干用 underlying 提示要找政策“背后”的假设。underlying cause 是阅读题高频搭配，常与 direct cause 对比。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "underlie",
+                  "pos": "v.",
+                  "meaningEn": "to be the basic cause of something",
+                  "zhHint": "构成……的基础；是……的根源"
+                }
+              ]
+            },
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "underlying reason",
+                  "meaningEn": "the basic reason that is not immediately obvious",
+                  "zhHint": "根本原因"
+                },
+                {
+                  "term": "underlying problem",
+                  "meaningEn": "the basic problem behind a visible issue",
+                  "zhHint": "深层问题"
+                },
+                {
+                  "term": "underlying mechanism",
+                  "meaningEn": "the basic process that produces an effect",
+                  "zhHint": "底层机制"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "assumption",
+          "pos": "n.",
+          "ipa": "/əˈsʌmpʃn/",
+          "meaningInContext": "something that is believed to be true without proof",
+          "zhHint": "假设；假定",
+          "collocation": "make an assumption / underlying assumption",
+          "example": "These policies assume that missing school for any reason harms children academically.",
+          "note": "动词 assume 后接 that 从句；名词 assumption 常与 underlying、false、basic 搭配。题干问 assumption，就是问政策未经证明就当作前提的东西。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "assume",
+                  "pos": "v.",
+                  "meaningEn": "to think something is true without proof",
+                  "zhHint": "假定；认为"
+                },
+                {
+                  "term": "assumed",
+                  "pos": "adj.",
+                  "meaningEn": "believed to be true without proof",
+                  "zhHint": "假定的"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义辨析",
+              "items": [
+                {
+                  "term": "presumption",
+                  "pos": "n.",
+                  "meaningEn": "something believed to be true before it is proved",
+                  "zhHint": "推定；假定"
+                },
+                {
+                  "term": "premise",
+                  "pos": "n.",
+                  "meaningEn": "a statement that an argument is based on",
+                  "zhHint": "前提"
+                },
+                {
+                  "term": "hypothesis",
+                  "pos": "n.",
+                  "meaningEn": "an idea suggested as an explanation, not yet proved",
+                  "zhHint": "假说"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "stem": "What do the authors suggest doing regarding school absences?",
+      "stemZh": "作者建议在缺课问题上采取什么做法？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Identifying their underlying causes.",
+          "textZh": "找出缺课背后的根本原因。"
+        },
+        {
+          "label": "B",
+          "text": "Reframing school attendance policies.",
+          "textZh": "重新构建学校出勤政策。"
+        },
+        {
+          "label": "C",
+          "text": "Directing resources to helping needy children.",
+          "textZh": "将资源用于帮助有需要的孩子。"
+        },
+        {
+          "label": "D",
+          "text": "Pressuring schools to reduce unexcused ones.",
+          "textZh": "向学校施压以减少无故缺课。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "定位 s25：We instead suggest using unexcused absence from school as a signal to channel resources to the children and families who need them most。C 项的 Directing resources to helping needy children 是 channel resources to... who need them most 的同义改写。A 项“找出根本原因”只是把缺课当信号后的隐含动作，不是作者明确提出的建议；B 项“重构出勤政策”范围过大，原文的具体落点是资源分配；D 项恰恰是作者批评的现行做法——向学校施压减少缺课。",
+      "sourceSentenceIds": ["s25"],
+      "wordCards": [
+        {
+          "term": "reframe",
+          "pos": "v.",
+          "ipa": "/ˌriːˈfreɪm/",
+          "meaningInContext": "to change the way an issue is expressed or understood",
+          "zhHint": "重新界定；换一种框架表达",
+          "collocation": "reframe the debate / reframe the issue",
+          "example": "Reframing school attendance policies.",
+          "note": "B 项 reframing school attendance policies 是概括性说法；原文的具体建议是把无故缺课当作分配资源的信号，因此 C 项更贴切。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "frame",
+                  "pos": "n./v.",
+                  "meaningEn": "a structure; to express something in a particular way",
+                  "zhHint": "框架；构成"
+                },
+                {
+                  "term": "framework",
+                  "pos": "n.",
+                  "meaningEn": "a basic structure for understanding or organizing something",
+                  "zhHint": "框架体系"
+                }
+              ]
+            },
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "reframe the question",
+                  "meaningEn": "to ask or express the question in a new way",
+                  "zhHint": "换一种方式提出问题"
+                },
+                {
+                  "term": "reframe the debate",
+                  "meaningEn": "to change the terms of a public discussion",
+                  "zhHint": "重新界定讨论框架"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "underlying cause",
+          "meaningInContext": "the basic reason why something happens, not the obvious one",
+          "zhHint": "根本原因",
+          "collocation": "identify the underlying causes / address the underlying cause",
+          "example": "Identifying their underlying causes.",
+          "note": "A 项 identifying underlying causes 听起来合理，但原文的建议不是“找出原因”本身，而是据此把资源导向最需要帮助的家庭。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义辨析",
+              "items": [
+                {
+                  "term": "root cause",
+                  "meaningEn": "the most basic reason for a problem",
+                  "zhHint": "根本原因"
+                },
+                {
+                  "term": "direct cause",
+                  "meaningEn": "the immediate reason something happens",
+                  "zhHint": "直接原因"
+                }
+              ]
+            },
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "address the underlying cause",
+                  "meaningEn": "to deal with the basic reason for a problem",
+                  "zhHint": "解决根本原因"
+                },
+                {
+                  "term": "tackle the root cause",
+                  "meaningEn": "to try to solve the most basic cause",
+                  "zhHint": "处理根源问题"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "The U.S. secretary of education stated that missing 10% of school days in a year for any reason is a major cause of low academic achievement.",
+        "answer": true,
+        "evidenceSentenceId": "s5",
+        "explanation": "定位 s5：部长公开信明确说 missing 10% of school days in a year for any reason—excused or unexcused—is a primary cause of low academic achievement。primary cause 与 major cause 同义，陈述与原文一致。"
+      },
+      {
+        "id": "tf2",
+        "statement": "The authors' research shows that absences excused by parents seriously damage children's learning.",
+        "answer": false,
+        "evidenceSentenceId": "s11",
+        "explanation": "定位 s11：absences excused by a parent do little to harm children's learning。原文说的是“几乎不伤害”，不是“严重损害”，seriously damage 属于程度偷换。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Children with 15 to 18 excused absences but no unexcused absences score as well as children with no absences.",
+        "answer": true,
+        "evidenceSentenceId": "s12",
+        "explanation": "定位 s12：children with no unexcused absences—but 15 to 18 excused absences—have test scores equal to their peers who have no absences。have test scores equal to 对应 score as well as，陈述正确。"
+      },
+      {
+        "id": "tf4",
+        "statement": "The authors believe unexcused absence mainly lowers achievement because students miss classroom instruction.",
+        "answer": false,
+        "evidenceSentenceId": "s18",
+        "explanation": "定位 s18：It matters less as a cause of lower student achievement due to missed instruction。作者认为无故缺课的主要意义是“信号”，而不是“因错过教学导致成绩下降的原因”，陈述与作者观点相反。"
+      },
+      {
+        "id": "tf5",
+        "statement": "Current attendance policies treat excused and unexcused absences differently when holding schools and families accountable.",
+        "answer": false,
+        "evidenceSentenceId": "s20",
+        "explanation": "定位 s20：政策对缺课天数问责时 regardless of whether they were excused or unexcused absences，即不区分请假与无故缺课。陈述说“区别对待”，与原文相反。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "Education officials have ______ all this missed instruction.",
+        "answer": "deplored",
+        "acceptedAnswers": ["deplored"],
+        "wordId": "v02",
+        "evidenceSentenceId": "s2",
+        "explanation": "deplore 意为“强烈谴责、痛惜”；have 后接过去分词构成现在完成时。原文：Education officials have deplored all this missed instruction."
+      },
+      {
+        "id": "fib2",
+        "prompt": "In 2015, the U.S. secretary of education responded to this crisis, ______ communities to support every student.",
+        "answer": "urging",
+        "acceptedAnswers": ["urging"],
+        "wordId": "v04",
+        "evidenceSentenceId": "s4",
+        "explanation": "现在分词作伴随状语，逻辑主语是 the U.S. secretary of education；urge sb to do sth 表示“敦促某人做某事”。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "What if it is a ______ of family and community crises these students face?",
+        "answer": "reflection",
+        "acceptedAnswers": ["reflection"],
+        "wordId": "v07",
+        "evidenceSentenceId": "s9",
+        "explanation": "a reflection of... 表示“……的反映”；不定冠词 a 提示这里需要单数名词 reflection。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "These policies assume that schools will be able to effectively ______ by reducing student absences.",
+        "answer": "intervene",
+        "acceptedAnswers": ["intervene"],
+        "wordId": "v13",
+        "evidenceSentenceId": "s22",
+        "explanation": "be able to 后接动词原形；intervene 是不及物动词，常用 intervene by doing sth 表示“通过做某事干预”。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "We instead suggest using unexcused absence as a signal to ______ resources to the children and families who need them most.",
+        "answer": "channel",
+        "acceptedAnswers": ["channel"],
+        "wordId": "v15",
+        "evidenceSentenceId": "s25",
+        "explanation": "to 后接动词原形；channel resources to... 表示“把资源引导到……”，channel 在这里是熟词僻义“引导、投入”。"
+      }
+    ],
+    "wordBank": ["deplored", "urging", "reflection", "intervene", "channel"]
+  }
+}

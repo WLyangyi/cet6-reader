@@ -1,0 +1,724 @@
+{
+  "id": "kp03-important-part",
+  "category": "归属与构成",
+  "title": "必考点 03｜「是……的重要组成部分」",
+  "pattern": "is an important part of / a crucial part of / an important component of / an indispensable component of / an essential part of",
+  "image": "/translations/kp03-00.png",
+  "rule": "中文「是……的重要组成部分」有一串同义替换，可按语气强弱选择：important < crucial < essential < indispensable。of 后只接名词短语，不接句子。若主语是复数（方言 Dialects），谓语用 are，表语仍用 an important part of。若说的是「重要习俗 / 重要环节」，把 part 换成 custom / practice / element，别硬套 part。",
+  "pitfalls": [
+    "of 后接名词短语，不能接主谓句",
+    "介词用 of，不写 is an important part for",
+    "主语复数时谓语用 are：Dialects are an important part of local culture",
+    "「中国传统文化」写 traditional Chinese culture，形容词顺序别颠倒"
+  ],
+  "examples": [
+    {
+      "id": "kp03-e01",
+      "title": null,
+      "sourceZh": "餐桌礼仪是中国传统文化的重要组成部分。",
+      "image": "/translations/kp03-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e01-s1",
+          "zh": "餐桌礼仪是中国传统文化的重要组成部分。",
+          "reference": "Dining etiquette is an important part of traditional Chinese culture.",
+          "focus": "is an important part of + 名词短语",
+          "note": "Dining etiquette 不可数，谓语用单数 is。",
+          "wordCards": [
+            {
+              "term": "dining",
+              "pos": "n./adj.",
+              "meaningInContext": "relating to eating a meal",
+              "zhHint": "用餐的",
+              "collocation": "dining etiquette / dining hall",
+              "note": "动名词作定语。",
+              "surfaceForms": [
+                "dininging",
+                "dininged",
+                "dinings",
+                "dining"
+              ]
+            },
+            {
+              "term": "etiquette",
+              "pos": "n.",
+              "meaningInContext": "the formal rules of polite behaviour",
+              "zhHint": "礼仪",
+              "collocation": "dining etiquette / social etiquette",
+              "note": "不可数名词，谓语用单数 is。「礼仪」也可以用更简单的 manners（复数），但 manner 单数是「方式、态度」，只有复数 manners 才表示「礼貌、礼节」；餐桌礼仪也可说 table manners，etiquette 更正式、更强调约定俗成的规范。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "etiquetting",
+                "etiquettes",
+                "etiquetted",
+                "etiquette"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换（更简单的说法）",
+                  "items": [
+                    {
+                      "term": "manners",
+                      "pos": "n. (pl.)",
+                      "meaningEn": "polite ways of behaving in social situations",
+                      "zhHint": "礼貌；礼节"
+                    },
+                    {
+                      "term": "table manners",
+                      "pos": "phrase",
+                      "meaningEn": "the rules of polite behaviour when eating",
+                      "zhHint": "餐桌礼仪"
+                    }
+                  ]
+                },
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "manner",
+                      "pos": "n.",
+                      "meaningEn": "the way in which something is done",
+                      "zhHint": "方式；态度（单数）"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "traditional",
+              "pos": "adj.",
+              "meaningInContext": "following customs passed down over time",
+              "zhHint": "传统的",
+              "collocation": "traditional Chinese culture / traditional customs",
+              "note": "形容词顺序：traditional 在 Chinese 前。",
+              "surfaceForms": [
+                "traditionaling",
+                "traditionaled",
+                "traditionals",
+                "traditional"
+              ]
+            },
+            {
+              "term": "culture",
+              "pos": "n.",
+              "meaningInContext": "the customs, arts and beliefs of a society",
+              "zhHint": "文化",
+              "collocation": "traditional Chinese culture / local culture",
+              "note": "不可数，不加 s。",
+              "surfaceForms": [
+                "culturing",
+                "cultured",
+                "cultures",
+                "culture"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "餐桌礼仪",
+          "en": "Dining etiquette",
+          "note": "主语，不可数"
+        },
+        {
+          "chunk": "是",
+          "en": "is",
+          "note": "单数谓语"
+        },
+        {
+          "chunk": "重要组成部分",
+          "en": "an important part of",
+          "note": "可换 crucial / essential"
+        },
+        {
+          "chunk": "中国传统文化",
+          "en": "traditional Chinese culture",
+          "note": "of 的宾语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp03-e02",
+      "title": null,
+      "sourceZh": "农历是中国传统文化的重要组成部分。",
+      "image": "/translations/kp03-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e02-s1",
+          "zh": "农历是中国传统文化的重要组成部分。",
+          "reference": "The lunar calendar is an important part of traditional Chinese culture.",
+          "focus": "专有名词作主语 + is an important part of",
+          "note": "与上句同构，可替换练习：把主语换成 The lunar calendar。",
+          "wordCards": [
+            {
+              "term": "lunar",
+              "pos": "adj.",
+              "meaningInContext": "relating to the moon",
+              "zhHint": "农历的；月亮的",
+              "collocation": "the lunar calendar / lunar New Year",
+              "note": "农历固定译法 the lunar calendar。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "lunaring",
+                "lunared",
+                "lunars",
+                "lunar"
+              ]
+            },
+            {
+              "term": "calendar",
+              "pos": "n.",
+              "meaningInContext": "a system for dividing and naming the days of a year",
+              "zhHint": "历法；日历",
+              "collocation": "the lunar calendar / the solar calendar",
+              "note": "与 solar calendar（阳历）相对。",
+              "surfaceForms": [
+                "calendaring",
+                "calendared",
+                "calendars",
+                "calendar"
+              ]
+            },
+            {
+              "term": "traditional",
+              "pos": "adj.",
+              "meaningInContext": "following customs passed down over time",
+              "zhHint": "传统的",
+              "collocation": "traditional Chinese culture / traditional customs",
+              "note": "形容词顺序：traditional 在 Chinese 前。",
+              "surfaceForms": [
+                "traditionaling",
+                "traditionaled",
+                "traditionals",
+                "traditional"
+              ]
+            },
+            {
+              "term": "culture",
+              "pos": "n.",
+              "meaningInContext": "the customs, arts and beliefs of a society",
+              "zhHint": "文化",
+              "collocation": "traditional Chinese culture / local culture",
+              "note": "不可数，不加 s。",
+              "surfaceForms": [
+                "culturing",
+                "cultured",
+                "cultures",
+                "culture"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp03-e03",
+      "title": null,
+      "sourceZh": "洋山港是上海国际航运中心的重要组成部分。",
+      "image": "/translations/kp03-02.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e03-s1",
+          "zh": "洋山港是上海国际航运中心的重要组成部分。",
+          "reference": "Yangshan Port is an important part of the Shanghai International Shipping Center.",
+          "focus": "机构名作 of 的宾语",
+          "note": "截图右侧被截断，补全 the Shanghai International Shipping Center；专有机构名逐词大写。",
+          "wordCards": [
+            {
+              "term": "port",
+              "pos": "n.",
+              "meaningInContext": "a place where ships load and unload",
+              "zhHint": "港口",
+              "collocation": "Yangshan Port / a major port",
+              "note": "专有名词首字母大写。",
+              "surfaceForms": [
+                "porting",
+                "ported",
+                "ports",
+                "port"
+              ]
+            },
+            {
+              "term": "international",
+              "pos": "adj.",
+              "meaningInContext": "involving two or more countries",
+              "zhHint": "国际的",
+              "collocation": "international influence / international shipping",
+              "note": "修饰名词用形容词。",
+              "surfaceForms": [
+                "internationaling",
+                "internationaled",
+                "internationals",
+                "international"
+              ]
+            },
+            {
+              "term": "shipping",
+              "pos": "n.",
+              "meaningInContext": "the business of transporting goods by ship",
+              "zhHint": "航运",
+              "collocation": "international shipping center",
+              "note": "作定语修饰 center。",
+              "surfaceForms": [
+                "shippinging",
+                "shippinged",
+                "shippings",
+                "shipping"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp03-e04",
+      "title": null,
+      "sourceZh": "方言是地方文化的重要组成部分。",
+      "image": "/translations/kp03-02.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e04-s1",
+          "zh": "方言是地方文化的重要组成部分。",
+          "reference": "Dialects are an important part of local culture.",
+          "focus": "复数主语 + are + an important part of",
+          "note": "课件只给了中文，译文为补全。主语 Dialects 是复数，谓语必须用 are；表语 an important part of 保持单数形式没问题。",
+          "wordCards": [
+            {
+              "term": "dialect",
+              "pos": "n.",
+              "meaningInContext": "a regional variety of a language",
+              "zhHint": "方言",
+              "collocation": "local dialects / dialect areas",
+              "note": "复数主语 Dialects 搭配 are。",
+              "surfaceForms": [
+                "dialecting",
+                "dialected",
+                "dialects",
+                "dialect"
+              ]
+            },
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            },
+            {
+              "term": "culture",
+              "pos": "n.",
+              "meaningInContext": "the customs, arts and beliefs of a society",
+              "zhHint": "文化",
+              "collocation": "traditional Chinese culture / local culture",
+              "note": "不可数，不加 s。",
+              "surfaceForms": [
+                "culturing",
+                "cultured",
+                "cultures",
+                "culture"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp03-e05",
+      "title": null,
+      "sourceZh": "春节贴春联是中国人庆祝新年的重要习俗。",
+      "image": "/translations/kp03-03.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e05-s1",
+          "zh": "春节贴春联是中国人庆祝新年的重要习俗。",
+          "reference": "Putting up Spring Festival couplets is an important custom for Chinese people celebrating the New Year.",
+          "focus": "动名词短语作主语（谓语用单数）+ an important custom for",
+          "note": "中文是「重要习俗」不是「组成部分」，故换成 custom；动名词 Putting up 作主语，谓语用 is。这里的 for 表示「对……而言」，an important custom for Chinese people = 对中国人而言的重要习俗；celebrating the New Year 是现在分词短语作后置定语，修饰 Chinese people（= who celebrate the New Year），说明是哪一类中国人。若写成 for Chinese people to celebrate，for + 名词 + 不定式通常表示「供/让某人做某事」，语义会偏向目的，读成「一种让中国人去庆祝的习俗」，而且 celebrate 还缺宾语；要用不定式，最好改成 It is an important custom for Chinese people to put up Spring Festival couplets to celebrate the New Year（it 作形式主语，不定式才是真正主语）。",
+          "wordCards": [
+            {
+              "term": "put up",
+              "pos": "phr. v.",
+              "meaningInContext": "to attach something to a wall or surface",
+              "zhHint": "张贴；挂起",
+              "collocation": "put up Spring Festival couplets",
+              "note": "动名词 Putting up 作主语，谓语用单数 is。",
+              "surfaceForms": [
+                "putting up",
+                "puts up",
+                "put up"
+              ]
+            },
+            {
+              "term": "couplet",
+              "pos": "n.",
+              "meaningInContext": "a pair of lines written on red paper at Spring Festival",
+              "zhHint": "对联；春联",
+              "collocation": "Spring Festival couplets",
+              "note": "常用复数 couplets。",
+              "surfaceForms": [
+                "coupleting",
+                "coupleted",
+                "couplets",
+                "couplet"
+              ]
+            },
+            {
+              "term": "custom",
+              "pos": "n.",
+              "meaningInContext": "a traditional way of behaving",
+              "zhHint": "习俗",
+              "collocation": "an important custom / wedding customs",
+              "note": "「重要习俗」把 part 换成 custom。",
+              "surfaceForms": [
+                "customing",
+                "customed",
+                "customs",
+                "custom"
+              ]
+            },
+            {
+              "term": "celebrate",
+              "pos": "v.",
+              "meaningInContext": "to mark a special event with activities",
+              "zhHint": "庆祝",
+              "collocation": "celebrate the New Year / celebrations",
+              "note": "现在分词 celebrating 作后置定语。",
+              "surfaceForms": [
+                "celebrating",
+                "celebrates",
+                "celebrated",
+                "celebrate"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp03-e06",
+      "title": null,
+      "sourceZh": "红色旅游是中国旅游业的重要组成部分。",
+      "image": "/translations/kp03-03.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp03-e06-s1",
+          "zh": "红色旅游是中国旅游业的重要组成部分。",
+          "reference": "Red tourism is an important part of China's tourism industry.",
+          "focus": "is an important part of + 所属名词短语",
+          "note": "「中国旅游业」用 China’s tourism industry，不要写成 China tourism。",
+          "wordCards": [
+            {
+              "term": "tourism",
+              "pos": "n.",
+              "meaningInContext": "the business of providing services for travellers",
+              "zhHint": "旅游业",
+              "collocation": "China's tourism industry / red tourism",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "tourisming",
+                "tourismed",
+                "tourisms",
+                "tourism"
+              ]
+            },
+            {
+              "term": "industry",
+              "pos": "n.",
+              "meaningInContext": "all the businesses involved in a particular activity",
+              "zhHint": "行业；产业",
+              "collocation": "the tourism industry / manufacturing industry",
+              "note": "「旅游业」= tourism industry。",
+              "surfaceForms": [
+                "industrying",
+                "industryed",
+                "industries",
+                "industry"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

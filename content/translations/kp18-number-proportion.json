@@ -1,0 +1,725 @@
+{
+  "id": "kp18-number-proportion",
+  "category": "数量与占比",
+  "title": "必考点 18｜「有 / 数量 / 占比 / 增幅」",
+  "pattern": "have / has；There be；account for + 百分比；more than / over + 数字",
+  "image": "/translations/kp18-00.png",
+  "rule": "「有」分两种：① 主语拥有 → have / has（Beijing Daxing International Airport has 82 boarding gates）；② 某处存在 → There be（There are nine major cities in the Pearl River Delta）。「占比」用 account for + 百分比，常作伴随状语 accounting for over 92 percent of ...；「数量超过」more than / over + 数字，或动词 exceed；「截至……」By the end of 2023 配过去完成时 had；「约为」about / approximately。课件还给了 with 伴随状语（With this car, I will no longer be late）。",
+  "pitfalls": [
+    "存在句用 There be，别一律写成 has（「珠江三角洲有九座城市」→ There are nine major cities ...）",
+    "account for 后接百分比，不接具体数量：accounting for over 92 percent",
+    "「占全球总产量的 60% 以上」over 60 percent of global output",
+    "「截至 2023 年底」By the end of 2023，配 had",
+    "数字单位别漏：57 million / 10 million units / 110 cubic meters",
+    "课件手写提示：accommodate = 容纳（动词），accommodation = 食宿，别混用"
+  ],
+  "examples": [
+    {
+      "id": "kp18-e01",
+      "title": null,
+      "sourceZh": "中国有多种不同风格的四合院。",
+      "image": "/translations/kp18-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e01-s1",
+          "zh": "中国有多种不同风格的四合院。",
+          "reference": "There are various styles of siheyuan compounds in China.",
+          "focus": "There be 存在句",
+          "note": "课件高亮了 siheyuan compounds；文化专有词用拼音，不加 s。",
+          "wordCards": [
+            {
+              "term": "various",
+              "pos": "adj.",
+              "meaningInContext": "of several different kinds",
+              "zhHint": "多种的",
+              "collocation": "various styles / various measures",
+              "note": "后接复数名词。",
+              "surfaceForms": [
+                "variousing",
+                "varioused",
+                "variouses",
+                "various"
+              ]
+            },
+            {
+              "term": "style",
+              "pos": "n.",
+              "meaningInContext": "a particular design or way of doing something",
+              "zhHint": "风格",
+              "collocation": "various styles of siheyuan compounds",
+              "note": "可数，多种风格用复数。",
+              "surfaceForms": [
+                "styling",
+                "styled",
+                "styles",
+                "style"
+              ]
+            },
+            {
+              "term": "siheyuan",
+              "pos": "n.",
+              "meaningInContext": "a traditional Chinese courtyard residence",
+              "zhHint": "四合院",
+              "collocation": "siheyuan compounds",
+              "note": "文化专有词用拼音，不加 s。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "siheyuan"
+              ]
+            },
+            {
+              "term": "compound",
+              "pos": "n.",
+              "meaningInContext": "an enclosed group of buildings",
+              "zhHint": "院落",
+              "collocation": "siheyuan compounds",
+              "note": "「四合院」= siheyuan compounds，复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "compounding",
+                "compounded",
+                "compounds",
+                "compound"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e02",
+      "title": null,
+      "sourceZh": "珠江三角洲有九座主要城市。",
+      "image": "/translations/kp18-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e02-s1",
+          "zh": "珠江三角洲有九座主要城市。",
+          "reference": "There are nine major cities in the Pearl River Delta.",
+          "focus": "There be + 数量 + 地点",
+          "note": "课件圈出了 major；「有」表存在用 There are，不用 The delta has。",
+          "wordCards": [
+            {
+              "term": "major",
+              "pos": "adj.",
+              "meaningInContext": "important or large in scale",
+              "zhHint": "主要的；重大的",
+              "collocation": "major economic regions / a major role",
+              "note": "比 important 更强调规模。",
+              "surfaceForms": [
+                "majoring",
+                "majored",
+                "majors",
+                "major"
+              ]
+            },
+            {
+              "term": "delta",
+              "pos": "n.",
+              "meaningInContext": "a triangular area where a river splits before reaching the sea",
+              "zhHint": "三角洲",
+              "collocation": "the Pearl River Delta",
+              "note": "专有名词各词首字母大写。",
+              "surfaceForms": [
+                "deltaing",
+                "deltaed",
+                "deltas",
+                "delta"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e03",
+      "title": null,
+      "sourceZh": "据记载，历史上曾有 72 位皇帝到泰山祭祀。",
+      "image": "/translations/kp18-00.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e03-s1",
+          "zh": "据记载，历史上曾有 72 位皇帝到泰山祭祀。",
+          "reference": "According to historical records, 72 emperors once traveled to Mount Tai to offer sacrifices.",
+          "focus": "According to ... + 过去时 + 目的状语",
+          "note": "课件只给中文（截图底部被裁），译文为补全；「据记载」According to historical records；「祭祀」offer sacrifices。",
+          "wordCards": [
+            {
+              "term": "record",
+              "pos": "n.",
+              "meaningInContext": "a written account of past events",
+              "zhHint": "记载",
+              "collocation": "according to historical records",
+              "note": "「据记载」according to historical records。",
+              "surfaceForms": [
+                "recording",
+                "recorded",
+                "records",
+                "record"
+              ]
+            },
+            {
+              "term": "historical",
+              "pos": "adj.",
+              "meaningInContext": "relating to the past",
+              "zhHint": "历史的",
+              "collocation": "historical records / historical sites",
+              "note": "易混 historic（有历史意义的）。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "historicaling",
+                "historicaled",
+                "historicals",
+                "historical"
+              ]
+            },
+            {
+              "term": "emperor",
+              "pos": "n.",
+              "meaningInContext": "the ruler of an empire",
+              "zhHint": "皇帝",
+              "collocation": "72 emperors / ancient emperors",
+              "note": "可数，72 后用复数。",
+              "surfaceForms": [
+                "emperoring",
+                "emperored",
+                "emperors",
+                "emperor"
+              ]
+            },
+            {
+              "term": "sacrifice",
+              "pos": "n.",
+              "meaningInContext": "an offering made to a god or ancestor",
+              "zhHint": "祭祀；祭品",
+              "collocation": "offer sacrifices",
+              "note": "常用复数 offerings/sacrifices。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "sacrificing",
+                "sacrificed",
+                "sacrifices",
+                "sacrifice"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "theme",
+                  "title": "祭祀相关",
+                  "items": [
+                    {
+                      "term": "worship",
+                      "pos": "v.",
+                      "meaningEn": "to honour a god with ceremonies",
+                      "zhHint": "祭祀 / 祭拜"
+                    },
+                    {
+                      "term": "offer sacrifices",
+                      "pos": "phr.",
+                      "meaningEn": "to make ritual offerings",
+                      "zhHint": "举行祭祀"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e04",
+      "title": null,
+      "sourceZh": "截至 2023 年底，中国私营企业数量超过 5700 万家，占全部企业的 92% 以上。",
+      "image": "/translations/kp18-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e04-s1",
+          "zh": "截至 2023 年底，中国私营企业数量超过 5700 万家，占全部企业的 92% 以上。",
+          "reference": "By the end of 2023, China had more than 57 million private enterprises, accounting for over 92 percent of all enterprises.",
+          "focus": "By the end of + had + accounting for（伴随状语表占比）",
+          "note": "课件手写把 5700 万改成了 57 million；accounting for 作伴随状语，后面只接百分比。",
+          "wordCards": [
+            {
+              "term": "enterprise",
+              "pos": "n.",
+              "meaningInContext": "a business company",
+              "zhHint": "企业",
+              "collocation": "private enterprises / small enterprises",
+              "note": "可数名词，用复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "enterprising",
+                "enterprises",
+                "enterprised",
+                "enterprise"
+              ]
+            },
+            {
+              "term": "private",
+              "pos": "adj.",
+              "meaningInContext": "owned by individuals rather than the state",
+              "zhHint": "私营的；私人的",
+              "collocation": "the private economy / private enterprises",
+              "note": "「私营经济」the private economy。",
+              "surfaceForms": [
+                "privating",
+                "privates",
+                "privated",
+                "private"
+              ]
+            },
+            {
+              "term": "account",
+              "pos": "v.",
+              "meaningInContext": "to make up a particular proportion",
+              "zhHint": "占比",
+              "collocation": "account for over 92 percent of",
+              "note": "accounting for ... 作伴随状语表占比；不接具体数量。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "accounting",
+                "accounted",
+                "accounts",
+                "account"
+              ]
+            },
+            {
+              "term": "percent",
+              "pos": "n.",
+              "meaningInContext": "one part in every hundred",
+              "zhHint": "百分比",
+              "collocation": "over 92 percent of / 60 percent",
+              "note": "数字后不加 s。",
+              "surfaceForms": [
+                "percent"
+              ]
+            },
+            {
+              "term": "million",
+              "pos": "num.",
+              "meaningInContext": "the number 1,000,000",
+              "zhHint": "百万",
+              "collocation": "57 million / more than 10 million",
+              "note": "具体数字后不加 s。",
+              "surfaceForms": [
+                "million"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "截至 2023 年底",
+          "en": "By the end of 2023",
+          "note": "配过去完成时"
+        },
+        {
+          "chunk": "中国私营企业数量超过 5700 万家",
+          "en": "China had more than 57 million private enterprises",
+          "note": "数量表达"
+        },
+        {
+          "chunk": "占全部企业的 92% 以上",
+          "en": "accounting for over 92 percent of all enterprises",
+          "note": "伴随状语表占比"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e05",
+      "title": null,
+      "sourceZh": "中国新能源汽车年产量已超过 1000 万辆，占全球总产量的 60% 以上。",
+      "image": "/translations/kp18-01.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e05-s1",
+          "zh": "中国新能源汽车年产量已超过 1000 万辆，占全球总产量的 60% 以上。",
+          "reference": "China's annual output of new energy vehicles has exceeded 10 million units, accounting for over 60 percent of global output.",
+          "focus": "has exceeded + accounting for",
+          "note": "课件只给中文（截图底部被裁），译文为补全；1000 万 = 10 million，别写成 1000 million。",
+          "wordCards": [
+            {
+              "term": "annual",
+              "pos": "adj.",
+              "meaningInContext": "happening once a year",
+              "zhHint": "年度的",
+              "collocation": "annual output / annual report",
+              "note": "「年产量」annual output。",
+              "surfaceForms": [
+                "annualing",
+                "annualed",
+                "annuals",
+                "annual"
+              ]
+            },
+            {
+              "term": "output",
+              "pos": "n.",
+              "meaningInContext": "the amount produced by a country or industry",
+              "zhHint": "产量",
+              "collocation": "annual output / global output",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "outputing",
+                "outputed",
+                "outputs",
+                "output"
+              ]
+            },
+            {
+              "term": "vehicle",
+              "pos": "n.",
+              "meaningInContext": "a machine used for transporting people or goods",
+              "zhHint": "车辆；汽车",
+              "collocation": "new energy vehicles",
+              "note": "新能源汽车固定译法，用复数。",
+              "surfaceForms": [
+                "vehicling",
+                "vehicled",
+                "vehicles",
+                "vehicle"
+              ]
+            },
+            {
+              "term": "exceed",
+              "pos": "v.",
+              "meaningInContext": "to be greater than a number or limit",
+              "zhHint": "超过",
+              "collocation": "has exceeded 10 million units",
+              "note": "比 more than 更书面，配现在完成时。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "exceeding",
+                "exceeded",
+                "exceeds",
+                "exceed"
+              ]
+            },
+            {
+              "term": "global",
+              "pos": "adj.",
+              "meaningInContext": "relating to the whole world",
+              "zhHint": "全球的",
+              "collocation": "global output / global warming",
+              "note": "「全球总产量」global output。",
+              "surfaceForms": [
+                "globaling",
+                "globaled",
+                "globals",
+                "global"
+              ]
+            },
+            {
+              "term": "account",
+              "pos": "v.",
+              "meaningInContext": "to make up a particular proportion",
+              "zhHint": "占比",
+              "collocation": "account for over 92 percent of",
+              "note": "accounting for ... 作伴随状语表占比；不接具体数量。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "accounting",
+                "accounted",
+                "accounts",
+                "account"
+              ]
+            },
+            {
+              "term": "percent",
+              "pos": "n.",
+              "meaningInContext": "one part in every hundred",
+              "zhHint": "百分比",
+              "collocation": "over 92 percent of / 60 percent",
+              "note": "数字后不加 s。",
+              "surfaceForms": [
+                "percent"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e06",
+      "title": null,
+      "sourceZh": "天宫空间站的活动空间约为 110 立方米，可容纳三名航天员长期驻留。",
+      "image": "/translations/kp18-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e06-s1",
+          "zh": "天宫空间站的活动空间约为 110 立方米，可容纳三名航天员长期驻留。",
+          "reference": "The Tiangong Space Station provides about 110 cubic meters of active space and can accommodate three astronauts for long stays.",
+          "focus": "数量 + can accommodate（容纳）",
+          "note": "课件手写提示 accommodate = 容纳容留，Accommodation = 食宿，别混用；「约为」about。",
+          "wordCards": [
+            {
+              "term": "provide",
+              "pos": "v.",
+              "meaningInContext": "to give or supply something",
+              "zhHint": "提供",
+              "collocation": "provide useful experience / provide support",
+              "note": "与 contributed 并列用过去分词 provided。",
+              "surfaceForms": [
+                "providing",
+                "provided",
+                "provides",
+                "provide"
+              ]
+            },
+            {
+              "term": "cubic",
+              "pos": "adj.",
+              "meaningInContext": "measured in three dimensions",
+              "zhHint": "立方的",
+              "collocation": "110 cubic meters",
+              "note": "「立方米」cubic meters。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "cubic"
+              ]
+            },
+            {
+              "term": "meter",
+              "pos": "n.",
+              "meaningInContext": "a unit of length in the metric system",
+              "zhHint": "米",
+              "collocation": "110 cubic meters",
+              "note": "立方米 = cubic meters。",
+              "surfaceForms": [
+                "metering",
+                "metered",
+                "meters",
+                "meter"
+              ]
+            },
+            {
+              "term": "active",
+              "pos": "adj.",
+              "meaningInContext": "available for use or activity",
+              "zhHint": "活动的；可用的",
+              "collocation": "active space",
+              "note": "「活动空间」active space，不是 activity space。",
+              "surfaceForms": [
+                "activing",
+                "actived",
+                "actives",
+                "active"
+              ]
+            },
+            {
+              "term": "space",
+              "pos": "n.",
+              "meaningInContext": "the area beyond the earth where planets and stars are",
+              "zhHint": "太空；空间",
+              "collocation": "the space program / active space",
+              "note": "课件同时出现「航天」与「活动空间」两义。",
+              "surfaceForms": [
+                "spacing",
+                "spaces",
+                "spaced",
+                "space"
+              ]
+            },
+            {
+              "term": "accommodate",
+              "pos": "v.",
+              "meaningInContext": "to provide enough space for people to stay",
+              "zhHint": "容纳；容留",
+              "collocation": "can accommodate three astronauts",
+              "note": "课件手写提示：accommodate 是「容纳」，accommodation 是「食宿」，别混用。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "accommodating",
+                "accommodates",
+                "accommodated",
+                "accommodate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "accommodate",
+                      "pos": "v.",
+                      "meaningEn": "to provide space for someone",
+                      "zhHint": "容纳"
+                    },
+                    {
+                      "term": "accommodation",
+                      "pos": "n.",
+                      "meaningEn": "a place to stay; lodging",
+                      "zhHint": "食宿 / 住宿"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "astronaut",
+              "pos": "n.",
+              "meaningInContext": "a person trained to travel in space",
+              "zhHint": "航天员",
+              "collocation": "three astronauts",
+              "note": "可数，三名用复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "astronauting",
+                "astronauted",
+                "astronauts",
+                "astronaut"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp18-e07",
+      "title": null,
+      "sourceZh": "北京大兴国际机场有 82 个登机口。",
+      "image": "/translations/kp18-03.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp18-e07-s1",
+          "zh": "北京大兴国际机场有 82 个登机口。",
+          "reference": "Beijing Daxing International Airport has 82 boarding gates.",
+          "focus": "主语拥有 → have / has",
+          "note": "课件补充了一组机场词汇：boarding ↔ departure 出发、take off 起飞、land 降落、domestic 国内的、international 国际的，一并做成词卡方便背。",
+          "wordCards": [
+            {
+              "term": "airport",
+              "pos": "n.",
+              "meaningInContext": "a place where aircraft take off and land",
+              "zhHint": "机场",
+              "collocation": "Beijing Daxing International Airport",
+              "note": "专有名词逐词大写。",
+              "surfaceForms": [
+                "airporting",
+                "airported",
+                "airports",
+                "airport"
+              ]
+            },
+            {
+              "term": "boarding",
+              "pos": "n./adj.",
+              "meaningInContext": "the act of getting on a plane or ship",
+              "zhHint": "登机（的）",
+              "collocation": "82 boarding gates / boarding pass",
+              "note": "课件补充：boarding ↔ departure 出发。",
+              "surfaceForms": [
+                "boardinging",
+                "boardinged",
+                "boardings",
+                "boarding"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "theme",
+                  "title": "课件补充 · 机场词汇",
+                  "items": [
+                    {
+                      "term": "departure",
+                      "pos": "n.",
+                      "meaningEn": "the act of leaving a place",
+                      "zhHint": "出发"
+                    },
+                    {
+                      "term": "take off",
+                      "pos": "phr. v.",
+                      "meaningEn": "when an aircraft leaves the ground",
+                      "zhHint": "起飞"
+                    },
+                    {
+                      "term": "land",
+                      "pos": "v.",
+                      "meaningEn": "when an aircraft returns to the ground",
+                      "zhHint": "降落"
+                    },
+                    {
+                      "term": "domestic",
+                      "pos": "adj.",
+                      "meaningEn": "relating to one’s own country",
+                      "zhHint": "国内的"
+                    },
+                    {
+                      "term": "international",
+                      "pos": "adj.",
+                      "meaningEn": "involving two or more countries",
+                      "zhHint": "国际的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "gate",
+              "pos": "n.",
+              "meaningInContext": "a place at an airport where passengers board",
+              "zhHint": "登机口",
+              "collocation": "boarding gates",
+              "note": "82 个用复数。",
+              "surfaceForms": [
+                "gating",
+                "gated",
+                "gates",
+                "gate"
+              ]
+            },
+            {
+              "term": "international",
+              "pos": "adj.",
+              "meaningInContext": "involving two or more countries",
+              "zhHint": "国际的",
+              "collocation": "international influence / internationally influential",
+              "note": "副词 internationally 修饰形容词 influential。",
+              "surfaceForms": [
+                "international",
+                "internationally",
+                "internationals"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

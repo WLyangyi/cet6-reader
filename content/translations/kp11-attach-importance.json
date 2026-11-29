@@ -1,0 +1,693 @@
+{
+  "id": "kp11-attach-importance",
+  "category": "态度与评价",
+  "title": "必考点 11｜「高度重视 / 越来越重视」",
+  "pattern": "attach great importance to / pay increasing attention to / value (v.) / place great value on",
+  "image": "/translations/kp11-00.png",
+  "rule": "「高度重视」核心译法 attach great importance to + 名词短语；课件给的同义链还有 value (v. 重视)、place great / extreme value on、pay increasing attention to。注意 to 是介词，后面只能接名词或动名词（to guiding the public），不能接动词原形。主语是单数机构用 attaches，复数机构用 attach / are paying。「一直高度重视」配现在完成时 has always attached great importance to。",
+  "pitfalls": [
+    "attach importance to 的 to 是介词：to the development of ... / to guiding ...，不接动词原形",
+    "要用名词 importance，别写成 attach important to",
+    "「一直」配现在完成时 has always attached",
+    "「越来越重视」用 are paying increasing attention to，不是 more and more value",
+    "主语单数用 attaches / values，复数用 attach / value"
+  ],
+  "examples": [
+    {
+      "id": "kp11-e01",
+      "title": null,
+      "sourceZh": "中国政府高度重视私营经济的发展。",
+      "image": "/translations/kp11-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp11-e01-s1",
+          "zh": "中国政府高度重视私营经济的发展。",
+          "reference": "The Chinese government attaches great importance to the development of the private economy.",
+          "focus": "attach great importance to + 名词短语",
+          "note": "课件给的完整原句；单数主语用 attaches，to 后接 the development of ...。",
+          "wordCards": [
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "attach",
+              "pos": "v.",
+              "meaningInContext": "to consider something as having a particular importance",
+              "zhHint": "重视；赋予",
+              "collocation": "attach great importance to / attach value to",
+              "note": "核心搭配 attach great importance to，to 是介词后接名词/动名词。",
+              "surfaceForms": [
+                "attaching",
+                "attached",
+                "attaches",
+                "attach"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "place great value on",
+                      "pos": "phr.",
+                      "meaningEn": "to consider very important",
+                      "zhHint": "高度重视"
+                    },
+                    {
+                      "term": "pay increasing attention to",
+                      "pos": "phr.",
+                      "meaningEn": "to focus more and more on",
+                      "zhHint": "越来越重视"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "importance",
+              "pos": "n.",
+              "meaningInContext": "the quality of being significant",
+              "zhHint": "重要性",
+              "collocation": "attach great importance to / of great importance",
+              "note": "别写成 attach important to（要用名词）。",
+              "surfaceForms": [
+                "importancing",
+                "importanced",
+                "importances",
+                "importance"
+              ]
+            },
+            {
+              "term": "private",
+              "pos": "adj.",
+              "meaningInContext": "owned by individuals rather than the state",
+              "zhHint": "私营的；私人的",
+              "collocation": "the private economy / private enterprises",
+              "note": "「私营经济」the private economy。",
+              "surfaceForms": [
+                "privating",
+                "privates",
+                "privated",
+                "private"
+              ]
+            },
+            {
+              "term": "economy",
+              "pos": "n.",
+              "meaningInContext": "the system of production and trade in a country",
+              "zhHint": "经济",
+              "collocation": "China's economy / economic growth",
+              "note": "名词 economy → 形容词 economic。",
+              "surfaceForms": [
+                "economying",
+                "economies",
+                "economyed",
+                "economy"
+              ]
+            },
+            {
+              "term": "development",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or becoming more advanced",
+              "zhHint": "发展",
+              "collocation": "the development of / economic development",
+              "note": "「随着……的发展」用 with the development of，动词 develop 要名词化。",
+              "surfaceForms": [
+                "developmenting",
+                "developmented",
+                "developments",
+                "development"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "中国政府",
+          "en": "The Chinese government",
+          "note": "单数第三人称主语"
+        },
+        {
+          "chunk": "高度重视",
+          "en": "attaches great importance to",
+          "note": "固定搭配，to 是介词"
+        },
+        {
+          "chunk": "私营经济的发展",
+          "en": "the development of the private economy",
+          "note": "of 结构作宾语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp11-e02",
+      "title": null,
+      "sourceZh": "中国政府高度重视绿色经济的发展。",
+      "image": "/translations/kp11-00.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp11-e02-s1",
+          "zh": "中国政府高度重视绿色经济的发展。",
+          "reference": "The Chinese government attaches great importance to the development of the green economy.",
+          "focus": "同构换宾语练习",
+          "note": "课件只给中文（位于截图末行、译文被裁），译文为补全；与上句完全同构，只换宾语。",
+          "wordCards": [
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "attach",
+              "pos": "v.",
+              "meaningInContext": "to consider something as having a particular importance",
+              "zhHint": "重视；赋予",
+              "collocation": "attach great importance to / attach value to",
+              "note": "核心搭配 attach great importance to，to 是介词后接名词/动名词。",
+              "surfaceForms": [
+                "attaching",
+                "attached",
+                "attaches",
+                "attach"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "place great value on",
+                      "pos": "phr.",
+                      "meaningEn": "to consider very important",
+                      "zhHint": "高度重视"
+                    },
+                    {
+                      "term": "pay increasing attention to",
+                      "pos": "phr.",
+                      "meaningEn": "to focus more and more on",
+                      "zhHint": "越来越重视"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "importance",
+              "pos": "n.",
+              "meaningInContext": "the quality of being significant",
+              "zhHint": "重要性",
+              "collocation": "attach great importance to / of great importance",
+              "note": "别写成 attach important to（要用名词）。",
+              "surfaceForms": [
+                "importancing",
+                "importanced",
+                "importances",
+                "importance"
+              ]
+            },
+            {
+              "term": "green",
+              "pos": "adj.",
+              "meaningInContext": "concerned with protecting the natural environment",
+              "zhHint": "绿色的；环保的",
+              "collocation": "the green economy / green development",
+              "note": "「绿色经济」固定译法。",
+              "surfaceForms": [
+                "greening",
+                "greened",
+                "greens",
+                "green"
+              ]
+            },
+            {
+              "term": "economy",
+              "pos": "n.",
+              "meaningInContext": "the system of production and trade in a country",
+              "zhHint": "经济",
+              "collocation": "China's economy / economic growth",
+              "note": "名词 economy → 形容词 economic。",
+              "surfaceForms": [
+                "economying",
+                "economies",
+                "economyed",
+                "economy"
+              ]
+            },
+            {
+              "term": "development",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or becoming more advanced",
+              "zhHint": "发展",
+              "collocation": "the development of / economic development",
+              "note": "「随着……的发展」用 with the development of，动词 develop 要名词化。",
+              "surfaceForms": [
+                "developmenting",
+                "developmented",
+                "developments",
+                "development"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp11-e03",
+      "title": null,
+      "sourceZh": "中国政府十分重视引导公众养成健康的饮食习惯。",
+      "image": "/translations/kp11-01.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp11-e03-s1",
+          "zh": "中国政府十分重视引导公众养成健康的饮食习惯。",
+          "reference": "The Chinese government attaches great importance to guiding the public to develop healthy eating habits.",
+          "focus": "attach importance to + 动名词 guiding",
+          "note": "课件只给中文并高亮「十分」；to 是介词，后面必须用动名词 guiding，再接 the public to develop。",
+          "wordCards": [
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "attach",
+              "pos": "v.",
+              "meaningInContext": "to consider something as having a particular importance",
+              "zhHint": "重视；赋予",
+              "collocation": "attach great importance to / attach value to",
+              "note": "核心搭配 attach great importance to，to 是介词后接名词/动名词。",
+              "surfaceForms": [
+                "attaching",
+                "attached",
+                "attaches",
+                "attach"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "place great value on",
+                      "pos": "phr.",
+                      "meaningEn": "to consider very important",
+                      "zhHint": "高度重视"
+                    },
+                    {
+                      "term": "pay increasing attention to",
+                      "pos": "phr.",
+                      "meaningEn": "to focus more and more on",
+                      "zhHint": "越来越重视"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "importance",
+              "pos": "n.",
+              "meaningInContext": "the quality of being significant",
+              "zhHint": "重要性",
+              "collocation": "attach great importance to / of great importance",
+              "note": "别写成 attach important to（要用名词）。",
+              "surfaceForms": [
+                "importancing",
+                "importanced",
+                "importances",
+                "importance"
+              ]
+            },
+            {
+              "term": "guide",
+              "pos": "v.",
+              "meaningInContext": "to direct or lead someone towards a behaviour",
+              "zhHint": "引导",
+              "collocation": "guide the public to develop / guidance",
+              "note": "介词 to 后用动名词 guiding。",
+              "surfaceForms": [
+                "guiding",
+                "guides",
+                "guided",
+                "guide"
+              ]
+            },
+            {
+              "term": "public",
+              "pos": "n.",
+              "meaningInContext": "ordinary people in general",
+              "zhHint": "公众",
+              "collocation": "open to the public / the general public",
+              "note": "open to the public 免费/向公众开放。",
+              "surfaceForms": [
+                "publicing",
+                "publiced",
+                "publics",
+                "public"
+              ]
+            },
+            {
+              "term": "develop",
+              "pos": "v.",
+              "meaningInContext": "to grow, form or make something better",
+              "zhHint": "发展；养成",
+              "collocation": "develop healthy habits / developing rural tourism",
+              "note": "作主语用动名词 Developing；「养成习惯」develop habits。",
+              "surfaceForms": [
+                "developing",
+                "developed",
+                "develops",
+                "develop"
+              ]
+            },
+            {
+              "term": "healthy",
+              "pos": "adj.",
+              "meaningInContext": "good for the body or mind",
+              "zhHint": "健康的",
+              "collocation": "healthy eating habits / a healthy diet",
+              "note": "「饮食习惯」eating habits。",
+              "surfaceForms": [
+                "healthying",
+                "healthyed",
+                "healthies",
+                "healthy"
+              ]
+            },
+            {
+              "term": "habit",
+              "pos": "n.",
+              "meaningInContext": "a regular behaviour that is hard to change",
+              "zhHint": "习惯",
+              "collocation": "eating habits / form a habit",
+              "note": "常用复数 habits。",
+              "surfaceForms": [
+                "habiting",
+                "habited",
+                "habits",
+                "habit"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp11-e04",
+      "title": null,
+      "sourceZh": "中国一直高度重视高等教育的发展。",
+      "image": "/translations/kp11-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp11-e04-s1",
+          "zh": "中国一直高度重视高等教育的发展。",
+          "reference": "China has always attached great importance to the development of higher education.",
+          "focus": "现在完成时 has always attached",
+          "note": "「一直」是完成时信号词，与必考点 07 相通；「高等教育」higher education，不是 high education。",
+          "wordCards": [
+            {
+              "term": "attach",
+              "pos": "v.",
+              "meaningInContext": "to consider something as having a particular importance",
+              "zhHint": "重视；赋予",
+              "collocation": "attach great importance to / attach value to",
+              "note": "核心搭配 attach great importance to，to 是介词后接名词/动名词。",
+              "surfaceForms": [
+                "attaching",
+                "attached",
+                "attaches",
+                "attach"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "place great value on",
+                      "pos": "phr.",
+                      "meaningEn": "to consider very important",
+                      "zhHint": "高度重视"
+                    },
+                    {
+                      "term": "pay increasing attention to",
+                      "pos": "phr.",
+                      "meaningEn": "to focus more and more on",
+                      "zhHint": "越来越重视"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "importance",
+              "pos": "n.",
+              "meaningInContext": "the quality of being significant",
+              "zhHint": "重要性",
+              "collocation": "attach great importance to / of great importance",
+              "note": "别写成 attach important to（要用名词）。",
+              "surfaceForms": [
+                "importancing",
+                "importanced",
+                "importances",
+                "importance"
+              ]
+            },
+            {
+              "term": "higher",
+              "pos": "adj.",
+              "meaningInContext": "relating to education after secondary school",
+              "zhHint": "高等的",
+              "collocation": "higher education / higher level",
+              "note": "「高等教育」higher education，不是 high education。",
+              "surfaceForms": [
+                "highering",
+                "highered",
+                "highers",
+                "higher"
+              ]
+            },
+            {
+              "term": "education",
+              "pos": "n.",
+              "meaningInContext": "the process of teaching and learning",
+              "zhHint": "教育",
+              "collocation": "higher education / the education system",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "educationing",
+                "educationed",
+                "educations",
+                "education"
+              ]
+            },
+            {
+              "term": "development",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or becoming more advanced",
+              "zhHint": "发展",
+              "collocation": "the development of / economic development",
+              "note": "「随着……的发展」用 with the development of，动词 develop 要名词化。",
+              "surfaceForms": [
+                "developmenting",
+                "developmented",
+                "developments",
+                "development"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp11-e05",
+      "title": null,
+      "sourceZh": "各地政府越来越重视公共设施建设。",
+      "image": "/translations/kp11-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp11-e05-s1",
+          "zh": "各地政府越来越重视公共设施建设。",
+          "reference": "Local governments are paying increasing attention to the construction of public facilities.",
+          "focus": "pay increasing attention to（越来越重视）",
+          "note": "复数主语配 are paying；to 后仍是名词短语 the construction of ...。",
+          "wordCards": [
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            },
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "attention",
+              "pos": "n.",
+              "meaningInContext": "the act of concentrating on something",
+              "zhHint": "注意力",
+              "collocation": "pay increasing attention to",
+              "note": "pay attention to 的 to 同样是介词。",
+              "surfaceForms": [
+                "attentioning",
+                "attentioned",
+                "attentions",
+                "attention"
+              ]
+            },
+            {
+              "term": "construction",
+              "pos": "n.",
+              "meaningInContext": "the process of building something",
+              "zhHint": "建设；建造",
+              "collocation": "bridge construction / under construction",
+              "note": "桥梁建设史 the history of bridge construction。",
+              "surfaceForms": [
+                "constructioning",
+                "constructioned",
+                "constructions",
+                "construction"
+              ]
+            },
+            {
+              "term": "public",
+              "pos": "n.",
+              "meaningInContext": "ordinary people in general",
+              "zhHint": "公众",
+              "collocation": "open to the public / the general public",
+              "note": "open to the public 免费/向公众开放。",
+              "surfaceForms": [
+                "publicing",
+                "publiced",
+                "publics",
+                "public"
+              ]
+            },
+            {
+              "term": "facility",
+              "pos": "n.",
+              "meaningInContext": "a building or service provided for a particular purpose",
+              "zhHint": "设施",
+              "collocation": "sport facilities / public facilities",
+              "note": "常用复数 facilities。",
+              "surfaceForms": [
+                "facilitying",
+                "facilities",
+                "facilityed",
+                "facility"
+              ]
+            },
+            {
+              "term": "increasing",
+              "pos": "adj.",
+              "meaningInContext": "becoming larger in number or amount",
+              "zhHint": "越来越多的",
+              "collocation": "an increasing number of / increasing demand",
+              "note": "an increasing number of + 复数名词 + 复数谓语。",
+              "surfaceForms": [
+                "increasinging",
+                "increasinged",
+                "increasings",
+                "increasing"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "a growing number of",
+                      "pos": "phrase",
+                      "meaningEn": "more and more people or things",
+                      "zhHint": "越来越多的"
+                    },
+                    {
+                      "term": "more and more",
+                      "pos": "phrase",
+                      "meaningEn": "an increasing quantity of",
+                      "zhHint": "越来越多的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

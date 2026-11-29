@@ -1,0 +1,493 @@
+{
+  "id": "kp09-because",
+  "category": "因果逻辑",
+  "title": "必考点 09｜「由于 / 因为」",
+  "pattern": "Because + 句子 / as + 句子 / because of + 短语 / due to + 名词",
+  "image": "/translations/kp09-00.jpg",
+  "rule": "按后面接的成分选词：Because + 完整句子（原因状语从句）；as + 句子（语气较弱，常放句首）；because of / due to + 名词短语（不接句子）。「由于气候变化」是名词短语 → Due to climate change / Because of climate change；「由于使用统一的汉字」可写成 Because a unified writing system is used（从句）或 Due to the use of a unified writing system（短语）。",
+  "pitfalls": [
+    "because of 后只能接名词 / 动名词，不能接主谓句：Because of climate change ✓ / Because of climate changed ✗",
+    "because 与 so 不能同时出现（中文「因为…所以…」英文只留一个）",
+    "as 引导原因从句时放句首，后面照常有主句",
+    "课件手写对比：Because climate changed（从句）与 Because of climate change（短语）只能二选一",
+    "「发音相近」sound similar；「象征着」symbolizes"
+  ],
+  "examples": [
+    {
+      "id": "kp09-e01",
+      "title": null,
+      "sourceZh": "由于使用统一的汉字，不同方言区的人们可以顺利交流。",
+      "image": "/translations/kp09-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp09-e01-s1",
+          "zh": "由于使用统一的汉字，不同方言区的人们可以顺利交流。",
+          "reference": "Because a unified writing system is used, people from different dialect areas can communicate smoothly.",
+          "focus": "Because + 被动从句（原因状语从句）",
+          "note": "「使用统一的汉字」本身无主语，课件处理成被动从句 a unified writing system is used。",
+          "wordCards": [
+            {
+              "term": "unified",
+              "pos": "adj.",
+              "meaningInContext": "made into a single standard system",
+              "zhHint": "统一的",
+              "collocation": "a unified writing system",
+              "note": "过去分词作定语。",
+              "surfaceForms": [
+                "unifieding",
+                "unifieded",
+                "unifieds",
+                "unified"
+              ]
+            },
+            {
+              "term": "writing",
+              "pos": "n.",
+              "meaningInContext": "a system of written symbols",
+              "zhHint": "文字；书写",
+              "collocation": "a unified writing system / Chinese writing",
+              "note": "「统一的汉字」不逐字译，用 writing system。",
+              "surfaceForms": [
+                "writinging",
+                "writinged",
+                "writings",
+                "writing"
+              ]
+            },
+            {
+              "term": "dialect",
+              "pos": "n.",
+              "meaningInContext": "a regional variety of a language",
+              "zhHint": "方言",
+              "collocation": "local dialects / dialect areas",
+              "note": "复数主语 Dialects 搭配 are。",
+              "surfaceForms": [
+                "dialecting",
+                "dialected",
+                "dialects",
+                "dialect"
+              ]
+            },
+            {
+              "term": "communicate",
+              "pos": "v.",
+              "meaningInContext": "to share information or ideas",
+              "zhHint": "交流",
+              "collocation": "communicate smoothly / communicate with",
+              "note": "情态动词 can 后接原形。",
+              "surfaceForms": [
+                "communicating",
+                "communicates",
+                "communicated",
+                "communicate"
+              ]
+            },
+            {
+              "term": "smoothly",
+              "pos": "adv.",
+              "meaningInContext": "without difficulty or problems",
+              "zhHint": "顺利地",
+              "collocation": "communicate smoothly / run smoothly",
+              "note": "修饰动词用副词。",
+              "surfaceForms": [
+                "smoothlying",
+                "smoothlyed",
+                "smoothlies",
+                "smoothly"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp09-e02",
+      "title": null,
+      "sourceZh": "由于空气污染日益严重，中国正在大力发展新能源汽车。",
+      "image": "/translations/kp09-01.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp09-e02-s1",
+          "zh": "由于空气污染日益严重，中国正在大力发展新能源汽车。",
+          "reference": "As air pollution is becoming increasingly serious, China is making great efforts to develop new energy vehicles.",
+          "focus": "As + 句子（句首原因从句）+ 现在进行时主句",
+          "note": "「日益严重」increasingly serious；「大力发展」make great efforts to develop。",
+          "wordCards": [
+            {
+              "term": "pollution",
+              "pos": "n.",
+              "meaningInContext": "harmful substances in air, water or soil",
+              "zhHint": "污染",
+              "collocation": "air pollution / reduce pollution",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "pollutioning",
+                "pollutioned",
+                "pollutions",
+                "pollution"
+              ]
+            },
+            {
+              "term": "increasingly",
+              "pos": "adv.",
+              "meaningInContext": "more and more over time",
+              "zhHint": "越来越",
+              "collocation": "increasingly diverse / increasingly serious",
+              "note": "长形容词前用 increasingly + adj，比 more and more 更书面。",
+              "surfaceForms": [
+                "increasinglying",
+                "increasinglyed",
+                "increasinglies",
+                "increasingly"
+              ]
+            },
+            {
+              "term": "serious",
+              "pos": "adj.",
+              "meaningInContext": "bad enough to cause worry",
+              "zhHint": "严重的",
+              "collocation": "increasingly serious / a serious problem",
+              "note": "「日益严重」increasingly serious。",
+              "surfaceForms": [
+                "seriousing",
+                "serioused",
+                "seriouses",
+                "serious"
+              ]
+            },
+            {
+              "term": "effort",
+              "pos": "n.",
+              "meaningInContext": "hard work directed at a goal",
+              "zhHint": "努力",
+              "collocation": "make great efforts to / spare no effort",
+              "note": "「大力发展」make great efforts to develop。",
+              "surfaceForms": [
+                "efforting",
+                "efforted",
+                "efforts",
+                "effort"
+              ]
+            },
+            {
+              "term": "vehicle",
+              "pos": "n.",
+              "meaningInContext": "a machine used for transporting people or goods",
+              "zhHint": "车辆；汽车",
+              "collocation": "new energy vehicles",
+              "note": "新能源汽车固定译法，用复数。",
+              "surfaceForms": [
+                "vehicling",
+                "vehicled",
+                "vehicles",
+                "vehicle"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp09-e03",
+      "title": null,
+      "sourceZh": "因为「鱼」和「余」发音相近，鱼象征着富足和盈余。",
+      "image": "/translations/kp09-01.png",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp09-e03-s1",
+          "zh": "因为「鱼」和「余」发音相近，鱼象征着富足和盈余。",
+          "reference": "Because the Chinese words for fish and surplus sound similar, fish symbolizes abundance and prosperity.",
+          "focus": "Because + 从句 + 主句（谐音文化考点）",
+          "note": "截图右侧被裁，按课件补全。课件写 fish symbolize，规范单数概念建议用 symbolizes；此处按语法规范处理。",
+          "wordCards": [
+            {
+              "term": "surplus",
+              "pos": "n.",
+              "meaningInContext": "an amount left over after needs are met",
+              "zhHint": "盈余；富余",
+              "collocation": "abundance and prosperity",
+              "note": "「余」谐音 surplus，是文化考点。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "surplusing",
+                "surpluses",
+                "surplused",
+                "surplus"
+              ]
+            },
+            {
+              "term": "similar",
+              "pos": "adj.",
+              "meaningInContext": "alike but not identical",
+              "zhHint": "相近的",
+              "collocation": "sound similar / be similar to",
+              "note": "sound similar = 发音相近。",
+              "surfaceForms": [
+                "similaring",
+                "similared",
+                "similars",
+                "similar"
+              ]
+            },
+            {
+              "term": "symbolize",
+              "pos": "v.",
+              "meaningInContext": "to stand for or represent an idea",
+              "zhHint": "象征",
+              "collocation": "symbolize abundance and prosperity",
+              "note": "主语 fish 作单数概念时用 symbolizes。",
+              "surfaceForms": [
+                "symbolizing",
+                "symbolizes",
+                "symbolized",
+                "symbolize"
+              ]
+            },
+            {
+              "term": "abundance",
+              "pos": "n.",
+              "meaningInContext": "a very large quantity of something",
+              "zhHint": "富足；充裕",
+              "collocation": "abundance and prosperity / in abundance",
+              "note": "不可数名词。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "abundancing",
+                "abundanced",
+                "abundances",
+                "abundance"
+              ]
+            },
+            {
+              "term": "prosperity",
+              "pos": "n.",
+              "meaningInContext": "the state of being successful and wealthy",
+              "zhHint": "盈余；繁荣",
+              "collocation": "abundance and prosperity / economic prosperity",
+              "note": "与 abundance 并列。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "prosperitying",
+                "prosperities",
+                "prosperityed",
+                "prosperity"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp09-e04",
+      "title": null,
+      "sourceZh": "由于气候变化，青藏高原的冰川正在退缩。",
+      "image": "/translations/kp09-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp09-e04-s1",
+          "zh": "由于气候变化，青藏高原的冰川正在退缩。",
+          "reference": "Due to climate change, glaciers on the Qinghai-Tibet Plateau are retreating.",
+          "focus": "Due to + 名词短语（不是句子）",
+          "note": "课件手写对比了 Because of Climate change 与 Because climate changed：前者接短语正确，后者是从句需另配主句。选了更书面的 Due to。",
+          "wordCards": [
+            {
+              "term": "climate",
+              "pos": "n.",
+              "meaningInContext": "the usual weather conditions of a place",
+              "zhHint": "气候",
+              "collocation": "a humid climate / climate change",
+              "note": "climate 是长期气候，weather 是短期天气。",
+              "surfaceForms": [
+                "climating",
+                "climates",
+                "climated",
+                "climate"
+              ]
+            },
+            {
+              "term": "glacier",
+              "pos": "n.",
+              "meaningInContext": "a large mass of ice that moves slowly",
+              "zhHint": "冰川",
+              "collocation": "glaciers on the plateau",
+              "note": "复数主语配 are retreating。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "glaciering",
+                "glaciered",
+                "glaciers",
+                "glacier"
+              ]
+            },
+            {
+              "term": "plateau",
+              "pos": "n.",
+              "meaningInContext": "a large flat area of high land",
+              "zhHint": "高原",
+              "collocation": "the Qinghai-Tibet Plateau",
+              "note": "专有地名大写。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "plateauing",
+                "plateaued",
+                "plateaus",
+                "plateau"
+              ]
+            },
+            {
+              "term": "retreat",
+              "pos": "v.",
+              "meaningInContext": "to move back or become smaller",
+              "zhHint": "退缩；后退",
+              "collocation": "glaciers are retreating",
+              "note": "用现在进行时表示正在发生。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "retreating",
+                "retreated",
+                "retreats",
+                "retreat"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp09-e05",
+      "title": null,
+      "sourceZh": "由于古代生产力水平较低，勤俭节约长期以来一直受到中国人的重视。",
+      "image": "/translations/kp09-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp09-e05-s1",
+          "zh": "由于古代生产力水平较低，勤俭节约长期以来一直受到中国人的重视。",
+          "reference": "Because productivity was low in ancient times, diligence and frugality were valued by Chinese people for a long time.",
+          "focus": "Because + 过去时从句 → 主句被动 were valued",
+          "note": "课件的 Because 被红笔圈出；「受到……重视」用被动 be valued by，与必考点 08 呼应。",
+          "wordCards": [
+            {
+              "term": "productivity",
+              "pos": "n.",
+              "meaningInContext": "the rate at which goods are produced",
+              "zhHint": "生产力",
+              "collocation": "productivity was low / improve productivity",
+              "note": "「生产力水平较低」productivity was low。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "productivitying",
+                "productivities",
+                "productivityed",
+                "productivity"
+              ]
+            },
+            {
+              "term": "ancient",
+              "pos": "adj.",
+              "meaningInContext": "belonging to times long past",
+              "zhHint": "古代的",
+              "collocation": "in ancient times / ancient China",
+              "note": "in ancient times 固定搭配。",
+              "surfaceForms": [
+                "ancienting",
+                "anciented",
+                "ancients",
+                "ancient"
+              ]
+            },
+            {
+              "term": "diligence",
+              "pos": "n.",
+              "meaningInContext": "steady careful effort in work",
+              "zhHint": "勤俭（勤）",
+              "collocation": "diligence and frugality",
+              "note": "抽象名词不可数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "diligencing",
+                "diligences",
+                "diligenced",
+                "diligence"
+              ]
+            },
+            {
+              "term": "frugality",
+              "pos": "n.",
+              "meaningInContext": "the habit of avoiding waste",
+              "zhHint": "节俭",
+              "collocation": "diligence and frugality",
+              "note": "「勤俭节约」并列抽象名词。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "frugalitying",
+                "frugalities",
+                "frugalityed",
+                "frugality"
+              ]
+            },
+            {
+              "term": "value",
+              "pos": "v./n.",
+              "meaningInContext": "to regard something as important; its worth",
+              "zhHint": "重视；价值",
+              "collocation": "were valued by / place value on",
+              "note": "「受到重视」用被动 were valued by。",
+              "surfaceForms": [
+                "valuing",
+                "values",
+                "valued",
+                "value"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "valuable",
+                      "pos": "adj.",
+                      "meaningEn": "worth a lot or very useful",
+                      "zhHint": "有价值的"
+                    },
+                    {
+                      "term": "values",
+                      "pos": "n.",
+                      "meaningEn": "principles about what is important",
+                      "zhHint": "价值观"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

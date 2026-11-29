@@ -1,0 +1,3339 @@
+{
+  "source": "六级高频500词 - 副本.xlsx",
+  "count": 476,
+  "usage": "标注与预填用，不是知识卡片的准入门槛；句子里的扩展词、难词、易混词同样要做卡片",
+  "items": [
+    {
+      "term": "what",
+      "occurrences": 288,
+      "zhHint": "什么",
+      "collocation": "what about, what's more, what if",
+      "tier": "highfreq"
+    },
+    {
+      "term": "their",
+      "occurrences": 201,
+      "zhHint": "他们的",
+      "collocation": "their lives, their work, their team",
+      "tier": "highfreq"
+    },
+    {
+      "term": "have",
+      "occurrences": 177,
+      "zhHint": "有",
+      "collocation": "have to, have been, have fun",
+      "tier": "highfreq"
+    },
+    {
+      "term": "more",
+      "occurrences": 176,
+      "zhHint": "更多",
+      "collocation": "more than, more people, more likely",
+      "tier": "highfreq"
+    },
+    {
+      "term": "about",
+      "occurrences": 140,
+      "zhHint": "关于",
+      "collocation": "talk about, think about, worry about",
+      "tier": "highfreq"
+    },
+    {
+      "term": "people",
+      "occurrences": 128,
+      "zhHint": "人们",
+      "collocation": "young people, people around, people's needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "does",
+      "occurrences": 94,
+      "zhHint": "助动词（第三人称单数）",
+      "collocation": "does not, does it matter, does he/she",
+      "tier": "highfreq"
+    },
+    {
+      "term": "when",
+      "occurrences": 82,
+      "zhHint": "何时",
+      "collocation": "when will, when to, when possible",
+      "tier": "highfreq"
+    },
+    {
+      "term": "than",
+      "occurrences": 80,
+      "zhHint": "比",
+      "collocation": "more than, less than, rather than",
+      "tier": "highfreq"
+    },
+    {
+      "term": "time",
+      "occurrences": 76,
+      "zhHint": "时间",
+      "collocation": "time to, all the time, long time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "which",
+      "occurrences": 75,
+      "zhHint": "哪一个",
+      "collocation": "which one, which is, which means",
+      "tier": "highfreq"
+    },
+    {
+      "term": "there",
+      "occurrences": 72,
+      "zhHint": "在那里",
+      "collocation": "there is, there are, over there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "many",
+      "occurrences": 67,
+      "zhHint": "许多",
+      "collocation": "many people, many years, many ways",
+      "tier": "highfreq"
+    },
+    {
+      "term": "most",
+      "occurrences": 63,
+      "zhHint": "最",
+      "collocation": "most people, most of, most likely",
+      "tier": "highfreq"
+    },
+    {
+      "term": "some",
+      "occurrences": 63,
+      "zhHint": "一些",
+      "collocation": "some people, some time, some of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "other",
+      "occurrences": 62,
+      "zhHint": "其他的",
+      "collocation": "other people, other countries, each other",
+      "tier": "highfreq"
+    },
+    {
+      "term": "them",
+      "occurrences": 62,
+      "zhHint": "他们（宾格）",
+      "collocation": "help them, tell them, with them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "would",
+      "occurrences": 62,
+      "zhHint": "会（过去式）",
+      "collocation": "would like, would be, would do",
+      "tier": "highfreq"
+    },
+    {
+      "term": "human",
+      "occurrences": 61,
+      "zhHint": "人类的",
+      "collocation": "human life, human behavior, human rights",
+      "tier": "highfreq"
+    },
+    {
+      "term": "author",
+      "occurrences": 59,
+      "zhHint": "作者",
+      "collocation": "author of, famous author, the author",
+      "tier": "highfreq"
+    },
+    {
+      "term": "world",
+      "occurrences": 58,
+      "zhHint": "世界",
+      "collocation": "around the world, world peace, world war",
+      "tier": "highfreq"
+    },
+    {
+      "term": "been",
+      "occurrences": 56,
+      "zhHint": "是（过去分词）",
+      "collocation": "have been, been doing, been there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "make",
+      "occurrences": 56,
+      "zhHint": "制作 / 使",
+      "collocation": "make sure, make a difference, make sense",
+      "tier": "highfreq"
+    },
+    {
+      "term": "should",
+      "occurrences": 56,
+      "zhHint": "应该",
+      "collocation": "should be, should do, should not",
+      "tier": "highfreq"
+    },
+    {
+      "term": "says",
+      "occurrences": 54,
+      "zhHint": "说（第三人称单数）",
+      "collocation": "as someone says, says that, she says",
+      "tier": "highfreq"
+    },
+    {
+      "term": "also",
+      "occurrences": 52,
+      "zhHint": "也",
+      "collocation": "also know, also important, also like",
+      "tier": "highfreq"
+    },
+    {
+      "term": "said",
+      "occurrences": 50,
+      "zhHint": "说（过去式）",
+      "collocation": "he said, she said, they said",
+      "tier": "highfreq"
+    },
+    {
+      "term": "only",
+      "occurrences": 49,
+      "zhHint": "仅仅",
+      "collocation": "only when, only one, only for",
+      "tier": "highfreq"
+    },
+    {
+      "term": "students",
+      "occurrences": 49,
+      "zhHint": "学生",
+      "collocation": "college students, students' needs, study students",
+      "tier": "highfreq"
+    },
+    {
+      "term": "social",
+      "occurrences": 48,
+      "zhHint": "社会的",
+      "collocation": "social media, social life, social problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "work",
+      "occurrences": 47,
+      "zhHint": "工作",
+      "collocation": "work hard, work environment, at work",
+      "tier": "highfreq"
+    },
+    {
+      "term": "even",
+      "occurrences": 46,
+      "zhHint": "甚至",
+      "collocation": "even more, even though, even if",
+      "tier": "highfreq"
+    },
+    {
+      "term": "food",
+      "occurrences": 46,
+      "zhHint": "食物",
+      "collocation": "food safety, healthy food, food industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "like",
+      "occurrences": 46,
+      "zhHint": "喜欢 / 像",
+      "collocation": "like to, look like, such as",
+      "tier": "highfreq"
+    },
+    {
+      "term": "government",
+      "occurrences": 45,
+      "zhHint": "政府",
+      "collocation": "government policy, local government, government work",
+      "tier": "highfreq"
+    },
+    {
+      "term": "health",
+      "occurrences": 43,
+      "zhHint": "健康",
+      "collocation": "health care, mental health, public health",
+      "tier": "highfreq"
+    },
+    {
+      "term": "into",
+      "occurrences": 42,
+      "zhHint": "进入",
+      "collocation": "turn into, go into, break into",
+      "tier": "highfreq"
+    },
+    {
+      "term": "learn",
+      "occurrences": 42,
+      "zhHint": "学习",
+      "collocation": "learn from, learn to, learn about",
+      "tier": "highfreq"
+    },
+    {
+      "term": "those",
+      "occurrences": 42,
+      "zhHint": "那些",
+      "collocation": "those people, those days, those who",
+      "tier": "highfreq"
+    },
+    {
+      "term": "life",
+      "occurrences": 41,
+      "zhHint": "生活",
+      "collocation": "daily life, quality of life, life style",
+      "tier": "highfreq"
+    },
+    {
+      "term": "study",
+      "occurrences": 41,
+      "zhHint": "研究 / 学习",
+      "collocation": "study on, study abroad, case study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "university",
+      "occurrences": 41,
+      "zhHint": "大学",
+      "collocation": "university study, university life, at university",
+      "tier": "highfreq"
+    },
+    {
+      "term": "high",
+      "occurrences": 40,
+      "zhHint": "高的",
+      "collocation": "high level, high quality, high school",
+      "tier": "highfreq"
+    },
+    {
+      "term": "over",
+      "occurrences": 39,
+      "zhHint": "超过 / 结束",
+      "collocation": "over time, over there, all over",
+      "tier": "highfreq"
+    },
+    {
+      "term": "year",
+      "occurrences": 39,
+      "zhHint": "年",
+      "collocation": "last year, next year, years ago",
+      "tier": "highfreq"
+    },
+    {
+      "term": "much",
+      "occurrences": 38,
+      "zhHint": "许多 / 非常",
+      "collocation": "much more, too much, much like",
+      "tier": "highfreq"
+    },
+    {
+      "term": "public",
+      "occurrences": 38,
+      "zhHint": "公共的",
+      "collocation": "public health, public policy, public service",
+      "tier": "highfreq"
+    },
+    {
+      "term": "space",
+      "occurrences": 38,
+      "zhHint": "空间 / 太空",
+      "collocation": "space science, space technology, living space",
+      "tier": "highfreq"
+    },
+    {
+      "term": "could",
+      "occurrences": 37,
+      "zhHint": "能够（过去式）",
+      "collocation": "could be, could do, could have",
+      "tier": "highfreq"
+    },
+    {
+      "term": "long",
+      "occurrences": 37,
+      "zhHint": "长的",
+      "collocation": "long time, long term, long ago",
+      "tier": "highfreq"
+    },
+    {
+      "term": "problems",
+      "occurrences": 37,
+      "zhHint": "问题（复数）",
+      "collocation": "solve problems, social problems, big problems",
+      "tier": "highfreq"
+    },
+    {
+      "term": "well",
+      "occurrences": 37,
+      "zhHint": "好地 / 井",
+      "collocation": "well done, as well as, well known",
+      "tier": "highfreq"
+    },
+    {
+      "term": "children",
+      "occurrences": 36,
+      "zhHint": "儿童",
+      "collocation": "children's education, young children, children health",
+      "tier": "highfreq"
+    },
+    {
+      "term": "robots",
+      "occurrences": 36,
+      "zhHint": "机器人",
+      "collocation": "robot technology, service robots, robots are",
+      "tier": "highfreq"
+    },
+    {
+      "term": "take",
+      "occurrences": 36,
+      "zhHint": "拿 / 花费",
+      "collocation": "take care, take time, take part in",
+      "tier": "highfreq"
+    },
+    {
+      "term": "these",
+      "occurrences": 36,
+      "zhHint": "这些",
+      "collocation": "these days, these people, these problems",
+      "tier": "highfreq"
+    },
+    {
+      "term": "years",
+      "occurrences": 36,
+      "zhHint": "年（复数）",
+      "collocation": "many years, recent years, years of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "change",
+      "occurrences": 35,
+      "zhHint": "改变",
+      "collocation": "change into, make a change, climate change",
+      "tier": "highfreq"
+    },
+    {
+      "term": "products",
+      "occurrences": 35,
+      "zhHint": "产品",
+      "collocation": "product development, new products, company products",
+      "tier": "highfreq"
+    },
+    {
+      "term": "become",
+      "occurrences": 34,
+      "zhHint": "成为",
+      "collocation": "become more, become a part of, become popular",
+      "tier": "highfreq"
+    },
+    {
+      "term": "better",
+      "occurrences": 34,
+      "zhHint": "更好的",
+      "collocation": "better than, better life, better way",
+      "tier": "highfreq"
+    },
+    {
+      "term": "climate",
+      "occurrences": 34,
+      "zhHint": "气候",
+      "collocation": "climate change, global climate, climate policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "just",
+      "occurrences": 34,
+      "zhHint": "刚刚 / 仅仅",
+      "collocation": "just like, just now, just do",
+      "tier": "highfreq"
+    },
+    {
+      "term": "where",
+      "occurrences": 34,
+      "zhHint": "哪里",
+      "collocation": "where to, where is, where they",
+      "tier": "highfreq"
+    },
+    {
+      "term": "water",
+      "occurrences": 33,
+      "zhHint": "水",
+      "collocation": "clean water, water quality, water pollution",
+      "tier": "highfreq"
+    },
+    {
+      "term": "while",
+      "occurrences": 33,
+      "zhHint": "当... 时 / 然而",
+      "collocation": "while doing, while others, long while",
+      "tier": "highfreq"
+    },
+    {
+      "term": "decision",
+      "occurrences": 32,
+      "zhHint": "决定",
+      "collocation": "make a decision, decision making, important decision",
+      "tier": "highfreq"
+    },
+    {
+      "term": "science",
+      "occurrences": 32,
+      "zhHint": "科学",
+      "collocation": "science and technology, social science, science study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "think",
+      "occurrences": 32,
+      "zhHint": "认为",
+      "collocation": "think about, think that, think of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "through",
+      "occurrences": 32,
+      "zhHint": "通过",
+      "collocation": "through life, through experience, get through",
+      "tier": "highfreq"
+    },
+    {
+      "term": "because",
+      "occurrences": 31,
+      "zhHint": "因为",
+      "collocation": "because of, because it, because they",
+      "tier": "highfreq"
+    },
+    {
+      "term": "farmers",
+      "occurrences": 31,
+      "zhHint": "农民",
+      "collocation": "farmers work, local farmers, farmers' life",
+      "tier": "highfreq"
+    },
+    {
+      "term": "less",
+      "occurrences": 31,
+      "zhHint": "更少",
+      "collocation": "less than, less likely, less time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "research",
+      "occurrences": 31,
+      "zhHint": "研究",
+      "collocation": "research on, scientific research, research results",
+      "tier": "highfreq"
+    },
+    {
+      "term": "such",
+      "occurrences": 31,
+      "zhHint": "如此",
+      "collocation": "such as, such a, such problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "farming",
+      "occurrences": 30,
+      "zhHint": "农业",
+      "collocation": "farming industry, farming methods, farming life",
+      "tier": "highfreq"
+    },
+    {
+      "term": "help",
+      "occurrences": 30,
+      "zhHint": "帮助",
+      "collocation": "help with, help someone, help out",
+      "tier": "highfreq"
+    },
+    {
+      "term": "industry",
+      "occurrences": 30,
+      "zhHint": "行业",
+      "collocation": "industry leader, tech industry, industry development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "making",
+      "occurrences": 30,
+      "zhHint": "制作（现在分词）",
+      "collocation": "making decisions, making progress, making money",
+      "tier": "highfreq"
+    },
+    {
+      "term": "researchers",
+      "occurrences": 30,
+      "zhHint": "研究人员",
+      "collocation": "researchers say, lead researchers, researchers found",
+      "tier": "highfreq"
+    },
+    {
+      "term": "technology",
+      "occurrences": 30,
+      "zhHint": "技术",
+      "collocation": "technology development, new technology, information technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "between",
+      "occurrences": 29,
+      "zhHint": "在... 之间",
+      "collocation": "between...and, difference between, between them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "business",
+      "occurrences": 29,
+      "zhHint": "商业",
+      "collocation": "business model, small business, business development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "cities",
+      "occurrences": 29,
+      "zhHint": "城市（复数）",
+      "collocation": "big cities, cities around the world, cities development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "math",
+      "occurrences": 29,
+      "zhHint": "数学",
+      "collocation": "math problem, math study, math teacher",
+      "tier": "highfreq"
+    },
+    {
+      "term": "might",
+      "occurrences": 29,
+      "zhHint": "可能",
+      "collocation": "might be, might do, might have",
+      "tier": "highfreq"
+    },
+    {
+      "term": "robot",
+      "occurrences": 29,
+      "zhHint": "机器人",
+      "collocation": "robot design, robot technology, industrial robot",
+      "tier": "highfreq"
+    },
+    {
+      "term": "scientists",
+      "occurrences": 29,
+      "zhHint": "科学家",
+      "collocation": "scientists say, lead scientists, scientists research",
+      "tier": "highfreq"
+    },
+    {
+      "term": "based",
+      "occurrences": 28,
+      "zhHint": "基于",
+      "collocation": "based on, based in, based company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "college",
+      "occurrences": 28,
+      "zhHint": "大学",
+      "collocation": "college students, college life, college education",
+      "tier": "highfreq"
+    },
+    {
+      "term": "data",
+      "occurrences": 28,
+      "zhHint": "数据",
+      "collocation": "data analysis, big data, data science",
+      "tier": "highfreq"
+    },
+    {
+      "term": "american",
+      "occurrences": 27,
+      "zhHint": "美国的",
+      "collocation": "American culture, American people, American study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "being",
+      "occurrences": 27,
+      "zhHint": "存在 / 作为",
+      "collocation": "being able, being human, being there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "example",
+      "occurrences": 27,
+      "zhHint": "例子",
+      "collocation": "for example, take an example, example of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "often",
+      "occurrences": 27,
+      "zhHint": "经常",
+      "collocation": "often do, more often, often used",
+      "tier": "highfreq"
+    },
+    {
+      "term": "risk",
+      "occurrences": 27,
+      "zhHint": "风险",
+      "collocation": "risk of, take a risk, risk management",
+      "tier": "highfreq"
+    },
+    {
+      "term": "education",
+      "occurrences": 26,
+      "zhHint": "教育",
+      "collocation": "education system, higher education, education level",
+      "tier": "highfreq"
+    },
+    {
+      "term": "good",
+      "occurrences": 26,
+      "zhHint": "好的",
+      "collocation": "good job, good health, good way",
+      "tier": "highfreq"
+    },
+    {
+      "term": "media",
+      "occurrences": 26,
+      "zhHint": "媒体",
+      "collocation": "social media, media coverage, media industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "organic",
+      "occurrences": 26,
+      "zhHint": "有机的",
+      "collocation": "organic food, organic farming, organic product",
+      "tier": "highfreq"
+    },
+    {
+      "term": "rice",
+      "occurrences": 26,
+      "zhHint": "大米",
+      "collocation": "rice production, rice farming, rice industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "countries",
+      "occurrences": 25,
+      "zhHint": "国家（复数）",
+      "collocation": "many countries, developing countries, countries around",
+      "tier": "highfreq"
+    },
+    {
+      "term": "hours",
+      "occurrences": 25,
+      "zhHint": "小时",
+      "collocation": "working hours, hours a day, long hours",
+      "tier": "highfreq"
+    },
+    {
+      "term": "important",
+      "occurrences": 25,
+      "zhHint": "重要的",
+      "collocation": "important thing, very important, important role",
+      "tier": "highfreq"
+    },
+    {
+      "term": "economic",
+      "occurrences": 24,
+      "zhHint": "经济的",
+      "collocation": "economic growth, economic policy, economic development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "future",
+      "occurrences": 24,
+      "zhHint": "未来",
+      "collocation": "future of, in the future, future development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "teachers",
+      "occurrences": 24,
+      "zhHint": "教师",
+      "collocation": "teachers' role, English teachers, teachers and students",
+      "tier": "highfreq"
+    },
+    {
+      "term": "very",
+      "occurrences": 24,
+      "zhHint": "非常",
+      "collocation": "very much, very important, very good",
+      "tier": "highfreq"
+    },
+    {
+      "term": "different",
+      "occurrences": 23,
+      "zhHint": "不同的",
+      "collocation": "different from, different ways, different people",
+      "tier": "highfreq"
+    },
+    {
+      "term": "first",
+      "occurrences": 23,
+      "zhHint": "第一",
+      "collocation": "first time, first of all, first year",
+      "tier": "highfreq"
+    },
+    {
+      "term": "last",
+      "occurrences": 23,
+      "zhHint": "最后的 / 持续",
+      "collocation": "last year, last for, last time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "little",
+      "occurrences": 23,
+      "zhHint": "很少",
+      "collocation": "little time, a little, little more",
+      "tier": "highfreq"
+    },
+    {
+      "term": "need",
+      "occurrences": 23,
+      "zhHint": "需要",
+      "collocation": "need to, meet the need, need for",
+      "tier": "highfreq"
+    },
+    {
+      "term": "real",
+      "occurrences": 23,
+      "zhHint": "真实的",
+      "collocation": "real life, real world, real problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "advertising",
+      "occurrences": 22,
+      "zhHint": "广告",
+      "collocation": "advertising industry, advertising campaign, online advertising",
+      "tier": "highfreq"
+    },
+    {
+      "term": "attention",
+      "occurrences": 22,
+      "zhHint": "注意",
+      "collocation": "pay attention, attention to, attention please",
+      "tier": "highfreq"
+    },
+    {
+      "term": "companies",
+      "occurrences": 22,
+      "zhHint": "公司（复数）",
+      "collocation": "big companies, tech companies, companies around",
+      "tier": "highfreq"
+    },
+    {
+      "term": "each",
+      "occurrences": 22,
+      "zhHint": "每个",
+      "collocation": "each other, each person, each day",
+      "tier": "highfreq"
+    },
+    {
+      "term": "humans",
+      "occurrences": 22,
+      "zhHint": "人类（复数）",
+      "collocation": "humans and nature, modern humans, humans need",
+      "tier": "highfreq"
+    },
+    {
+      "term": "impact",
+      "occurrences": 22,
+      "zhHint": "影响",
+      "collocation": "impact on, positive impact, impact factor",
+      "tier": "highfreq"
+    },
+    {
+      "term": "interactive",
+      "occurrences": 22,
+      "zhHint": "互动的",
+      "collocation": "interactive media, interactive learning, interactive system",
+      "tier": "highfreq"
+    },
+    {
+      "term": "large",
+      "occurrences": 22,
+      "zhHint": "大的",
+      "collocation": "large number, large company, large scale",
+      "tier": "highfreq"
+    },
+    {
+      "term": "plan",
+      "occurrences": 22,
+      "zhHint": "计划",
+      "collocation": "plan to, make a plan, plan for",
+      "tier": "highfreq"
+    },
+    {
+      "term": "skills",
+      "occurrences": 22,
+      "zhHint": "技能",
+      "collocation": "skills development, life skills, language skills",
+      "tier": "highfreq"
+    },
+    {
+      "term": "still",
+      "occurrences": 22,
+      "zhHint": "仍然",
+      "collocation": "still do, still important, still there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "used",
+      "occurrences": 22,
+      "zhHint": "使用（过去式）",
+      "collocation": "used to, be used for, used by",
+      "tier": "highfreq"
+    },
+    {
+      "term": "academic",
+      "occurrences": 21,
+      "zhHint": "学术的",
+      "collocation": "academic research, academic performance, academic study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "relationships",
+      "occurrences": 21,
+      "zhHint": "关系",
+      "collocation": "relationships between, social relationships, business relationships",
+      "tier": "highfreq"
+    },
+    {
+      "term": "using",
+      "occurrences": 21,
+      "zhHint": "使用（现在分词）",
+      "collocation": "using technology, using methods, using data",
+      "tier": "highfreq"
+    },
+    {
+      "term": "agriculture",
+      "occurrences": 20,
+      "zhHint": "农业",
+      "collocation": "agriculture industry, agriculture development, sustainable agriculture",
+      "tier": "highfreq"
+    },
+    {
+      "term": "another",
+      "occurrences": 20,
+      "zhHint": "另一个",
+      "collocation": "another way, another person, another example",
+      "tier": "highfreq"
+    },
+    {
+      "term": "find",
+      "occurrences": 20,
+      "zhHint": "发现",
+      "collocation": "find out, find that, find ways",
+      "tier": "highfreq"
+    },
+    {
+      "term": "found",
+      "occurrences": 20,
+      "zhHint": "发现（过去式）",
+      "collocation": "was found, found that, found in",
+      "tier": "highfreq"
+    },
+    {
+      "term": "huge",
+      "occurrences": 20,
+      "zhHint": "巨大的",
+      "collocation": "huge impact, huge company, huge problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "know",
+      "occurrences": 20,
+      "zhHint": "知道",
+      "collocation": "know about, know that, know how",
+      "tier": "highfreq"
+    },
+    {
+      "term": "management",
+      "occurrences": 20,
+      "zhHint": "管理",
+      "collocation": "management system, project management, management team",
+      "tier": "highfreq"
+    },
+    {
+      "term": "passage",
+      "occurrences": 20,
+      "zhHint": "段落 / 文章",
+      "collocation": "passage of time, reading passage, passage about",
+      "tier": "highfreq"
+    },
+    {
+      "term": "taking",
+      "occurrences": 20,
+      "zhHint": "拿（现在分词）",
+      "collocation": "taking care, taking time, taking part in",
+      "tier": "highfreq"
+    },
+    {
+      "term": "workers",
+      "occurrences": 20,
+      "zhHint": "工人",
+      "collocation": "factory workers, workers' rights, workers and employers",
+      "tier": "highfreq"
+    },
+    {
+      "term": "among",
+      "occurrences": 19,
+      "zhHint": "在... 之中",
+      "collocation": "among people, among others, among them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "debris",
+      "occurrences": 19,
+      "zhHint": "碎片",
+      "collocation": "space debris, debris removal, debris problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "early",
+      "occurrences": 19,
+      "zhHint": "早的",
+      "collocation": "early years, early morning, early study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "green",
+      "occurrences": 19,
+      "zhHint": "绿色的 / 环保的",
+      "collocation": "green energy, green lifestyle, green technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "however",
+      "occurrences": 19,
+      "zhHint": "然而",
+      "collocation": "however, it is important, however they",
+      "tier": "highfreq"
+    },
+    {
+      "term": "likely",
+      "occurrences": 19,
+      "zhHint": "可能的",
+      "collocation": "likely to, more likely, less likely",
+      "tier": "highfreq"
+    },
+    {
+      "term": "want",
+      "occurrences": 19,
+      "zhHint": "想要",
+      "collocation": "want to, want something, want you",
+      "tier": "highfreq"
+    },
+    {
+      "term": "according",
+      "occurrences": 18,
+      "zhHint": "根据",
+      "collocation": "according to, according as, according them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "already",
+      "occurrences": 18,
+      "zhHint": "已经",
+      "collocation": "already done, already know, already there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "areas",
+      "occurrences": 18,
+      "zhHint": "区域（复数）",
+      "collocation": "urban areas, rural areas, research areas",
+      "tier": "highfreq"
+    },
+    {
+      "term": "behaviors",
+      "occurrences": 18,
+      "zhHint": "行为（复数）",
+      "collocation": "human behaviors, social behaviors, behaviors study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "birds",
+      "occurrences": 18,
+      "zhHint": "鸟类",
+      "collocation": "birds species, birds life, birds protection",
+      "tier": "highfreq"
+    },
+    {
+      "term": "face",
+      "occurrences": 18,
+      "zhHint": "面对 / 脸",
+      "collocation": "face problem, face to face, face challenges",
+      "tier": "highfreq"
+    },
+    {
+      "term": "same",
+      "occurrences": 18,
+      "zhHint": "相同的",
+      "collocation": "same as, the same, same time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "school",
+      "occurrences": 18,
+      "zhHint": "学校",
+      "collocation": "high school, primary school, school life",
+      "tier": "highfreq"
+    },
+    {
+      "term": "scientific",
+      "occurrences": 18,
+      "zhHint": "科学的",
+      "collocation": "scientific research, scientific method, scientific study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "waste",
+      "occurrences": 18,
+      "zhHint": "浪费 / 垃圾",
+      "collocation": "waste management, reduce waste, waste problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "after",
+      "occurrences": 17,
+      "zhHint": "在... 之后",
+      "collocation": "after school, after work, after that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "against",
+      "occurrences": 17,
+      "zhHint": "反对 / 对抗",
+      "collocation": "against something, fight against, against them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "around",
+      "occurrences": 17,
+      "zhHint": "周围",
+      "collocation": "around the world, around us, around town",
+      "tier": "highfreq"
+    },
+    {
+      "term": "benefits",
+      "occurrences": 17,
+      "zhHint": "益处（复数）",
+      "collocation": "benefits of, health benefits, social benefits",
+      "tier": "highfreq"
+    },
+    {
+      "term": "best",
+      "occurrences": 17,
+      "zhHint": "最好的",
+      "collocation": "best way, best of all, best practice",
+      "tier": "highfreq"
+    },
+    {
+      "term": "decisions",
+      "occurrences": 17,
+      "zhHint": "决定（复数）",
+      "collocation": "make decisions, important decisions, decisions making",
+      "tier": "highfreq"
+    },
+    {
+      "term": "higher",
+      "occurrences": 17,
+      "zhHint": "更高的",
+      "collocation": "higher education, higher level, higher than",
+      "tier": "highfreq"
+    },
+    {
+      "term": "instead",
+      "occurrences": 17,
+      "zhHint": "代替",
+      "collocation": "instead of, instead doing, instead they",
+      "tier": "highfreq"
+    },
+    {
+      "term": "kitchen",
+      "occurrences": 17,
+      "zhHint": "厨房",
+      "collocation": "kitchen waste, kitchen design, kitchen tools",
+      "tier": "highfreq"
+    },
+    {
+      "term": "made",
+      "occurrences": 17,
+      "zhHint": "制作（过去式）",
+      "collocation": "made of, made in, made by",
+      "tier": "highfreq"
+    },
+    {
+      "term": "number",
+      "occurrences": 17,
+      "zhHint": "数量",
+      "collocation": "number of, large number, small number",
+      "tier": "highfreq"
+    },
+    {
+      "term": "patients",
+      "occurrences": 17,
+      "zhHint": "病人",
+      "collocation": "hospital patients, patients' needs, patients care",
+      "tier": "highfreq"
+    },
+    {
+      "term": "possible",
+      "occurrences": 17,
+      "zhHint": "可能的",
+      "collocation": "as possible, possible solution, possible way",
+      "tier": "highfreq"
+    },
+    {
+      "term": "problem",
+      "occurrences": 17,
+      "zhHint": "问题",
+      "collocation": "solve problem, big problem, problem solving",
+      "tier": "highfreq"
+    },
+    {
+      "term": "responsibility",
+      "occurrences": 17,
+      "zhHint": "责任",
+      "collocation": "responsibility for, social responsibility, take responsibility",
+      "tier": "highfreq"
+    },
+    {
+      "term": "system",
+      "occurrences": 17,
+      "zhHint": "系统",
+      "collocation": "system design, social system, computer system",
+      "tier": "highfreq"
+    },
+    {
+      "term": "under",
+      "occurrences": 17,
+      "zhHint": "在... 之下",
+      "collocation": "under control, under pressure, under study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "your",
+      "occurrences": 17,
+      "zhHint": "你的 / 你们的",
+      "collocation": "your life, your work, your needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "across",
+      "occurrences": 16,
+      "zhHint": "穿过 / 遍及",
+      "collocation": "across the world, across cultures, across countries",
+      "tier": "highfreq"
+    },
+    {
+      "term": "america",
+      "occurrences": 16,
+      "zhHint": "美国",
+      "collocation": "United States of America, American culture",
+      "tier": "highfreq"
+    },
+    {
+      "term": "both",
+      "occurrences": 16,
+      "zhHint": "两者都",
+      "collocation": "both...and, both sides, both of them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "come",
+      "occurrences": 16,
+      "zhHint": "来",
+      "collocation": "come from, come to, come up",
+      "tier": "highfreq"
+    },
+    {
+      "term": "consumers",
+      "occurrences": 16,
+      "zhHint": "消费者",
+      "collocation": "consumers' needs, consumer behavior, consumers market",
+      "tier": "highfreq"
+    },
+    {
+      "term": "cost",
+      "occurrences": 16,
+      "zhHint": "成本",
+      "collocation": "cost of, high cost, cost control",
+      "tier": "highfreq"
+    },
+    {
+      "term": "country",
+      "occurrences": 16,
+      "zhHint": "国家",
+      "collocation": "country life, country policy, my country",
+      "tier": "highfreq"
+    },
+    {
+      "term": "energy",
+      "occurrences": 16,
+      "zhHint": "能源",
+      "collocation": "energy development, renewable energy, energy policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "global",
+      "occurrences": 16,
+      "zhHint": "全球的",
+      "collocation": "global economy, global warming, global market",
+      "tier": "highfreq"
+    },
+    {
+      "term": "lake",
+      "occurrences": 16,
+      "zhHint": "湖泊",
+      "collocation": "lake pollution, lake area, lake ecosystem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "major",
+      "occurrences": 16,
+      "zhHint": "主要的",
+      "collocation": "major problem, major company, major study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "marine",
+      "occurrences": 16,
+      "zhHint": "海洋的",
+      "collocation": "marine life, marine environment, marine science",
+      "tier": "highfreq"
+    },
+    {
+      "term": "part",
+      "occurrences": 16,
+      "zhHint": "部分",
+      "collocation": "part of, play a part in, part time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "positive",
+      "occurrences": 16,
+      "zhHint": "积极的",
+      "collocation": "positive effect, positive attitude, positive impact",
+      "tier": "highfreq"
+    },
+    {
+      "term": "potential",
+      "occurrences": 16,
+      "zhHint": "潜力",
+      "collocation": "potential for, high potential, potential market",
+      "tier": "highfreq"
+    },
+    {
+      "term": "produce",
+      "occurrences": 16,
+      "zhHint": "生产",
+      "collocation": "produce food, produce goods, produce company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "report",
+      "occurrences": 16,
+      "zhHint": "报告",
+      "collocation": "research report, annual report, report on",
+      "tier": "highfreq"
+    },
+    {
+      "term": "self",
+      "occurrences": 16,
+      "zhHint": "自己",
+      "collocation": "self-care, self-improvement, self study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "since",
+      "occurrences": 16,
+      "zhHint": "自从",
+      "collocation": "since then, since 2020, since morning",
+      "tier": "highfreq"
+    },
+    {
+      "term": "species",
+      "occurrences": 16,
+      "zhHint": "物种",
+      "collocation": "species protection, animal species, species diversity",
+      "tier": "highfreq"
+    },
+    {
+      "term": "term",
+      "occurrences": 16,
+      "zhHint": "术语 / 学期",
+      "collocation": "in the long term, short term, term paper",
+      "tier": "highfreq"
+    },
+    {
+      "term": "unemployment",
+      "occurrences": 16,
+      "zhHint": "失业",
+      "collocation": "unemployment rate, unemployment problem, unemployment benefits",
+      "tier": "highfreq"
+    },
+    {
+      "term": "working",
+      "occurrences": 16,
+      "zhHint": "工作（现在分词）",
+      "collocation": "working environment, working hours, working team",
+      "tier": "highfreq"
+    },
+    {
+      "term": "analysis",
+      "occurrences": 15,
+      "zhHint": "分析",
+      "collocation": "data analysis, analysis report, analysis method",
+      "tier": "highfreq"
+    },
+    {
+      "term": "benefit",
+      "occurrences": 15,
+      "zhHint": "益处",
+      "collocation": "benefit from, health benefits, benefit of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "coca",
+      "occurrences": 15,
+      "zhHint": "可可",
+      "collocation": "coca plant, coca industry, coca product",
+      "tier": "highfreq"
+    },
+    {
+      "term": "environment",
+      "occurrences": 15,
+      "zhHint": "环境",
+      "collocation": "environment protection, working environment, natural environment",
+      "tier": "highfreq"
+    },
+    {
+      "term": "experience",
+      "occurrences": 15,
+      "zhHint": "经验",
+      "collocation": "work experience, personal experience, experience in",
+      "tier": "highfreq"
+    },
+    {
+      "term": "going",
+      "occurrences": 15,
+      "zhHint": "去（现在分词）",
+      "collocation": "going to, going on, going through",
+      "tier": "highfreq"
+    },
+    {
+      "term": "group",
+      "occurrences": 15,
+      "zhHint": "群体",
+      "collocation": "study group, social group, group of people",
+      "tier": "highfreq"
+    },
+    {
+      "term": "home",
+      "occurrences": 15,
+      "zhHint": "家",
+      "collocation": "at home, home life, home environment",
+      "tier": "highfreq"
+    },
+    {
+      "term": "improve",
+      "occurrences": 15,
+      "zhHint": "改善",
+      "collocation": "improve quality, improve skills, improve life",
+      "tier": "highfreq"
+    },
+    {
+      "term": "least",
+      "occurrences": 15,
+      "zhHint": "最少的",
+      "collocation": "at least, least important, least time",
+      "tier": "highfreq"
+    },
+    {
+      "term": "must",
+      "occurrences": 15,
+      "zhHint": "必须",
+      "collocation": "must do, must be, must have",
+      "tier": "highfreq"
+    },
+    {
+      "term": "once",
+      "occurrences": 15,
+      "zhHint": "曾经 / 一旦",
+      "collocation": "once upon a time, once a week, once done",
+      "tier": "highfreq"
+    },
+    {
+      "term": "packaging",
+      "occurrences": 15,
+      "zhHint": "包装",
+      "collocation": "packaging industry, packaging design, packaging waste",
+      "tier": "highfreq"
+    },
+    {
+      "term": "quality",
+      "occurrences": 15,
+      "zhHint": "质量",
+      "collocation": "quality of life, high quality, quality control",
+      "tier": "highfreq"
+    },
+    {
+      "term": "show",
+      "occurrences": 15,
+      "zhHint": "展示",
+      "collocation": "show that, show up, show in",
+      "tier": "highfreq"
+    },
+    {
+      "term": "something",
+      "occurrences": 15,
+      "zhHint": "某事",
+      "collocation": "something about, something new, something important",
+      "tier": "highfreq"
+    },
+    {
+      "term": "steel",
+      "occurrences": 15,
+      "zhHint": "钢铁",
+      "collocation": "steel industry, steel production, steel company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "teenagers",
+      "occurrences": 15,
+      "zhHint": "青少年",
+      "collocation": "teenagers' life, teenagers study, teenagers problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "things",
+      "occurrences": 15,
+      "zhHint": "事情",
+      "collocation": "many things, important things, things to do",
+      "tier": "highfreq"
+    },
+    {
+      "term": "three",
+      "occurrences": 15,
+      "zhHint": "三",
+      "collocation": "three years, three people, three parts",
+      "tier": "highfreq"
+    },
+    {
+      "term": "action",
+      "occurrences": 14,
+      "zhHint": "行动",
+      "collocation": "take action, action plan, social action",
+      "tier": "highfreq"
+    },
+    {
+      "term": "average",
+      "occurrences": 14,
+      "zhHint": "平均的",
+      "collocation": "average age, on average, average number",
+      "tier": "highfreq"
+    },
+    {
+      "term": "back",
+      "occurrences": 14,
+      "zhHint": "后面 / 返回",
+      "collocation": "go back, back to, back then",
+      "tier": "highfreq"
+    },
+    {
+      "term": "before",
+      "occurrences": 14,
+      "zhHint": "在... 之前",
+      "collocation": "before now, before long, before study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "diversity",
+      "occurrences": 14,
+      "zhHint": "多样性",
+      "collocation": "diversity of, cultural diversity, diversity study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "enough",
+      "occurrences": 14,
+      "zhHint": "足够的",
+      "collocation": "enough time, enough money, enough people",
+      "tier": "highfreq"
+    },
+    {
+      "term": "environmental",
+      "occurrences": 14,
+      "zhHint": "环境的",
+      "collocation": "environmental protection, environmental policy, environmental science",
+      "tier": "highfreq"
+    },
+    {
+      "term": "every",
+      "occurrences": 14,
+      "zhHint": "每个",
+      "collocation": "every day, every person, every year",
+      "tier": "highfreq"
+    },
+    {
+      "term": "give",
+      "occurrences": 14,
+      "zhHint": "给",
+      "collocation": "give up, give away, give support",
+      "tier": "highfreq"
+    },
+    {
+      "term": "great",
+      "occurrences": 14,
+      "zhHint": "伟大的",
+      "collocation": "great impact, great success, great job",
+      "tier": "highfreq"
+    },
+    {
+      "term": "growing",
+      "occurrences": 14,
+      "zhHint": "增长的",
+      "collocation": "growing demand, growing population, growing industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "guidelines",
+      "occurrences": 14,
+      "zhHint": "指导方针",
+      "collocation": "guidelines for, government guidelines, safety guidelines",
+      "tier": "highfreq"
+    },
+    {
+      "term": "hour",
+      "occurrences": 14,
+      "zhHint": "小时",
+      "collocation": "per hour, hour a day, working hour",
+      "tier": "highfreq"
+    },
+    {
+      "term": "level",
+      "occurrences": 14,
+      "zhHint": "水平",
+      "collocation": "high level, level of, level study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "others",
+      "occurrences": 14,
+      "zhHint": "其他人",
+      "collocation": "others say, compared to others, help others",
+      "tier": "highfreq"
+    },
+    {
+      "term": "policy",
+      "occurrences": 14,
+      "zhHint": "政策",
+      "collocation": "government policy, social policy, policy making",
+      "tier": "highfreq"
+    },
+    {
+      "term": "population",
+      "occurrences": 14,
+      "zhHint": "人口",
+      "collocation": "population growth, aging population, population study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "short",
+      "occurrences": 14,
+      "zhHint": "短的",
+      "collocation": "short time, short term, short study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "state",
+      "occurrences": 14,
+      "zhHint": "州 / 状态",
+      "collocation": "state of mind, state government, state policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "status",
+      "occurrences": 14,
+      "zhHint": "状态",
+      "collocation": "social status, status quo, status report",
+      "tier": "highfreq"
+    },
+    {
+      "term": "success",
+      "occurrences": 14,
+      "zhHint": "成功",
+      "collocation": "success in, key to success, success story",
+      "tier": "highfreq"
+    },
+    {
+      "term": "traditional",
+      "occurrences": 14,
+      "zhHint": "传统的",
+      "collocation": "traditional culture, traditional method, traditional study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "value",
+      "occurrences": 14,
+      "zhHint": "价值",
+      "collocation": "value of, high value, value system",
+      "tier": "highfreq"
+    },
+    {
+      "term": "without",
+      "occurrences": 14,
+      "zhHint": "没有",
+      "collocation": "without doubt, without doing, without them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "allow",
+      "occurrences": 13,
+      "zhHint": "允许",
+      "collocation": "allow to, allow for, allow them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "almost",
+      "occurrences": 13,
+      "zhHint": "几乎",
+      "collocation": "almost all, almost everyone, almost there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "businesses",
+      "occurrences": 13,
+      "zhHint": "企业（复数）",
+      "collocation": "small businesses, businesses development, businesses needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "century",
+      "occurrences": 13,
+      "zhHint": "世纪",
+      "collocation": "21st century, century ago, century study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "choices",
+      "occurrences": 13,
+      "zhHint": "选择（复数）",
+      "collocation": "make choices, choices about, choices for",
+      "tier": "highfreq"
+    },
+    {
+      "term": "communication",
+      "occurrences": 13,
+      "zhHint": "交流",
+      "collocation": "communication skills, communication study, communication technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "consumption",
+      "occurrences": 13,
+      "zhHint": "消费",
+      "collocation": "consumption level, energy consumption, consumption pattern",
+      "tier": "highfreq"
+    },
+    {
+      "term": "coral",
+      "occurrences": 13,
+      "zhHint": "珊瑚",
+      "collocation": "coral reef, coral protection, coral ecosystem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "costs",
+      "occurrences": 13,
+      "zhHint": "成本（复数）",
+      "collocation": "production costs, high costs, costs control",
+      "tier": "highfreq"
+    },
+    {
+      "term": "design",
+      "occurrences": 13,
+      "zhHint": "设计",
+      "collocation": "design study, product design, design company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "diet",
+      "occurrences": 13,
+      "zhHint": "饮食",
+      "collocation": "diet plan, healthy diet, diet culture",
+      "tier": "highfreq"
+    },
+    {
+      "term": "dietary",
+      "occurrences": 13,
+      "zhHint": "饮食的",
+      "collocation": "dietary habits, dietary plan, dietary advice",
+      "tier": "highfreq"
+    },
+    {
+      "term": "doing",
+      "occurrences": 13,
+      "zhHint": "做",
+      "collocation": "keep doing, doing something, doing well",
+      "tier": "highfreq"
+    },
+    {
+      "term": "emissions",
+      "occurrences": 13,
+      "zhHint": "排放",
+      "collocation": "carbon emissions, emissions reduction, emissions policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "facial",
+      "occurrences": 13,
+      "zhHint": "面部的",
+      "collocation": "facial recognition, facial expression, facial study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "fashion",
+      "occurrences": 13,
+      "zhHint": "时尚",
+      "collocation": "fashion industry, fashion trend, fashion study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "grand",
+      "occurrences": 13,
+      "zhHint": "宏伟的 / 总计",
+      "collocation": "grand plan, grand total, grand study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "having",
+      "occurrences": 13,
+      "zhHint": "有（现在分词）",
+      "collocation": "having said that, having trouble, having fun",
+      "tier": "highfreq"
+    },
+    {
+      "term": "india",
+      "occurrences": 13,
+      "zhHint": "印度",
+      "collocation": "India culture, India study, India economy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "lower",
+      "occurrences": 13,
+      "zhHint": "更低的",
+      "collocation": "lower than, lower cost, lower level",
+      "tier": "highfreq"
+    },
+    {
+      "term": "machines",
+      "occurrences": 13,
+      "zhHint": "机器（复数）",
+      "collocation": "industrial machines, machines study, machines technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "mental",
+      "occurrences": 13,
+      "zhHint": "精神的",
+      "collocation": "mental health, mental state, mental problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "million",
+      "occurrences": 13,
+      "zhHint": "百万",
+      "collocation": "millions of, million people, million study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "modern",
+      "occurrences": 13,
+      "zhHint": "现代的",
+      "collocation": "modern technology, modern life, modern study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "person",
+      "occurrences": 13,
+      "zhHint": "人",
+      "collocation": "each person, young person, person study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "photos",
+      "occurrences": 13,
+      "zhHint": "照片",
+      "collocation": "photos of, take photos, photos study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "place",
+      "occurrences": 13,
+      "zhHint": "地方",
+      "collocation": "place of, public place, place study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "rather",
+      "occurrences": 13,
+      "zhHint": "相当 / 宁愿",
+      "collocation": "rather than, would rather, rather study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "recognition",
+      "occurrences": 13,
+      "zhHint": "识别",
+      "collocation": "facial recognition, recognition study, recognition technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "right",
+      "occurrences": 13,
+      "zhHint": "正确的 / 右边",
+      "collocation": "right now, right way, human rights",
+      "tier": "highfreq"
+    },
+    {
+      "term": "sleep",
+      "occurrences": 13,
+      "zhHint": "睡眠",
+      "collocation": "sleep well, lack of sleep, sleep problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "today",
+      "occurrences": 13,
+      "zhHint": "今天",
+      "collocation": "today's world, today's study, today only",
+      "tier": "highfreq"
+    },
+    {
+      "term": "whether",
+      "occurrences": 13,
+      "zhHint": "是否",
+      "collocation": "whether or not, whether to, whether they",
+      "tier": "highfreq"
+    },
+    {
+      "term": "women",
+      "occurrences": 13,
+      "zhHint": "女性",
+      "collocation": "women's health, young women, women study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "able",
+      "occurrences": 12,
+      "zhHint": "能够",
+      "collocation": "able to, be able, able study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "animal",
+      "occurrences": 12,
+      "zhHint": "动物",
+      "collocation": "animal protection, animal study, animal life",
+      "tier": "highfreq"
+    },
+    {
+      "term": "cannot",
+      "occurrences": 12,
+      "zhHint": "不能",
+      "collocation": "cannot do, cannot be, cannot have",
+      "tier": "highfreq"
+    },
+    {
+      "term": "claims",
+      "occurrences": 12,
+      "zhHint": "声称",
+      "collocation": "claims about, claims study, claims company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "community",
+      "occurrences": 12,
+      "zhHint": "社区",
+      "collocation": "community life, community study, community service",
+      "tier": "highfreq"
+    },
+    {
+      "term": "company",
+      "occurrences": 12,
+      "zhHint": "公司",
+      "collocation": "company policy, tech company, company study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "conditions",
+      "occurrences": 12,
+      "zhHint": "条件（复数）",
+      "collocation": "living conditions, working conditions, conditions study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "development",
+      "occurrences": 12,
+      "zhHint": "发展",
+      "collocation": "development of, economic development, development study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "europe",
+      "occurrences": 12,
+      "zhHint": "欧洲",
+      "collocation": "Europe study, Europe economy, Europe culture",
+      "tier": "highfreq"
+    },
+    {
+      "term": "feel",
+      "occurrences": 12,
+      "zhHint": "感觉",
+      "collocation": "feel like, feel good, feel study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "free",
+      "occurrences": 12,
+      "zhHint": "自由的 / 免费的",
+      "collocation": "free time, free of charge, free study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "friends",
+      "occurrences": 12,
+      "zhHint": "朋友",
+      "collocation": "make friends, good friends, friends study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "greater",
+      "occurrences": 12,
+      "zhHint": "更大的",
+      "collocation": "greater than, greater impact, greater study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "harm",
+      "occurrences": 12,
+      "zhHint": "伤害",
+      "collocation": "harm to, cause harm, harm study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "information",
+      "occurrences": 12,
+      "zhHint": "信息",
+      "collocation": "information about, public information, information study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "intelligence",
+      "occurrences": 12,
+      "zhHint": "智能",
+      "collocation": "artificial intelligence, intelligence study, intelligence technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "keep",
+      "occurrences": 12,
+      "zhHint": "保持",
+      "collocation": "keep doing, keep in mind, keep study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "local",
+      "occurrences": 12,
+      "zhHint": "当地的",
+      "collocation": "local government, local community, local study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "makes",
+      "occurrences": 12,
+      "zhHint": "制作（第三人称单数）",
+      "collocation": "makes sense, makes a difference, makes them",
+      "tier": "highfreq"
+    },
+    {
+      "term": "nearly",
+      "occurrences": 12,
+      "zhHint": "几乎",
+      "collocation": "nearly all, nearly everyone, nearly there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "obesity",
+      "occurrences": 12,
+      "zhHint": "肥胖",
+      "collocation": "obesity rate, childhood obesity, obesity study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "open",
+      "occurrences": 12,
+      "zhHint": "开放的 / 打开",
+      "collocation": "open market, open to, open study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "provide",
+      "occurrences": 12,
+      "zhHint": "提供",
+      "collocation": "provide for, provide information, provide support",
+      "tier": "highfreq"
+    },
+    {
+      "term": "schools",
+      "occurrences": 12,
+      "zhHint": "学校（复数）",
+      "collocation": "primary schools, schools today, schools study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "small",
+      "occurrences": 12,
+      "zhHint": "小的",
+      "collocation": "small business, small town, small study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "society",
+      "occurrences": 12,
+      "zhHint": "社会",
+      "collocation": "society today, social society, society study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "television",
+      "occurrences": 12,
+      "zhHint": "电视",
+      "collocation": "television study, television program, television industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "themselves",
+      "occurrences": 12,
+      "zhHint": "他们自己",
+      "collocation": "by themselves, themselves study, themselves say",
+      "tier": "highfreq"
+    },
+    {
+      "term": "actors",
+      "occurrences": 11,
+      "zhHint": "演员（复数）",
+      "collocation": "actors study, film actors, actors industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "away",
+      "occurrences": 11,
+      "zhHint": "离开",
+      "collocation": "go away, far away, away study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "behavior",
+      "occurrences": 11,
+      "zhHint": "行为",
+      "collocation": "behavior study, social behavior, behavior pattern",
+      "tier": "highfreq"
+    },
+    {
+      "term": "billion",
+      "occurrences": 11,
+      "zhHint": "十亿",
+      "collocation": "billions of, billion people, billion study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "chimps",
+      "occurrences": 11,
+      "zhHint": "黑猩猩（复数）",
+      "collocation": "chimps study, chimps behavior, chimps protection",
+      "tier": "highfreq"
+    },
+    {
+      "term": "consider",
+      "occurrences": 11,
+      "zhHint": "考虑",
+      "collocation": "consider doing, consider study, consider that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "conventional",
+      "occurrences": 11,
+      "zhHint": "传统的",
+      "collocation": "conventional method, conventional study, conventional wisdom",
+      "tier": "highfreq"
+    },
+    {
+      "term": "course",
+      "occurrences": 11,
+      "zhHint": "课程 / 过程",
+      "collocation": "course of study, online course, course development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "culture",
+      "occurrences": 11,
+      "zhHint": "文化",
+      "collocation": "culture study, cultural diversity, culture industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "current",
+      "occurrences": 11,
+      "zhHint": "当前的",
+      "collocation": "current study, current policy, current situation",
+      "tier": "highfreq"
+    },
+    {
+      "term": "developed",
+      "occurrences": 11,
+      "zhHint": "发达的",
+      "collocation": "developed countries, developed study, developed technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "developing",
+      "occurrences": 11,
+      "zhHint": "发展中的",
+      "collocation": "developing countries, developing study, developing technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "down",
+      "occurrences": 11,
+      "zhHint": "向下",
+      "collocation": "sit down, calm down, down study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "during",
+      "occurrences": 11,
+      "zhHint": "在... 期间",
+      "collocation": "during the day, during study, during summer",
+      "tier": "highfreq"
+    },
+    {
+      "term": "easy",
+      "occurrences": 11,
+      "zhHint": "容易的",
+      "collocation": "easy to do, easy study, easy way",
+      "tier": "highfreq"
+    },
+    {
+      "term": "especially",
+      "occurrences": 11,
+      "zhHint": "尤其",
+      "collocation": "especially important, especially for, especially study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "european",
+      "occurrences": 11,
+      "zhHint": "欧洲的",
+      "collocation": "european study, european culture, european economy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "ever",
+      "occurrences": 11,
+      "zhHint": "曾经",
+      "collocation": "ever since, ever study, ever important",
+      "tier": "highfreq"
+    },
+    {
+      "term": "game",
+      "occurrences": 11,
+      "zhHint": "游戏",
+      "collocation": "video game, game study, game industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "genetic",
+      "occurrences": 11,
+      "zhHint": "基因的",
+      "collocation": "genetic study, genetic technology, genetic information",
+      "tier": "highfreq"
+    },
+    {
+      "term": "getting",
+      "occurrences": 11,
+      "zhHint": "得到（现在分词）",
+      "collocation": "getting better, getting study, getting there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "increase",
+      "occurrences": 11,
+      "zhHint": "增加",
+      "collocation": "increase in, increase demand, increase study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "individual",
+      "occurrences": 11,
+      "zhHint": "个人的",
+      "collocation": "individual needs, individual study, individual rights",
+      "tier": "highfreq"
+    },
+    {
+      "term": "issue",
+      "occurrences": 11,
+      "zhHint": "问题",
+      "collocation": "social issue, issue study, important issue",
+      "tier": "highfreq"
+    },
+    {
+      "term": "knowledge",
+      "occurrences": 11,
+      "zhHint": "知识",
+      "collocation": "knowledge base, scientific knowledge, knowledge study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "laws",
+      "occurrences": 11,
+      "zhHint": "法律（复数）",
+      "collocation": "laws study, environmental laws, laws and policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "learning",
+      "occurrences": 11,
+      "zhHint": "学习",
+      "collocation": "learning process, language learning, learning study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "negative",
+      "occurrences": 11,
+      "zhHint": "消极的",
+      "collocation": "negative effect, negative impact, negative study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "percent",
+      "occurrences": 11,
+      "zhHint": "百分比",
+      "collocation": "percent of, 50 percent, percent study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "popular",
+      "occurrences": 11,
+      "zhHint": "流行的",
+      "collocation": "popular culture, popular study, popular technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "race",
+      "occurrences": 11,
+      "zhHint": "种族",
+      "collocation": "race study, racial diversity, race relations",
+      "tier": "highfreq"
+    },
+    {
+      "term": "relationship",
+      "occurrences": 11,
+      "zhHint": "关系",
+      "collocation": "relationship between, social relationship, relationship study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "simply",
+      "occurrences": 11,
+      "zhHint": "简单地",
+      "collocation": "simply put, simply study, simply because",
+      "tier": "highfreq"
+    },
+    {
+      "term": "taken",
+      "occurrences": 11,
+      "zhHint": "拿（过去分词）",
+      "collocation": "taken from, taken study, taken care of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "video",
+      "occurrences": 11,
+      "zhHint": "视频",
+      "collocation": "video study, video technology, video industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "voice",
+      "occurrences": 11,
+      "zhHint": "声音",
+      "collocation": "voice study, voice technology, voice recognition",
+      "tier": "highfreq"
+    },
+    {
+      "term": "vulnerable",
+      "occurrences": 11,
+      "zhHint": "脆弱的",
+      "collocation": "vulnerable group, vulnerable study, vulnerable population",
+      "tier": "highfreq"
+    },
+    {
+      "term": "works",
+      "occurrences": 11,
+      "zhHint": "作品 / 工作（复数）",
+      "collocation": "literary works, works of art, works study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "access",
+      "occurrences": 10,
+      "zhHint": "进入 / 使用",
+      "collocation": "access to, access study, access technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "actually",
+      "occurrences": 10,
+      "zhHint": "实际上",
+      "collocation": "actually study, actually important, actually there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "area",
+      "occurrences": 10,
+      "zhHint": "区域",
+      "collocation": "area study, urban area, research area",
+      "tier": "highfreq"
+    },
+    {
+      "term": "asimov",
+      "occurrences": 10,
+      "zhHint": "（人名）",
+      "collocation": "",
+      "tier": "highfreq"
+    },
+    {
+      "term": "called",
+      "occurrences": 10,
+      "zhHint": "叫做",
+      "collocation": "called as, called study, called company",
+      "tier": "highfreq"
+    },
+    {
+      "term": "care",
+      "occurrences": 10,
+      "zhHint": "关心 / 照顾",
+      "collocation": "care about, take care of, care study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "changes",
+      "occurrences": 10,
+      "zhHint": "变化（复数）",
+      "collocation": "changes in, make changes, changes study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "comes",
+      "occurrences": 10,
+      "zhHint": "来（第三人称单数）",
+      "collocation": "comes from, comes study, comes there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "computer",
+      "occurrences": 10,
+      "zhHint": "计算机",
+      "collocation": "computer study, computer technology, computer science",
+      "tier": "highfreq"
+    },
+    {
+      "term": "control",
+      "occurrences": 10,
+      "zhHint": "控制",
+      "collocation": "control study, control technology, control system",
+      "tier": "highfreq"
+    },
+    {
+      "term": "depression",
+      "occurrences": 10,
+      "zhHint": "抑郁",
+      "collocation": "depression study, depression and anxiety, depression treatment",
+      "tier": "highfreq"
+    },
+    {
+      "term": "differences",
+      "occurrences": 10,
+      "zhHint": "差异（复数）",
+      "collocation": "differences between, cultural differences, differences study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "doesn",
+      "occurrences": 10,
+      "zhHint": "助动词（否定）",
+      "collocation": "doesn't matter, doesn't work, doesn't study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "dumps",
+      "occurrences": 10,
+      "zhHint": "垃圾场",
+      "collocation": "dumps study, waste dumps, dumps management",
+      "tier": "highfreq"
+    },
+    {
+      "term": "easily",
+      "occurrences": 10,
+      "zhHint": "容易地",
+      "collocation": "easily done, easily study, easily accessible",
+      "tier": "highfreq"
+    },
+    {
+      "term": "effect",
+      "occurrences": 10,
+      "zhHint": "影响",
+      "collocation": "effect on, positive effect, effect study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "effectively",
+      "occurrences": 10,
+      "zhHint": "有效地",
+      "collocation": "effectively study, effectively development, effectively manage",
+      "tier": "highfreq"
+    },
+    {
+      "term": "effort",
+      "occurrences": 10,
+      "zhHint": "努力",
+      "collocation": "make effort, effort study, effort development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "else",
+      "occurrences": 10,
+      "zhHint": "其他",
+      "collocation": "else study, else important, else there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "expected",
+      "occurrences": 10,
+      "zhHint": "预期的",
+      "collocation": "expected study, expected result, expected development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "fact",
+      "occurrences": 10,
+      "zhHint": "事实",
+      "collocation": "in fact, fact study, fact based",
+      "tier": "highfreq"
+    },
+    {
+      "term": "focus",
+      "occurrences": 10,
+      "zhHint": "焦点 / 集中",
+      "collocation": "focus on, main focus, focus study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "four",
+      "occurrences": 10,
+      "zhHint": "四",
+      "collocation": "four years, four people, four parts",
+      "tier": "highfreq"
+    },
+    {
+      "term": "hard",
+      "occurrences": 10,
+      "zhHint": "努力的 / 困难的",
+      "collocation": "work hard, hard study, hard problem",
+      "tier": "highfreq"
+    },
+    {
+      "term": "individuals",
+      "occurrences": 10,
+      "zhHint": "个体（复数）",
+      "collocation": "individuals study, individual needs, individuals rights",
+      "tier": "highfreq"
+    },
+    {
+      "term": "internet",
+      "occurrences": 10,
+      "zhHint": "互联网",
+      "collocation": "internet study, internet technology, internet market",
+      "tier": "highfreq"
+    },
+    {
+      "term": "jobs",
+      "occurrences": 10,
+      "zhHint": "工作（复数）",
+      "collocation": "jobs study, job market, jobs development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "kind",
+      "occurrences": 10,
+      "zhHint": "种类 / 善良",
+      "collocation": "kind of, a kind of, kind study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "lack",
+      "occurrences": 10,
+      "zhHint": "缺乏",
+      "collocation": "lack of, lack study, lack development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "measure",
+      "occurrences": 10,
+      "zhHint": "措施 / 测量",
+      "collocation": "measure study, measure technology, measure development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "morgan",
+      "occurrences": 10,
+      "zhHint": "（人名）",
+      "collocation": "",
+      "tier": "highfreq"
+    },
+    {
+      "term": "nations",
+      "occurrences": 10,
+      "zhHint": "国家（复数）",
+      "collocation": "nations study, nations development, nations policy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "needs",
+      "occurrences": 10,
+      "zhHint": "需要（复数）",
+      "collocation": "meet needs, basic needs, needs study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "nothing",
+      "occurrences": 10,
+      "zhHint": "没有什么",
+      "collocation": "nothing to do, nothing study, nothing important",
+      "tier": "highfreq"
+    },
+    {
+      "term": "online",
+      "occurrences": 10,
+      "zhHint": "在线的",
+      "collocation": "online study, online technology, online market",
+      "tier": "highfreq"
+    },
+    {
+      "term": "poor",
+      "occurrences": 10,
+      "zhHint": "贫穷的",
+      "collocation": "poor people, poor study, poor condition",
+      "tier": "highfreq"
+    },
+    {
+      "term": "psychological",
+      "occurrences": 10,
+      "zhHint": "心理的",
+      "collocation": "psychological study, psychological effect, psychological research",
+      "tier": "highfreq"
+    },
+    {
+      "term": "question",
+      "occurrences": 10,
+      "zhHint": "问题",
+      "collocation": "question study, question about, question answer",
+      "tier": "highfreq"
+    },
+    {
+      "term": "recent",
+      "occurrences": 10,
+      "zhHint": "最近的",
+      "collocation": "recent study, recent years, recent development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "reduce",
+      "occurrences": 10,
+      "zhHint": "减少",
+      "collocation": "reduce waste, reduce study, reduce cost",
+      "tier": "highfreq"
+    },
+    {
+      "term": "remains",
+      "occurrences": 10,
+      "zhHint": "仍然是",
+      "collocation": "remains study, remains important, remains there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "rodriguez",
+      "occurrences": 10,
+      "zhHint": "（人名）",
+      "collocation": "",
+      "tier": "highfreq"
+    },
+    {
+      "term": "sales",
+      "occurrences": 10,
+      "zhHint": "销售",
+      "collocation": "sales study, sales data, sales manager",
+      "tier": "highfreq"
+    },
+    {
+      "term": "satellites",
+      "occurrences": 10,
+      "zhHint": "卫星",
+      "collocation": "satellites study, satellites technology, satellites industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "serious",
+      "occurrences": 10,
+      "zhHint": "严重的",
+      "collocation": "serious problem, serious study, serious development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "spanish",
+      "occurrences": 10,
+      "zhHint": "西班牙语 / 西班牙的",
+      "collocation": "spanish study, spanish culture, spanish language",
+      "tier": "highfreq"
+    },
+    {
+      "term": "storks",
+      "occurrences": 10,
+      "zhHint": "鹳",
+      "collocation": "storks study, storks protection, storks population",
+      "tier": "highfreq"
+    },
+    {
+      "term": "student",
+      "occurrences": 10,
+      "zhHint": "学生",
+      "collocation": "college student, student life, student study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "studies",
+      "occurrences": 10,
+      "zhHint": "研究（复数）",
+      "collocation": "recent studies, case studies, studies show",
+      "tier": "highfreq"
+    },
+    {
+      "term": "systems",
+      "occurrences": 10,
+      "zhHint": "系统（复数）",
+      "collocation": "computer systems, systems study, systems development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "taxpayers",
+      "occurrences": 10,
+      "zhHint": "纳税人",
+      "collocation": "taxpayers study, taxpayers rights, taxpayers needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "tend",
+      "occurrences": 10,
+      "zhHint": "倾向于",
+      "collocation": "tend to, tend study, tend development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "thing",
+      "occurrences": 10,
+      "zhHint": "事情",
+      "collocation": "one thing, important thing, thing study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "throughout",
+      "occurrences": 10,
+      "zhHint": "遍及",
+      "collocation": "throughout the world, throughout study, throughout history",
+      "tier": "highfreq"
+    },
+    {
+      "term": "tourists",
+      "occurrences": 10,
+      "zhHint": "游客",
+      "collocation": "tourists study, tourists industry, tourists needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "understand",
+      "occurrences": 10,
+      "zhHint": "理解",
+      "collocation": "understand study, understand that, understand needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "unique",
+      "occurrences": 10,
+      "zhHint": "独特的",
+      "collocation": "unique study, unique technology, unique culture",
+      "tier": "highfreq"
+    },
+    {
+      "term": "viewers",
+      "occurrences": 10,
+      "zhHint": "观众",
+      "collocation": "viewers study, viewers needs, viewers industry",
+      "tier": "highfreq"
+    },
+    {
+      "term": "ways",
+      "occurrences": 10,
+      "zhHint": "方式",
+      "collocation": "ways to, different ways, ways study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "ability",
+      "occurrences": 9,
+      "zhHint": "能力",
+      "collocation": "ability to, language ability, ability study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "australia",
+      "occurrences": 9,
+      "zhHint": "澳大利亚",
+      "collocation": "australia study, australia culture, australia economy",
+      "tier": "highfreq"
+    },
+    {
+      "term": "basic",
+      "occurrences": 9,
+      "zhHint": "基本的",
+      "collocation": "basic needs, basic study, basic technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "certain",
+      "occurrences": 9,
+      "zhHint": "确定的",
+      "collocation": "certain study, certain people, certain technology",
+      "tier": "highfreq"
+    },
+    {
+      "term": "compare",
+      "occurrences": 9,
+      "zhHint": "比较",
+      "collocation": "compare to, compare study, compare data",
+      "tier": "highfreq"
+    },
+    {
+      "term": "demand",
+      "occurrences": 9,
+      "zhHint": "需求",
+      "collocation": "demand for, high demand, demand study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "designed",
+      "occurrences": 9,
+      "zhHint": "设计（过去式）",
+      "collocation": "designed study, designed technology, designed by",
+      "tier": "highfreq"
+    },
+    {
+      "term": "done",
+      "occurrences": 9,
+      "zhHint": "做（过去分词）",
+      "collocation": "done study, done by, well done",
+      "tier": "highfreq"
+    },
+    {
+      "term": "farms",
+      "occurrences": 9,
+      "zhHint": "农场（复数）",
+      "collocation": "farms study, farms development, farms management",
+      "tier": "highfreq"
+    },
+    {
+      "term": "given",
+      "occurrences": 9,
+      "zhHint": "给定的",
+      "collocation": "given study, given time, given that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "half",
+      "occurrences": 9,
+      "zhHint": "一半",
+      "collocation": "half of, half study, half an hour",
+      "tier": "highfreq"
+    },
+    {
+      "term": "helps",
+      "occurrences": 9,
+      "zhHint": "帮助（第三人称单数）",
+      "collocation": "helps with, helps study, helps development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "importance",
+      "occurrences": 9,
+      "zhHint": "重要性",
+      "collocation": "importance of, key importance, importance study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "increasing",
+      "occurrences": 9,
+      "zhHint": "增加的",
+      "collocation": "increasing study, increasing demand, increasing number",
+      "tier": "highfreq"
+    },
+    {
+      "term": "lives",
+      "occurrences": 9,
+      "zhHint": "生活（复数）",
+      "collocation": "daily lives, improve lives, lives study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "places",
+      "occurrences": 9,
+      "zhHint": "地方（复数）",
+      "collocation": "public places, places study, places development",
+      "tier": "highfreq"
+    },
+    {
+      "term": "private",
+      "occurrences": 9,
+      "zhHint": "私人的",
+      "collocation": "private study, private company, private rights",
+      "tier": "highfreq"
+    },
+    {
+      "term": "proposal",
+      "occurrences": 9,
+      "zhHint": "提议",
+      "collocation": "proposal study, proposal development, proposal implementation",
+      "tier": "highfreq"
+    },
+    {
+      "term": "reserves",
+      "occurrences": 9,
+      "zhHint": "储备",
+      "collocation": "reserves study, natural reserves, reserves management",
+      "tier": "highfreq"
+    },
+    {
+      "term": "role",
+      "occurrences": 9,
+      "zhHint": "角色",
+      "collocation": "role of, play a role, role study",
+      "tier": "highfreq"
+    },
+    {
+      "term": "saying",
+      "occurrences": 9,
+      "zhHint": "说法 / 说",
+      "collocation": "saying study, common saying, saying that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "seen",
+      "occurrences": 9,
+      "zhHint": "看见（过去分词）",
+      "collocation": "seen study, seen before, seen there",
+      "tier": "highfreq"
+    },
+    {
+      "term": "specific",
+      "occurrences": 9,
+      "zhHint": "特定的",
+      "collocation": "specific study, specific technology, specific needs",
+      "tier": "highfreq"
+    },
+    {
+      "term": "structural",
+      "occurrences": 9,
+      "zhHint": "结构的",
+      "collocation": "structural study, structural technology, structural design",
+      "tier": "highfreq"
+    },
+    {
+      "term": "activity",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "daily activity, outdoor activity",
+      "tier": "highfreq"
+    },
+    {
+      "term": "applicants",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "job applicants, college applicants",
+      "tier": "highfreq"
+    },
+    {
+      "term": "beginning",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "at the beginning, beginning of",
+      "tier": "highfreq"
+    },
+    {
+      "term": "camera",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "camera technology, digital camera",
+      "tier": "highfreq"
+    },
+    {
+      "term": "capacity",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "capacity to, production capacity",
+      "tier": "highfreq"
+    },
+    {
+      "term": "class",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "college class, social class",
+      "tier": "highfreq"
+    },
+    {
+      "term": "counterparts",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "male counterparts, international counterparts",
+      "tier": "highfreq"
+    },
+    {
+      "term": "digital",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "digital technology, digital era",
+      "tier": "highfreq"
+    },
+    {
+      "term": "drivers",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "taxi drivers, truck drivers",
+      "tier": "highfreq"
+    },
+    {
+      "term": "employees",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "employees' needs, company employees",
+      "tier": "highfreq"
+    },
+    {
+      "term": "everyone",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "everyone knows, everyone else",
+      "tier": "highfreq"
+    },
+    {
+      "term": "expect",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "expect to, expect that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "female",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "female students, female role",
+      "tier": "highfreq"
+    },
+    {
+      "term": "fewer",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "fewer people, fewer problems",
+      "tier": "highfreq"
+    },
+    {
+      "term": "following",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "following year, following day",
+      "tier": "highfreq"
+    },
+    {
+      "term": "function",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "function of, basic function",
+      "tier": "highfreq"
+    },
+    {
+      "term": "further",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "further study, further information",
+      "tier": "highfreq"
+    },
+    {
+      "term": "happens",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "what happens, happens to",
+      "tier": "highfreq"
+    },
+    {
+      "term": "increasingly",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "increasingly important, increasingly popular",
+      "tier": "highfreq"
+    },
+    {
+      "term": "intelligent",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "intelligent technology, intelligent system",
+      "tier": "highfreq"
+    },
+    {
+      "term": "interesting",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "interesting study, interesting facts",
+      "tier": "highfreq"
+    },
+    {
+      "term": "itself",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "by itself, itself important",
+      "tier": "highfreq"
+    },
+    {
+      "term": "journal",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "scientific journal, keep a journal",
+      "tier": "highfreq"
+    },
+    {
+      "term": "late",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "late night, late for",
+      "tier": "highfreq"
+    },
+    {
+      "term": "leaders",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "business leaders, world leaders",
+      "tier": "highfreq"
+    },
+    {
+      "term": "levels",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "levels of, high levels",
+      "tier": "highfreq"
+    },
+    {
+      "term": "loss",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "loss of, weight loss",
+      "tier": "highfreq"
+    },
+    {
+      "term": "materials",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "building materials, raw materials",
+      "tier": "highfreq"
+    },
+    {
+      "term": "matter",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "matter of fact, it doesn't matter",
+      "tier": "highfreq"
+    },
+    {
+      "term": "mothers",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "mothers' role, young mothers",
+      "tier": "highfreq"
+    },
+    {
+      "term": "movie",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "watch a movie, popular movie",
+      "tier": "highfreq"
+    },
+    {
+      "term": "names",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "company names, family names",
+      "tier": "highfreq"
+    },
+    {
+      "term": "perception",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "perception of, public perception",
+      "tier": "highfreq"
+    },
+    {
+      "term": "portion",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "portion of, large portion",
+      "tier": "highfreq"
+    },
+    {
+      "term": "previous",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "previous study, previous years",
+      "tier": "highfreq"
+    },
+    {
+      "term": "price",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "price of, high price",
+      "tier": "highfreq"
+    },
+    {
+      "term": "program",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "training program, computer program",
+      "tier": "highfreq"
+    },
+    {
+      "term": "purpose",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "purpose of, main purpose",
+      "tier": "highfreq"
+    },
+    {
+      "term": "sasaki",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "",
+      "tier": "highfreq"
+    },
+    {
+      "term": "seems",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "seems like, it seems that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "smaller",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "smaller than, smaller companies",
+      "tier": "highfreq"
+    },
+    {
+      "term": "spend",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "spend time, spend money",
+      "tier": "highfreq"
+    },
+    {
+      "term": "stress",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "stress management, work stress",
+      "tier": "highfreq"
+    },
+    {
+      "term": "suggests",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "study suggests, suggests that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "tell",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "tell us, tell that",
+      "tier": "highfreq"
+    },
+    {
+      "term": "though",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "though it is, even though",
+      "tier": "highfreq"
+    },
+    {
+      "term": "titanic",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "Titanic movie, Titanic disaster",
+      "tier": "highfreq"
+    },
+    {
+      "term": "trend",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "recent trend, growing trend",
+      "tier": "highfreq"
+    },
+    {
+      "term": "trouble",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "trouble with, get into trouble",
+      "tier": "highfreq"
+    },
+    {
+      "term": "understanding",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "understanding of, deep understanding",
+      "tier": "highfreq"
+    },
+    {
+      "term": "week",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "every week, last week",
+      "tier": "highfreq"
+    },
+    {
+      "term": "younger",
+      "occurrences": 8,
+      "zhHint": "",
+      "collocation": "younger generation, younger people",
+      "tier": "highfreq"
+    }
+  ]
+}

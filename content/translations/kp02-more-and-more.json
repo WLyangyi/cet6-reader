@@ -1,0 +1,478 @@
+{
+  "id": "kp02-more-and-more",
+  "category": "程度与比较",
+  "title": "必考点 02｜「越来越……」more and more",
+  "pattern": "more and more + 名词 / adj 比较级 and adj 比较级 / an increasing number of + 复数名词",
+  "image": "/translations/kp02-00.png",
+  "rule": "三种写法：① more and more + 名词/形容词（more and more museums）；② 比较级 and 比较级（longer and longer / more and more diverse）；③ an increasing number of / a growing number of + 复数可数名词 + 复数谓语。书面表达里「越来越 + 长形容词」用 increasingly + adj 更自然（increasingly serious / increasingly diverse）。「随着……的发展」用 With the growth of ... 介词短语，后面主句照常带时态。",
+  "pitfalls": [
+    "an increasing number of 后接复数名词且谓语用复数：an increasing number of foreigners are beginning，别写 is",
+    "more and more 直接加名词，不写 more and more of",
+    "单音节形容词用比较级重复（longer and longer），长形容词用 more and more + adj",
+    "「免费向公众开放」用 open to the public free of charge，别漏 of"
+  ],
+  "examples": [
+    {
+      "id": "kp02-e01",
+      "title": null,
+      "sourceZh": "越来越多的外国读者开始阅读中国文学作品。",
+      "image": "/translations/kp02-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp02-e01-s1",
+          "zh": "越来越多的外国读者开始阅读中国文学作品。",
+          "reference": "More and more foreign readers are beginning to read Chinese literary works.",
+          "focus": "more and more + 复数名词 + 复数谓语",
+          "note": "「开始」用 are beginning to，强调趋势正在发生；literary works 是「文学作品」。",
+          "wordCards": [
+            {
+              "term": "foreign",
+              "pos": "adj.",
+              "meaningInContext": "from or relating to a country that is not your own",
+              "zhHint": "外国的",
+              "collocation": "foreign readers / foreign visitors",
+              "note": "注意拼写 for- 不是 fore-。",
+              "surfaceForms": [
+                "foreigning",
+                "foreigned",
+                "foreigns",
+                "foreign"
+              ]
+            },
+            {
+              "term": "reader",
+              "pos": "n.",
+              "meaningInContext": "a person who reads",
+              "zhHint": "读者",
+              "collocation": "foreign readers / regular readers",
+              "note": "more and more 后接复数。",
+              "surfaceForms": [
+                "readering",
+                "readered",
+                "readers",
+                "reader"
+              ]
+            },
+            {
+              "term": "literary",
+              "pos": "adj.",
+              "meaningInContext": "connected with literature",
+              "zhHint": "文学的",
+              "collocation": "literary works / literary criticism",
+              "note": "易混：literal 是「字面的」，literary 是「文学的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "literarying",
+                "literaryed",
+                "literaries",
+                "literary"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "literary",
+                      "pos": "adj.",
+                      "meaningEn": "relating to literature",
+                      "zhHint": "文学的"
+                    },
+                    {
+                      "term": "literal",
+                      "pos": "adj.",
+                      "meaningEn": "following the exact meaning of words",
+                      "zhHint": "字面的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "work",
+              "pos": "n.",
+              "meaningInContext": "a piece of writing, art or music",
+              "zhHint": "作品",
+              "collocation": "literary works / works of art",
+              "note": "作「作品」时常用复数 works；作「工作」不可数。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "working",
+                "worked",
+                "works",
+                "work"
+              ]
+            },
+            {
+              "term": "begin",
+              "pos": "v.",
+              "meaningInContext": "to start doing something",
+              "zhHint": "开始",
+              "collocation": "begin to do / are beginning to learn",
+              "note": "此处用进行时 are beginning to，强调趋势正在发生。",
+              "surfaceForms": [
+                "beginning",
+                "begining",
+                "begined",
+                "begins",
+                "begun",
+                "began",
+                "begin"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp02-e02",
+      "title": null,
+      "sourceZh": "随着中国经济的发展和国际影响力的增强，越来越多的外国人开始学习汉语。",
+      "image": "/translations/kp02-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp02-e02-s1",
+          "zh": "随着中国经济的发展和国际影响力的增强，越来越多的外国人开始学习汉语。",
+          "reference": "With the growth of China's economy and international influence, an increasing number of foreigners are beginning to learn Chinese.",
+          "focus": "With the growth of ... + an increasing number of + 复数谓语",
+          "note": "「随着……」是介词短语，不能写成 As ... 后接句子再断句；主句谓语随 foreigners 用 are。「发展」这里译成了 growth（增长、体量变大），也可用 development（更强调发展与进步）；economic growth 是更常见的固定搭配，所以 growth 不算漏译。",
+          "wordCards": [
+            {
+              "term": "growth",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or increasing",
+              "zhHint": "生长；增长",
+              "collocation": "the growth of tea trees / economic growth",
+              "note": "with the growth of ... 常用来译「随着……的发展」。",
+              "surfaceForms": [
+                "growthing",
+                "growthed",
+                "growths",
+                "growth"
+              ]
+            },
+            {
+              "term": "economy",
+              "pos": "n.",
+              "meaningInContext": "the system of production and trade in a country",
+              "zhHint": "经济",
+              "collocation": "China's economy / economic growth",
+              "note": "名词 economy → 形容词 economic。",
+              "surfaceForms": [
+                "economying",
+                "economies",
+                "economyed",
+                "economy"
+              ]
+            },
+            {
+              "term": "international",
+              "pos": "adj.",
+              "meaningInContext": "involving two or more countries",
+              "zhHint": "国际的",
+              "collocation": "international influence / international shipping",
+              "note": "修饰名词用形容词。",
+              "surfaceForms": [
+                "internationaling",
+                "internationaled",
+                "internationals",
+                "international"
+              ]
+            },
+            {
+              "term": "influence",
+              "pos": "n.",
+              "meaningInContext": "the power to affect people or events",
+              "zhHint": "影响力",
+              "collocation": "international influence / have an influence on",
+              "note": "「影响力的增强」用 the growth of ... influence，不必另译动词。",
+              "surfaceForms": [
+                "influencing",
+                "influences",
+                "influenced",
+                "influence"
+              ]
+            },
+            {
+              "term": "increasing",
+              "pos": "adj.",
+              "meaningInContext": "becoming larger in number or amount",
+              "zhHint": "越来越多的",
+              "collocation": "an increasing number of / increasing demand",
+              "note": "an increasing number of + 复数名词 + 复数谓语。",
+              "surfaceForms": [
+                "increasinging",
+                "increasinged",
+                "increasings",
+                "increasing"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "a growing number of",
+                      "pos": "phrase",
+                      "meaningEn": "more and more people or things",
+                      "zhHint": "越来越多的"
+                    },
+                    {
+                      "term": "more and more",
+                      "pos": "phrase",
+                      "meaningEn": "an increasing quantity of",
+                      "zhHint": "越来越多的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "foreigner",
+              "pos": "n.",
+              "meaningInContext": "a person from another country",
+              "zhHint": "外国人",
+              "collocation": "an increasing number of foreigners",
+              "note": "与 foreign readers 近义，注意主体是「人」时谓语用复数。",
+              "surfaceForms": [
+                "foreignering",
+                "foreignered",
+                "foreigners",
+                "foreigner"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp02-e03",
+      "title": null,
+      "sourceZh": "近年来，越来越多的博物馆免费向公众开放。",
+      "image": "/translations/kp02-01.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp02-e03-s1",
+          "zh": "近年来，越来越多的博物馆免费向公众开放。",
+          "reference": "In recent years, more and more museums have opened to the public free of charge.",
+          "focus": "时间状语 In recent years + 现在完成时",
+          "note": "截图末尾被截断，补全 free of charge；「近年来」配现在完成时 have opened（此知识点与必考点 07 相通）。",
+          "wordCards": [
+            {
+              "term": "museum",
+              "pos": "n.",
+              "meaningInContext": "a building where historical or artistic objects are kept",
+              "zhHint": "博物馆",
+              "collocation": "more and more museums / museum exhibitions",
+              "note": "可数名词，越来越多人/馆都用复数。",
+              "surfaceForms": [
+                "museuming",
+                "museumed",
+                "museums",
+                "museum"
+              ]
+            },
+            {
+              "term": "public",
+              "pos": "n.",
+              "meaningInContext": "ordinary people in general",
+              "zhHint": "公众",
+              "collocation": "open to the public / the general public",
+              "note": "open to the public 免费/向公众开放。",
+              "surfaceForms": [
+                "publicing",
+                "publiced",
+                "publics",
+                "public"
+              ]
+            },
+            {
+              "term": "free",
+              "pos": "adj./adv.",
+              "meaningInContext": "without payment",
+              "zhHint": "免费的；免费地",
+              "collocation": "free of charge / for free",
+              "note": "「免费」作状语用 free of charge。",
+              "surfaceForms": [
+                "freing",
+                "freed",
+                "frees",
+                "free"
+              ]
+            },
+            {
+              "term": "charge",
+              "pos": "n.",
+              "meaningInContext": "the price asked for a service",
+              "zhHint": "费用",
+              "collocation": "free of charge / no charge",
+              "note": "固定短语 free of charge，别漏 of。",
+              "surfaceForms": [
+                "charging",
+                "charged",
+                "charges",
+                "charge"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp02-e04",
+      "title": null,
+      "sourceZh": "博物馆的展览形式越来越多样化。",
+      "image": "/translations/kp02-01.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp02-e04-s1",
+          "zh": "博物馆的展览形式越来越多样化。",
+          "reference": "The exhibition forms of museums are becoming increasingly diverse.",
+          "focus": "increasingly + adj 表达「越来越 + 形容词」",
+          "note": "课件只给了中文，译文为补全。也可写 Museum exhibitions are becoming more and more diverse；主语复数用 are。",
+          "wordCards": [
+            {
+              "term": "exhibition",
+              "pos": "n.",
+              "meaningInContext": "a public display of objects or art",
+              "zhHint": "展览",
+              "collocation": "exhibition forms / hold an exhibition",
+              "note": "「展览形式」用 exhibition 作定语。",
+              "surfaceForms": [
+                "exhibitioning",
+                "exhibitioned",
+                "exhibitions",
+                "exhibition"
+              ]
+            },
+            {
+              "term": "form",
+              "pos": "n.",
+              "meaningInContext": "a particular way something appears or is done",
+              "zhHint": "形式",
+              "collocation": "exhibition forms / in the form of",
+              "note": "主语是复数 forms，谓语用 are。",
+              "surfaceForms": [
+                "forming",
+                "formed",
+                "forms",
+                "form"
+              ]
+            },
+            {
+              "term": "increasingly",
+              "pos": "adv.",
+              "meaningInContext": "more and more over time",
+              "zhHint": "越来越",
+              "collocation": "increasingly diverse / increasingly serious",
+              "note": "长形容词前用 increasingly + adj，比 more and more 更书面。",
+              "surfaceForms": [
+                "increasinglying",
+                "increasinglyed",
+                "increasinglies",
+                "increasingly"
+              ]
+            },
+            {
+              "term": "diverse",
+              "pos": "adj.",
+              "meaningInContext": "showing a lot of variety",
+              "zhHint": "多样化的",
+              "collocation": "increasingly diverse / diverse cultures",
+              "note": "名词 diversity。",
+              "surfaceForms": [
+                "diversing",
+                "diverses",
+                "diversed",
+                "diverse"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "diversity",
+                      "pos": "n.",
+                      "meaningEn": "the state of being varied",
+                      "zhHint": "多样性"
+                    },
+                    {
+                      "term": "diversify",
+                      "pos": "v.",
+                      "meaningEn": "to make more varied",
+                      "zhHint": "使多样化"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "become",
+              "pos": "v.",
+              "meaningInContext": "to start to be something",
+              "zhHint": "成为",
+              "collocation": "has become one of / become popular",
+              "note": "「已成为」用现在完成时 has become；三态 become/became/become。",
+              "surfaceForms": [
+                "becoming",
+                "becomes",
+                "becomed",
+                "become",
+                "became"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "不规则变化",
+                  "items": [
+                    {
+                      "term": "become",
+                      "pos": "v.",
+                      "meaningEn": "原形",
+                      "zhHint": "成为"
+                    },
+                    {
+                      "term": "became",
+                      "pos": "v.",
+                      "meaningEn": "过去式",
+                      "zhHint": "成为了"
+                    },
+                    {
+                      "term": "become",
+                      "pos": "v.",
+                      "meaningEn": "过去分词",
+                      "zhHint": "已成为"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

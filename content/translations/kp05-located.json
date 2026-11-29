@@ -1,0 +1,621 @@
+{
+  "id": "kp05-located",
+  "category": "空间与位置",
+  "title": "必考点 05｜「坐落在 / 位于 / 距……」",
+  "pattern": "be located in / at / on; lies in; about 80 km from ...",
+  "image": "/translations/kp05-00.png",
+  "rule": "be located 的介词按范围选：大区域（省、市、国家）用 in，具体小地点用 at，沿河/沿岸/线路上用 on。同义替换 lie in / be situated in。「距……约 80 公里」用 about 80 kilometers from ...，作补充状语直接跟在后面，不必另起一句或加从句。",
+  "pitfalls": [
+    "located 是被动形式，别漏 be：is located in，不是 is locate in",
+    "介词选错：在长江上用 on the Yangtze River，不用 in",
+    "「距……」介词用 from，不用 to / away（about 80 km from Hangzhou）",
+    "「北部 / 中部 / 南部」用 northern / central / southern + 省份，是形容词不是名词"
+  ],
+  "examples": [
+    {
+      "id": "kp05-e01",
+      "title": null,
+      "sourceZh": "乌镇位于浙江省北部，距杭州约 80 公里。",
+      "image": "/translations/kp05-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e01-s1",
+          "zh": "乌镇位于浙江省北部，距杭州约 80 公里。",
+          "reference": "Wuzhen is located in northern Zhejiang Province, about 80 kilometers from Hangzhou.",
+          "focus": "be located in + 方位形容词 + about ... km from",
+          "note": "一句话里同时含「位于」和「距……」，后者用逗号接状语即可。",
+          "wordCards": [
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "northern",
+              "pos": "adj.",
+              "meaningInContext": "in or from the north of a place",
+              "zhHint": "北部的",
+              "collocation": "northern Zhejiang Province",
+              "note": "形容词不是名词，别写成 north of Zhejiang 的名词短语。",
+              "surfaceForms": [
+                "northerning",
+                "northerned",
+                "northerns",
+                "northern"
+              ]
+            },
+            {
+              "term": "province",
+              "pos": "n.",
+              "meaningInContext": "a large administrative division of a country",
+              "zhHint": "省",
+              "collocation": "Zhejiang Province / Shandong Province",
+              "note": "省份名后接 Province，首字母大写。",
+              "surfaceForms": [
+                "provincing",
+                "provinces",
+                "provinced",
+                "province"
+              ]
+            },
+            {
+              "term": "kilometer",
+              "pos": "n.",
+              "meaningInContext": "a unit of length equal to 1,000 metres",
+              "zhHint": "公里",
+              "collocation": "about 80 kilometers from Hangzhou",
+              "note": "「距……」介词用 from。",
+              "surfaceForms": [
+                "kilometering",
+                "kilometered",
+                "kilometers",
+                "kilometer"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "乌镇",
+          "en": "Wuzhen",
+          "note": "主语"
+        },
+        {
+          "chunk": "位于浙江省北部",
+          "en": "is located in northern Zhejiang Province",
+          "note": "大范围用 in"
+        },
+        {
+          "chunk": "距杭州约 80 公里",
+          "en": "about 80 kilometers from Hangzhou",
+          "note": "介词 from"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp05-e02",
+      "title": null,
+      "sourceZh": "中国最大的水电站坐落在长江上。",
+      "image": "/translations/kp05-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e02-s1",
+          "zh": "中国最大的水电站坐落在长江上。",
+          "reference": "China's largest hydropower station is located on the Yangtze River.",
+          "focus": "be located on + 河流",
+          "note": "「在……上」指沿河/河上，介词用 on，不是 in。",
+          "wordCards": [
+            {
+              "term": "large",
+              "pos": "adj.",
+              "meaningInContext": "great in size or amount",
+              "zhHint": "大的",
+              "collocation": "China's largest hydropower station",
+              "note": "最高级 largest 前加 the 或物主代词。",
+              "surfaceForms": [
+                "large",
+                "larger",
+                "largest"
+              ]
+            },
+            {
+              "term": "hydropower",
+              "pos": "n.",
+              "meaningInContext": "electricity produced by moving water",
+              "zhHint": "水力发电",
+              "collocation": "a hydropower station",
+              "note": "作定语，不可数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "hydropowering",
+                "hydropowered",
+                "hydropowers",
+                "hydropower"
+              ]
+            },
+            {
+              "term": "station",
+              "pos": "n.",
+              "meaningInContext": "a place built for a particular purpose",
+              "zhHint": "站；所",
+              "collocation": "a hydropower station / a railway station",
+              "note": "水电站 hydropower station。",
+              "surfaceForms": [
+                "stationing",
+                "stationed",
+                "stations",
+                "station"
+              ]
+            },
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp05-e03",
+      "title": null,
+      "sourceZh": "泰山位于山东省中部。",
+      "image": "/translations/kp05-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e03-s1",
+          "zh": "泰山位于山东省中部。",
+          "reference": "Mount Tai is located in central Shandong Province.",
+          "focus": "be located in + central + 省份",
+          "note": "central 是形容词，别写成 in the center of Shandong（虽语法可行，但课件要求方位形容词）。",
+          "wordCards": [
+            {
+              "term": "central",
+              "pos": "adj.",
+              "meaningInContext": "in the middle of something",
+              "zhHint": "中部的；中心的",
+              "collocation": "central Shandong / central business district",
+              "note": "商务中心区 central business district (CBD)。",
+              "surfaceForms": [
+                "centraling",
+                "centraled",
+                "centrals",
+                "central"
+              ]
+            },
+            {
+              "term": "province",
+              "pos": "n.",
+              "meaningInContext": "a large administrative division of a country",
+              "zhHint": "省",
+              "collocation": "Zhejiang Province / Shandong Province",
+              "note": "省份名后接 Province，首字母大写。",
+              "surfaceForms": [
+                "provincing",
+                "provinces",
+                "provinced",
+                "province"
+              ]
+            },
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp05-e04",
+      "title": null,
+      "sourceZh": "黄山位于安徽省南部。",
+      "image": "/translations/kp05-00.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e04-s1",
+          "zh": "黄山位于安徽省南部。",
+          "reference": "Huangshan is located in southern Anhui Province.",
+          "focus": "be located in + southern + 省份",
+          "note": "与 northern / central 一组，注意截图底部被裁，按可见部分整理。",
+          "wordCards": [
+            {
+              "term": "southern",
+              "pos": "adj.",
+              "meaningInContext": "in or from the south of a place",
+              "zhHint": "南部的",
+              "collocation": "southern Anhui Province / southern Beijing",
+              "note": "与 northern / central 一组方位形容词。",
+              "surfaceForms": [
+                "southerning",
+                "southerned",
+                "southerns",
+                "southern"
+              ]
+            },
+            {
+              "term": "province",
+              "pos": "n.",
+              "meaningInContext": "a large administrative division of a country",
+              "zhHint": "省",
+              "collocation": "Zhejiang Province / Shandong Province",
+              "note": "省份名后接 Province，首字母大写。",
+              "surfaceForms": [
+                "provincing",
+                "provinces",
+                "provinced",
+                "province"
+              ]
+            },
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp05-e05",
+      "title": null,
+      "sourceZh": "中央电视台总部大楼坐落在北京商务中心区。",
+      "image": "/translations/kp05-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e05-s1",
+          "zh": "中央电视台总部大楼坐落在北京商务中心区。",
+          "reference": "The CCTV Headquarters is located in Beijing's central business district.",
+          "focus": "be located in + 商务中心区",
+          "note": " Headquarters 形式带 s，但指一个机构，谓语用 is；CBD 全称为 central business district。",
+          "wordCards": [
+            {
+              "term": "headquarters",
+              "pos": "n.",
+              "meaningInContext": "the main office of an organisation",
+              "zhHint": "总部",
+              "collocation": "the CCTV Headquarters",
+              "note": "形式带 s 但可接单数谓语 is。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "headquartersing",
+                "headquartersed",
+                "headquarterses",
+                "headquarters"
+              ]
+            },
+            {
+              "term": "central",
+              "pos": "adj.",
+              "meaningInContext": "in the middle of something",
+              "zhHint": "中部的；中心的",
+              "collocation": "central Shandong / central business district",
+              "note": "商务中心区 central business district (CBD)。",
+              "surfaceForms": [
+                "centraling",
+                "centraled",
+                "centrals",
+                "central"
+              ]
+            },
+            {
+              "term": "business",
+              "pos": "n.",
+              "meaningInContext": "work related to trade or commerce",
+              "zhHint": "商务；商业",
+              "collocation": "central business district / business model",
+              "note": "CBD 固定译法。",
+              "surfaceForms": [
+                "businessing",
+                "businesses",
+                "businessed",
+                "business"
+              ]
+            },
+            {
+              "term": "district",
+              "pos": "n.",
+              "meaningInContext": "a particular area of a town or city",
+              "zhHint": "区；区域",
+              "collocation": "the central business district",
+              "note": "比 region 小一级。",
+              "surfaceForms": [
+                "districting",
+                "districted",
+                "districts",
+                "district"
+              ]
+            },
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp05-e06",
+      "title": null,
+      "sourceZh": "北京大兴国际机场位于北京市南部，距市中心约 46 公里。",
+      "image": "/translations/kp05-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp05-e06-s1",
+          "zh": "北京大兴国际机场位于北京市南部，距市中心约 46 公里。",
+          "reference": "Beijing Daxing International Airport is located in southern Beijing, about 46 kilometers from the city center.",
+          "focus": "be located in + about ... km from the city center",
+          "note": "与乌镇句同构，可替换数字与地点反复练。",
+          "wordCards": [
+            {
+              "term": "international",
+              "pos": "adj.",
+              "meaningInContext": "involving two or more countries",
+              "zhHint": "国际的",
+              "collocation": "international influence / international shipping",
+              "note": "修饰名词用形容词。",
+              "surfaceForms": [
+                "internationaling",
+                "internationaled",
+                "internationals",
+                "international"
+              ]
+            },
+            {
+              "term": "airport",
+              "pos": "n.",
+              "meaningInContext": "a place where aircraft take off and land",
+              "zhHint": "机场",
+              "collocation": "Beijing Daxing International Airport",
+              "note": "专有名词逐词大写。",
+              "surfaceForms": [
+                "airporting",
+                "airported",
+                "airports",
+                "airport"
+              ]
+            },
+            {
+              "term": "southern",
+              "pos": "adj.",
+              "meaningInContext": "in or from the south of a place",
+              "zhHint": "南部的",
+              "collocation": "southern Anhui Province / southern Beijing",
+              "note": "与 northern / central 一组方位形容词。",
+              "surfaceForms": [
+                "southerning",
+                "southerned",
+                "southerns",
+                "southern"
+              ]
+            },
+            {
+              "term": "kilometer",
+              "pos": "n.",
+              "meaningInContext": "a unit of length equal to 1,000 metres",
+              "zhHint": "公里",
+              "collocation": "about 80 kilometers from Hangzhou",
+              "note": "「距……」介词用 from。",
+              "surfaceForms": [
+                "kilometering",
+                "kilometered",
+                "kilometers",
+                "kilometer"
+              ]
+            },
+            {
+              "term": "locate",
+              "pos": "v.",
+              "meaningInContext": "to be situated in a particular place",
+              "zhHint": "位于；坐落于",
+              "collocation": "be located in / be located on",
+              "note": "必须用被动 be located，不能漏 be。",
+              "surfaceForms": [
+                "locating",
+                "locates",
+                "located",
+                "locate"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换",
+                  "items": [
+                    {
+                      "term": "lie in",
+                      "pos": "phr.",
+                      "meaningEn": "to be situated in",
+                      "zhHint": "坐落于"
+                    },
+                    {
+                      "term": "be situated in",
+                      "pos": "phr.",
+                      "meaningEn": "to be placed in",
+                      "zhHint": "位于"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

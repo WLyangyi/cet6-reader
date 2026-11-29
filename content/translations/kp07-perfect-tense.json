@@ -1,0 +1,685 @@
+{
+  "id": "kp07-perfect-tense",
+  "category": "时间与起源",
+  "title": "必考点 07｜「近年来 / 长期以来 / 自……以来」+ 完成时态",
+  "pattern": "in recent years / over the past few decades / for ... years / since + 过去时 → have/has done",
+  "image": "/translations/kp07-00.png",
+  "rule": "只要出现「近年来、过去几十年来、几千年来、长期以来、自……以来」，主句基本都用现在完成时 have/has + 过去分词，表示从过去持续到现在。In recent years / In the past few years / Over the past few decades / For thousands of years / For a long time 都配完成时；since 引导的从句用一般过去时，主句用完成时。「一直」用 has served as / have maintained 这类延续性动词。",
+  "pitfalls": [
+    "「……以来」别用一般过去时：has taken，不是 took",
+    "since 从句过去时、主句完成时：Since water began to be diverted in 2014, the project has delivered ...",
+    "主语单数用 has（mobile payment has become），复数用 have（museums have used）",
+    "「游客数量大幅增加」主语是 the number，谓语用单数 has increased"
+  ],
+  "examples": [
+    {
+      "id": "kp07-e01",
+      "title": null,
+      "sourceZh": "近年来，越来越多的博物馆利用数字技术改善参观体验。",
+      "image": "/translations/kp07-01.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e01-s1",
+          "zh": "近年来，越来越多的博物馆利用数字技术改善参观体验。",
+          "reference": "In recent years, more and more museums have used digital technology to improve the visitor experience.",
+          "focus": "In recent years + have used + to improve（目的状语）",
+          "note": "截图右侧被裁，补全 to improve the visitor experience；此处同时用到必考点 02 的 more and more。",
+          "wordCards": [
+            {
+              "term": "digital",
+              "pos": "adj.",
+              "meaningInContext": "using computer technology",
+              "zhHint": "数字的",
+              "collocation": "digital technology / digital payment",
+              "note": "修饰 technology。",
+              "surfaceForms": [
+                "digitaling",
+                "digitaled",
+                "digitals",
+                "digital"
+              ]
+            },
+            {
+              "term": "technology",
+              "pos": "n.",
+              "meaningInContext": "the use of scientific knowledge for practical purposes",
+              "zhHint": "技术",
+              "collocation": "digital technology / information technology",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "technologying",
+                "technologies",
+                "technologyed",
+                "technology"
+              ]
+            },
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            },
+            {
+              "term": "visitor",
+              "pos": "n.",
+              "meaningInContext": "a person who goes to see a place",
+              "zhHint": "参观者；游客",
+              "collocation": "the visitor experience / visitors to museums",
+              "note": "名词作定语用单数 visitor。",
+              "surfaceForms": [
+                "visitoring",
+                "visitored",
+                "visitors",
+                "visitor"
+              ]
+            },
+            {
+              "term": "experience",
+              "pos": "n.",
+              "meaningInContext": "what someone feels or goes through",
+              "zhHint": "体验",
+              "collocation": "the visitor experience / work experience",
+              "note": "作「体验」不可数。",
+              "surfaceForms": [
+                "experiencing",
+                "experienced",
+                "experiences",
+                "experience"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e02",
+      "title": null,
+      "sourceZh": "过去几十年来，中国采取了多种措施保护生态环境。",
+      "image": "/translations/kp07-02.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e02-s1",
+          "zh": "过去几十年来，中国采取了多种措施保护生态环境。",
+          "reference": "Over the past few decades, China has taken various measures to protect the ecological environment.",
+          "focus": "Over the past few decades + has taken",
+          "note": "课件高亮了「采取了」has taken 与 measures，正是完成时考点。",
+          "wordCards": [
+            {
+              "term": "decade",
+              "pos": "n.",
+              "meaningInContext": "a period of ten years",
+              "zhHint": "十年",
+              "collocation": "over the past few decades",
+              "note": "过去几十年 → 复数 decades。",
+              "surfaceForms": [
+                "decading",
+                "decaded",
+                "decades",
+                "decade"
+              ]
+            },
+            {
+              "term": "various",
+              "pos": "adj.",
+              "meaningInContext": "of several different kinds",
+              "zhHint": "多种的",
+              "collocation": "various measures / various reasons",
+              "note": "后接复数名词。",
+              "surfaceForms": [
+                "variousing",
+                "variouses",
+                "varioused",
+                "various"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            },
+            {
+              "term": "protect",
+              "pos": "v.",
+              "meaningInContext": "to keep something safe from harm",
+              "zhHint": "保护",
+              "collocation": "protect the environment",
+              "note": "不定式表目的。",
+              "surfaceForms": [
+                "protecting",
+                "protected",
+                "protects",
+                "protect"
+              ]
+            },
+            {
+              "term": "ecological",
+              "pos": "adj.",
+              "meaningInContext": "relating to the relations between organisms and their environment",
+              "zhHint": "生态的",
+              "collocation": "the ecological environment",
+              "note": "名词 ecology。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "ecologicaling",
+                "ecologicaled",
+                "ecologicals",
+                "ecological"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e03",
+      "title": null,
+      "sourceZh": "几千年来，长江一直是中国重要的交通通道。",
+      "image": "/translations/kp07-02.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e03-s1",
+          "zh": "几千年来，长江一直是中国重要的交通通道。",
+          "reference": "For thousands of years, the Yangtze River has served as an important transportation route in China.",
+          "focus": "For + 时间段 + has served as（延续性动词）",
+          "note": "「一直是」不用 has been being，用 has served as 更自然。",
+          "wordCards": [
+            {
+              "term": "serve",
+              "pos": "v.",
+              "meaningInContext": "to perform a particular function",
+              "zhHint": "充当；用作",
+              "collocation": "serve as / serve a purpose",
+              "note": "「一直是」用 has served as + 现在完成时。",
+              "surfaceForms": [
+                "serving",
+                "served",
+                "serves",
+                "serve"
+              ]
+            },
+            {
+              "term": "transportation",
+              "pos": "n.",
+              "meaningInContext": "the moving of people or goods",
+              "zhHint": "交通；运输",
+              "collocation": "a transportation route / public transportation",
+              "note": "美式常用，英式 transport。",
+              "surfaceForms": [
+                "transportationing",
+                "transportationed",
+                "transportations",
+                "transportation"
+              ]
+            },
+            {
+              "term": "route",
+              "pos": "n.",
+              "meaningInContext": "a way between two places",
+              "zhHint": "通道；路线",
+              "collocation": "an important transportation route",
+              "note": "与 channel 近义。",
+              "surfaceForms": [
+                "routing",
+                "routed",
+                "routes",
+                "route"
+              ]
+            },
+            {
+              "term": "important",
+              "pos": "adj.",
+              "meaningInContext": "having great value or significance",
+              "zhHint": "重要的",
+              "collocation": "an important part of / play an important role in",
+              "note": "课件同义链：crucial / essential / indispensable。",
+              "surfaceForms": [
+                "importanting",
+                "importanted",
+                "importants",
+                "important"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "同义替换（语气递增）",
+                  "items": [
+                    {
+                      "term": "crucial",
+                      "pos": "adj.",
+                      "meaningEn": "extremely important",
+                      "zhHint": "至关重要的"
+                    },
+                    {
+                      "term": "essential",
+                      "pos": "adj.",
+                      "meaningEn": "completely necessary",
+                      "zhHint": "必不可少的"
+                    },
+                    {
+                      "term": "indispensable",
+                      "pos": "adj.",
+                      "meaningEn": "too important to do without",
+                      "zhHint": "不可或缺的"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e04",
+      "title": null,
+      "sourceZh": "数百年来，中国人一直保持着迎接春节的传统。",
+      "image": "/translations/kp07-02.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e04-s1",
+          "zh": "数百年来，中国人一直保持着迎接春节的传统。",
+          "reference": "For hundreds of years, Chinese people have maintained the tradition of welcoming the Spring Festival.",
+          "focus": "For hundreds of years + have maintained + of doing",
+          "note": "截图右侧被裁，补全 the tradition of welcoming the Spring Festival；of 后接动名词。",
+          "wordCards": [
+            {
+              "term": "maintain",
+              "pos": "v.",
+              "meaningInContext": "to keep something going over time",
+              "zhHint": "保持；维持",
+              "collocation": "maintain the tradition / maintain order",
+              "note": "「一直保持着」have maintained。",
+              "surfaceForms": [
+                "maintaining",
+                "maintained",
+                "maintains",
+                "maintain"
+              ]
+            },
+            {
+              "term": "tradition",
+              "pos": "n.",
+              "meaningInContext": "a custom passed down over generations",
+              "zhHint": "传统",
+              "collocation": "the tradition of welcoming the Spring Festival",
+              "note": "of 后接动名词。",
+              "surfaceForms": [
+                "traditioning",
+                "traditioned",
+                "traditions",
+                "tradition"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "traditional",
+                      "pos": "adj.",
+                      "meaningEn": "following old customs",
+                      "zhHint": "传统的"
+                    },
+                    {
+                      "term": "traditionally",
+                      "pos": "adv.",
+                      "meaningEn": "according to tradition",
+                      "zhHint": "传统上"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "welcome",
+              "pos": "v.",
+              "meaningInContext": "to greet or receive gladly",
+              "zhHint": "迎接",
+              "collocation": "welcome the Spring Festival",
+              "note": "介词 of 后用动名词 welcoming。",
+              "surfaceForms": [
+                "welcoming",
+                "welcomed",
+                "welcomes",
+                "welcome"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e05",
+      "title": null,
+      "sourceZh": "自缆车投入使用以来，前往山区的游客数量大幅增加。",
+      "image": "/translations/kp07-02.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e05-s1",
+          "zh": "自缆车投入使用以来，前往山区的游客数量大幅增加。",
+          "reference": "Since the cable car was put into use, the number of tourists visiting the mountainous areas has increased significantly.",
+          "focus": "Since + 过去时从句 → 主句 has increased",
+          "note": "课件只给了中文（截图底部被裁），译文为补全。注意主语是 the number 而不是 tourists，谓语用单数 has。",
+          "wordCards": [
+            {
+              "term": "cable",
+              "pos": "n.",
+              "meaningInContext": "a strong thick rope or wire",
+              "zhHint": "缆索",
+              "collocation": "a cable car",
+              "note": "缆车 cable car。",
+              "surfaceForms": [
+                "cabling",
+                "cables",
+                "cabled",
+                "cable"
+              ]
+            },
+            {
+              "term": "tourist",
+              "pos": "n.",
+              "meaningInContext": "a person travelling for pleasure",
+              "zhHint": "游客",
+              "collocation": "the number of tourists",
+              "note": "注意主语是 the number，谓语用单数 has increased。",
+              "surfaceForms": [
+                "touristing",
+                "touristed",
+                "tourists",
+                "tourist"
+              ]
+            },
+            {
+              "term": "increase",
+              "pos": "v./n.",
+              "meaningInContext": "to become larger in amount",
+              "zhHint": "增加",
+              "collocation": "increase significantly / a sharp increase",
+              "note": "「大幅增加」increase significantly。",
+              "surfaceForms": [
+                "increasing",
+                "increases",
+                "increased",
+                "increase"
+              ]
+            },
+            {
+              "term": "significantly",
+              "pos": "adv.",
+              "meaningInContext": "by a large or noticeable amount",
+              "zhHint": "大幅地；显著地",
+              "collocation": "increase significantly / significantly different",
+              "note": "修饰动词用副词。",
+              "surfaceForms": [
+                "significantlying",
+                "significantlyed",
+                "significantlies",
+                "significantly"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e06",
+      "title": null,
+      "sourceZh": "近几年，移动支付在中国迅速普及。",
+      "image": "/translations/kp07-03.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e06-s1",
+          "zh": "近几年，移动支付在中国迅速普及。",
+          "reference": "In the past few years, mobile payment has become widespread in China.",
+          "focus": "In the past few years + has become",
+          "note": "「迅速普及」用 has become widespread，比 has spread 更贴课件。",
+          "wordCards": [
+            {
+              "term": "mobile",
+              "pos": "adj.",
+              "meaningInContext": "able to move or be moved easily",
+              "zhHint": "移动的",
+              "collocation": "mobile payment / mobile phone",
+              "note": "移动支付 mobile payment。",
+              "surfaceForms": [
+                "mobiling",
+                "mobiled",
+                "mobiles",
+                "mobile"
+              ]
+            },
+            {
+              "term": "payment",
+              "pos": "n.",
+              "meaningInContext": "the act of paying money",
+              "zhHint": "支付",
+              "collocation": "mobile payment / make a payment",
+              "note": "不可数，谓语用 has。",
+              "surfaceForms": [
+                "paymenting",
+                "paymented",
+                "payments",
+                "payment"
+              ]
+            },
+            {
+              "term": "widespread",
+              "pos": "adj.",
+              "meaningInContext": "happening or existing in many places",
+              "zhHint": "普及的；广泛的",
+              "collocation": "become widespread / widespread use",
+              "note": "「迅速普及」has become widespread。",
+              "surfaceForms": [
+                "widespreading",
+                "widespreaded",
+                "widespreads",
+                "widespread"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e07",
+      "title": null,
+      "sourceZh": "长期以来，孩子随父姓是中国社会的一种传统。",
+      "image": "/translations/kp07-03.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e07-s1",
+          "zh": "长期以来，孩子随父姓是中国社会的一种传统。",
+          "reference": "For a long time, it has been a tradition in Chinese society for children to take their father's surname.",
+          "focus": "For a long time + it has been ... for sb to do",
+          "note": "用形式主语 it，真正主语是后面的不定式复合结构；「随父姓」take their father’s surname。",
+          "wordCards": [
+            {
+              "term": "tradition",
+              "pos": "n.",
+              "meaningInContext": "a custom passed down over generations",
+              "zhHint": "传统",
+              "collocation": "the tradition of welcoming the Spring Festival",
+              "note": "of 后接动名词。",
+              "surfaceForms": [
+                "traditioning",
+                "traditioned",
+                "traditions",
+                "tradition"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "traditional",
+                      "pos": "adj.",
+                      "meaningEn": "following old customs",
+                      "zhHint": "传统的"
+                    },
+                    {
+                      "term": "traditionally",
+                      "pos": "adv.",
+                      "meaningEn": "according to tradition",
+                      "zhHint": "传统上"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "society",
+              "pos": "n.",
+              "meaningInContext": "people living together in a community",
+              "zhHint": "社会",
+              "collocation": "Chinese society / modern society",
+              "note": "in Chinese society。",
+              "surfaceForms": [
+                "societying",
+                "societies",
+                "societyed",
+                "society"
+              ]
+            },
+            {
+              "term": "surname",
+              "pos": "n.",
+              "meaningInContext": "a family name",
+              "zhHint": "姓",
+              "collocation": "take their father's surname",
+              "note": "「随父姓」take the father’s surname。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "surnaming",
+                "surnamed",
+                "surnames",
+                "surname"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp07-e08",
+      "title": null,
+      "sourceZh": "自 2014 年通水以来，南水北调工程已向北方输送了大量水资源。",
+      "image": "/translations/kp07-03.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp07-e08-s1",
+          "zh": "自 2014 年通水以来，南水北调工程已向北方输送了大量水资源。",
+          "reference": "Since water began to be diverted in 2014, the South-to-North Water Diversion Project has delivered a large amount of water to northern China.",
+          "focus": "Since + 过去时被动从句 → 主句 has delivered",
+          "note": "截图右侧被裁，补全 the South-to-North Water Diversion Project has delivered ...；since 从句用 began，主句用 has delivered。",
+          "wordCards": [
+            {
+              "term": "divert",
+              "pos": "v.",
+              "meaningInContext": "to change the direction or use of something",
+              "zhHint": "调水；改道",
+              "collocation": "water began to be diverted",
+              "note": "「通水」用被动 be diverted。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "diverting",
+                "diverted",
+                "diverts",
+                "divert"
+              ]
+            },
+            {
+              "term": "deliver",
+              "pos": "v.",
+              "meaningInContext": "to bring or supply something to a place",
+              "zhHint": "输送；递送",
+              "collocation": "deliver water / deliver a speech",
+              "note": "南水北调「输送」用 deliver。",
+              "surfaceForms": [
+                "delivering",
+                "delivered",
+                "delivers",
+                "deliver"
+              ]
+            },
+            {
+              "term": "amount",
+              "pos": "n.",
+              "meaningInContext": "a quantity of something",
+              "zhHint": "数量",
+              "collocation": "a large amount of water",
+              "note": "修饰不可数名词 water。",
+              "surfaceForms": [
+                "amounting",
+                "amounted",
+                "amounts",
+                "amount"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

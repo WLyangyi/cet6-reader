@@ -1,0 +1,1901 @@
+{
+  "schemaVersion": 1,
+  "id": "passion-principle",
+  "title": "The Cost of Following Your Passion",
+  "titleZh": "追随热情的代价",
+  "source": "2025 年 6 月 CET-6 第一套 · Questions 51–55",
+  "difficulty": "CET-6",
+  "wordCount": 450,
+  "tags": ["career", "passion", "social inequality"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "After earning a bachelor's degree, I was determined to do what I love.",
+          "translation": "获得学士学位后，我决心去做自己热爱的事。"
+        },
+        {
+          "id": "s2",
+          "text": "I headed straight to graduate school to investigate the social problems that fascinated me.",
+          "translation": "我径直进入研究生院，研究那些让我着迷的社会问题。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "text": "For almost a decade, I told everyone I encountered that they should do the same.",
+          "translation": "将近十年里，我告诉每一个遇到的人，他们也应当这样做。"
+        },
+        {
+          "id": "s4",
+          "text": "\"Follow your passion,\" I counseled.",
+          "translation": "“追随你的热情，”我劝告道。"
+        },
+        {
+          "id": "s5",
+          "text": "\"You can figure out the employment stuff later.\"",
+          "translation": "“就业那些事，你以后可以再想办法。”"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "text": "It wasn't until I began to research this widely accepted career advice that I understood how problematic it really was.",
+          "translation": "直到我开始研究这条被广泛接受的职业建议，我才明白它实际上有多么成问题。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "text": "As a sociologist, I interviewed college students and professional workers to learn what it really meant to pursue their dreams, which I will refer to here as the passion principle.",
+          "translation": "作为一名社会学家，我采访了大学生和职业人士，想弄清楚“追求梦想”到底意味着什么——在本书中我把它称为“热情原则”。"
+        },
+        {
+          "id": "s8",
+          "text": "I was stunned by what I found out about this principle in the research for my new book.",
+          "translation": "在为我的新书做研究的过程中，这个原则所暴露出的东西让我震惊。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "text": "Surveys show the American public has long held the passion principle in high regard as a career decision-making priority.",
+          "translation": "调查显示，美国公众长期以来高度重视“热情原则”，把它当作职业决策的优先事项。"
+        },
+        {
+          "id": "s10",
+          "text": "And its popularity is even stronger among those facing job instability.",
+          "translation": "而在那些面临工作不稳定的人当中，它的受欢迎程度甚至更高。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s11",
+          "text": "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.",
+          "translation": "“热情原则”的拥护者觉得它很有说服力，因为他们相信，追随自己的热情既能为劳动者提供努力工作所需的动力，也能为他们提供一个获得满足感的地方。"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "sentences": [
+        {
+          "id": "s12",
+          "text": "Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork.",
+          "translation": "然而，我发现追随自己的热情并不一定会带来满足感，反而是导致过度工作持续存在的最强大的文化力量之一。"
+        },
+        {
+          "id": "s13",
+          "text": "I also found that promoting the pursuit of one's passion helps perpetuate social inequalities due to the fact that not everyone has the same economic resources to allow them to pursue their passion with ease.",
+          "translation": "我还发现，提倡追求热情会助长社会不平等，因为并非每个人都拥有同等的经济资源，能让他们轻松地追求自己的热情。"
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "sentences": [
+        {
+          "id": "s14",
+          "text": "While the passion principle is broadly popular, not everyone has the necessary resources to turn their passion into a stable, good-paying job.",
+          "translation": "尽管“热情原则”广受欢迎，但并不是每个人都有必要的资源，能把热情转化为一份稳定、高薪的工作。"
+        },
+        {
+          "id": "s15",
+          "text": "Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime.",
+          "translation": "来自富裕家庭的热衷者更有能力等待一份自己热爱的工作出现，同时不必担心学生贷款。"
+        },
+        {
+          "id": "s16",
+          "text": "They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent.",
+          "translation": "他们也更有条件在父母替他们付房租的情况下接受无薪实习，从而获得入行机会。"
+        },
+        {
+          "id": "s17",
+          "text": "And they often have access to parents' social networks to help them find jobs.",
+          "translation": "而且他们往往可以利用父母的社交网络来帮助自己找到工作。"
+        },
+        {
+          "id": "s18",
+          "text": "Surveys revealed that working-class and first-generation college graduates, regardless of their career field, are more likely than their wealthier peers to end up in low-paying unskilled jobs when they pursue their passion.",
+          "translation": "调查显示，工人阶级和第一代大学生的毕业生，无论从事什么职业领域，在追求自己的热情时，比富裕的同龄人更可能最终从事低薪、无需技能的工作。"
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "sentences": [
+        {
+          "id": "s19",
+          "text": "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socio-economic inequalities among career aspirants.",
+          "translation": "那些向所有人推广“追随你的热情”道路、却没有创造公平竞争环境的大学、职场和职业顾问，实际上在助长求职者之间的社会经济不平等。"
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "sentences": [
+        {
+          "id": "s20",
+          "text": "It's not just well-off passion-seekers who benefit from the passion principle.",
+          "translation": "从“热情原则”中受益的不只是富裕的热衷者。"
+        },
+        {
+          "id": "s21",
+          "text": "Employers of passionate workers do, too.",
+          "translation": "雇用热情员工的雇主也同样受益。"
+        },
+        {
+          "id": "s22",
+          "text": "Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay.",
+          "translation": "潜在雇主对热情求职者表现出更大的兴趣，部分原因是他们相信这些求职者会在工作中努力工作，却不期待加薪。"
+        },
+        {
+          "id": "s23",
+          "text": "They even sacrifice a good salary, job stability and leisure time to work in a job they love.",
+          "translation": "这些员工甚至愿意牺牲高薪、工作稳定性和休闲时间，去做一份自己热爱的工作。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s1",
+      "kind": "grammar",
+      "title": "be determined to do + head straight to",
+      "body": "be determined to do sth 表示“决心做某事”，determined 是形容词化的过去分词，不是被动语态。head straight to 是“径直前往”，straight 作副词。作者用 I was determined... I headed... 两句建立自己的行动线：先有信念，再有行动。",
+      "example": "After graduation, she was determined to start her own business and headed straight to a small city."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s4",
+      "kind": "writing",
+      "title": "counsel 的用法与直接引语",
+      "body": "counsel 作动词表示“劝告、建议”，比 advise 正式，常见 counsel sb to do sth；这里 I counseled 后直接跟引语。Follow your passion 是祈使句，作直接引语，不是句子主干。写作中引用建议时可以用这种“引语 + I counseled”的结构。",
+      "example": "\"Save first, spend later,\" she counseled."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s6",
+      "kind": "exam-tip",
+      "title": "It wasn't until... that... 强调句",
+      "body": "It wasn't until I began to research... that I understood... 是 not until 的强调结构，意思是“直到……我才……”。主句用 understood，不能再用否定。阅读题常把“开始研究之后才明白”改写成“研究让他改变了看法”。",
+      "example": "It wasn't until I read the report that I realized how serious the problem was."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s7",
+      "kind": "grammar",
+      "title": "refer to A as B + 非限制性定语从句",
+      "body": "which I will refer to here as the passion principle 是非限制性定语从句，which 指代前面的 to pursue their dreams 这一概念。refer to A as B = 把 A 称为 B。注意 refer to 还可表示“指的是、参考”。",
+      "example": "They pursue what they love, which I will refer to here as the passion principle."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s8",
+      "kind": "grammar",
+      "title": "be stunned by + what 从句",
+      "body": "be stunned by 表示“被……震惊”，stunned 是过去分词作表语。by 后接 what I found out... 这一名词性从句，what 在从句中作 found out 的宾语。这里埋下全文转折：研究结果与作者原先的信念相反。",
+      "example": "I was stunned by what the survey revealed about young workers."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s9",
+      "kind": "exam-tip",
+      "title": "hold sb/sth in high regard + as a priority",
+      "body": "hold the passion principle in high regard 是固定搭配，表示“高度重视”。as a career decision-making priority 作状语，说明它被当作职业决策的优先事项。regard 在这里是名词“重视、尊重”，不是动词“注视”。",
+      "example": "The company holds customer feedback in high regard as a guide for product design."
+    },
+    {
+      "id": "n7",
+      "sentenceId": "s11",
+      "kind": "writing",
+      "title": "provide sb with both A and B",
+      "body": "provide workers with both the motivation... and a place... 是 provide sb with sth 的变体，both... and... 连接两个并列宾语。a place to find fulfillment 中不定式作后置定语，意为“获得满足感的地方”。",
+      "example": "The program provides students with both practical skills and a place to test their ideas."
+    },
+    {
+      "id": "n8",
+      "sentenceId": "s12",
+      "kind": "cohesion",
+      "title": "not necessarily... but... 与 due to the fact that",
+      "body": "not necessarily 表示“不一定”，语气留有余地；but 引出作者真正的判断：热情原则是延续过度工作的文化力量。s13 的 due to the fact that 后接同位语从句，解释社会不平等的原因；写作中可替换为 because。",
+      "example": "Success does not necessarily bring happiness, but it can create new pressures."
+    },
+    {
+      "id": "n9",
+      "sentenceId": "s16",
+      "kind": "exam-tip",
+      "title": "be better situated to do + get one's foot in the door",
+      "body": "be better situated to do sth 表示“更有条件做某事”，situated 不是“位于”，而是“处于某种境况”。get one's foot in the door 是习语“迈出第一步、获得入行机会”。这两处都是阅读题同义改写的常见来源。",
+      "example": "Graduates from wealthier families are better situated to take unpaid internships."
+    },
+    {
+      "id": "n10",
+      "sentenceId": "s19",
+      "kind": "writing",
+      "title": "without leveling the playing field + help perpetuate",
+      "body": "without leveling the playing field 是介词短语作状语，level the playing field 意为“创造公平竞争环境”。help perpetuate 表示“助长、使……持续”，perpetuate 后直接接宾语，不用被动。",
+      "example": "Promoting the same advice to everyone, without leveling the playing field, helps perpetuate inequality."
+    },
+    {
+      "id": "n11",
+      "sentenceId": "s22",
+      "kind": "cohesion",
+      "title": "in part because + without expecting",
+      "body": "in part because 表示“部分原因是”，避免把原因说绝对。without expecting an increase in pay 是介词短语，说明雇主为什么偏爱热情员工。s23 的 They 指前面的 passionate applicants/workers，不是 employers；sacrifice 的宾语是 salary、stability 和 leisure time。",
+      "example": "Employers value enthusiastic applicants in part because they expect them to work hard without asking for more pay."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "encounter",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪnˈkaʊntə(r)/",
+      "surfaceForms": ["encountered", "encounter", "encounters", "encountering"],
+      "meaningInContext": "to meet someone or experience something, especially unexpectedly",
+      "zhHint": "遇到；遭遇",
+      "collocation": "encounter a problem / encounter difficulties",
+      "example": "For almost a decade, I told everyone I encountered that they should do the same.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "encounter 既可指“偶然遇到某人”，也可指“遭遇问题/困难”。这里 I told everyone I encountered = 我遇到的每个人。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "encounter",
+              "pos": "n.",
+              "meaningEn": "a meeting, especially one that is unexpected",
+              "zhHint": "相遇；遭遇"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "come across",
+              "pos": "phr.",
+              "meaningEn": "to meet or find someone or something by chance",
+              "zhHint": "偶然遇到"
+            },
+            {
+              "term": "run into",
+              "pos": "phr.",
+              "meaningEn": "to meet someone unexpectedly",
+              "zhHint": "碰巧遇到"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "encounter resistance",
+              "meaningEn": "to meet opposition",
+              "zhHint": "遭遇阻力"
+            },
+            {
+              "term": "encounter difficulties",
+              "meaningEn": "to experience problems",
+              "zhHint": "遇到困难"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "counsel",
+      "type": "word",
+      "pos": "v./n.",
+      "ipa": "/ˈkaʊnsl/",
+      "surfaceForms": ["counseled", "counsel", "counsels", "counseling"],
+      "meaningInContext": "to give someone advice, especially in a formal or professional way",
+      "zhHint": "劝告；建议",
+      "collocation": "counsel sb to do sth / career counseling",
+      "example": "\"Follow your passion,\" I counseled.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "counsel 比 advise 正式，常见于心理咨询、职业指导。名词 counsel 不可数，表示“建议”；council 是“委员会”，拼写只差一个字母。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "counselor",
+              "pos": "n.",
+              "meaningEn": "a person trained to give advice on personal or career matters",
+              "zhHint": "顾问；辅导员"
+            },
+            {
+              "term": "counseling",
+              "pos": "n.",
+              "meaningEn": "professional advice and help",
+              "zhHint": "咨询；辅导"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "易混词",
+          "items": [
+            {
+              "term": "council",
+              "pos": "n.",
+              "meaningEn": "a group of people who make decisions or govern an area",
+              "zhHint": "委员会；议会",
+              "note": "council 是机构，counsel 是建议/劝告。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "problematic",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌprɒbləˈmætɪk/",
+      "surfaceForms": ["problematic"],
+      "meaningInContext": "causing problems or difficult to deal with",
+      "zhHint": "有问题的；棘手的",
+      "collocation": "a problematic assumption / highly problematic",
+      "example": "It wasn't until I began to research this widely accepted career advice that I understood how problematic it really was.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "problematic 不是简单的“有问题的”，常表示“存在严重缺陷、值得质疑”。作者用它定下全文批判基调。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "problem",
+              "pos": "n.",
+              "meaningEn": "a situation that causes difficulty",
+              "zhHint": "问题"
+            },
+            {
+              "term": "problematically",
+              "pos": "adv.",
+              "meaningEn": "in a way that causes problems",
+              "zhHint": "成问题地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "questionable",
+              "pos": "adj.",
+              "meaningEn": "not likely to be true or acceptable",
+              "zhHint": "可疑的；值得质疑的"
+            },
+            {
+              "term": "contentious",
+              "pos": "adj.",
+              "meaningEn": "causing disagreement",
+              "zhHint": "有争议的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "pursue",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/pəˈsjuː/",
+      "surfaceForms": ["pursue", "pursuing", "pursued", "pursues"],
+      "meaningInContext": "to try to achieve something over a period of time",
+      "zhHint": "追求；从事",
+      "collocation": "pursue a dream / pursue a career",
+      "example": "As a sociologist, I interviewed college students and professional workers to learn what it really meant to pursue their dreams, which I will refer to here as the passion principle.",
+      "sentenceId": "s7",
+      "isCore": true,
+      "note": "pursue 既可以是“追求梦想/目标”，也可以是“从事某职业”。名词 pursuit 在文中出现：the pursuit of one's passion。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "pursuit",
+              "pos": "n.",
+              "meaningEn": "the act of trying to achieve something",
+              "zhHint": "追求；消遣"
+            },
+            {
+              "term": "pursuer",
+              "pos": "n.",
+              "meaningEn": "a person who is trying to achieve something",
+              "zhHint": "追求者"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "pursue one's passion",
+              "meaningEn": "to follow what one loves",
+              "zhHint": "追求自己的热情"
+            },
+            {
+              "term": "pursue a career",
+              "meaningEn": "to work in a particular profession",
+              "zhHint": "从事某职业"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "stun",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/stʌn/",
+      "surfaceForms": ["stunned", "stun", "stuns", "stunning"],
+      "meaningInContext": "to surprise or shock someone very much",
+      "zhHint": "使震惊；使目瞪口呆",
+      "collocation": "be stunned by / a stunning result",
+      "example": "I was stunned by what I found out about this principle in the research for my new book.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "be stunned by = 被……震惊。stunning 还可表示“极其漂亮的、令人惊叹的”，阅读中要根据语境区分“震惊”和“惊艳”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "stunning",
+              "pos": "adj.",
+              "meaningEn": "extremely surprising or beautiful",
+              "zhHint": "惊人的；极美的"
+            },
+            {
+              "term": "stunningly",
+              "pos": "adv.",
+              "meaningEn": "in an extremely surprising way",
+              "zhHint": "惊人地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "astonish",
+              "pos": "v.",
+              "meaningEn": "to surprise someone very much",
+              "zhHint": "使惊讶"
+            },
+            {
+              "term": "shock",
+              "pos": "v.",
+              "meaningEn": "to make someone feel very surprised and upset",
+              "zhHint": "使震惊"
+            },
+            {
+              "term": "amaze",
+              "pos": "v.",
+              "meaningEn": "to fill someone with great surprise",
+              "zhHint": "使惊奇"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "high regard",
+      "type": "phrase",
+      "ipa": "",
+      "surfaceForms": ["high regard"],
+      "meaningInContext": "a feeling of great respect or approval",
+      "zhHint": "高度重视；高度评价",
+      "collocation": "hold sb/sth in high regard",
+      "example": "Surveys show the American public has long held the passion principle in high regard as a career decision-making priority.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "hold the passion principle in high regard = 高度重视“热情原则”。regard 在这里是名词“尊重、重视”，不是动词“注视”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "regard",
+              "pos": "v./n.",
+              "meaningEn": "to think of someone or something in a particular way; respect",
+              "zhHint": "看待；尊重"
+            },
+            {
+              "term": "regardless",
+              "pos": "adv.",
+              "meaningEn": "without being affected by something",
+              "zhHint": "不管；无论",
+              "note": "regardless 与 regard 同源，但意思已经固定为“不管”。"
+            },
+            {
+              "term": "regarding",
+              "pos": "prep.",
+              "meaningEn": "about or relating to something",
+              "zhHint": "关于"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "hold sb in high regard",
+              "meaningEn": "to respect someone greatly",
+              "zhHint": "高度尊重某人"
+            },
+            {
+              "term": "have a high regard for",
+              "meaningEn": "to respect or value something greatly",
+              "zhHint": "对……评价很高"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "instability",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌɪnstəˈbɪləti/",
+      "surfaceForms": ["instability"],
+      "meaningInContext": "a situation in which something is likely to change or fail",
+      "zhHint": "不稳定；动荡",
+      "collocation": "job instability / economic instability",
+      "example": "And its popularity is even stronger among those facing job instability.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "instability 是 stable 的反义词，前缀 in- 表示否定。job instability 指工作不稳定、可能失业或频繁变动。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "stable",
+              "pos": "adj.",
+              "meaningEn": "not likely to change or fail",
+              "zhHint": "稳定的"
+            },
+            {
+              "term": "stabilize",
+              "pos": "v.",
+              "meaningEn": "to make something stable",
+              "zhHint": "使稳定"
+            },
+            {
+              "term": "unstable",
+              "pos": "adj.",
+              "meaningEn": "likely to change or fail",
+              "zhHint": "不稳定的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "job instability",
+              "meaningEn": "a situation in which jobs are not secure",
+              "zhHint": "工作不稳定"
+            },
+            {
+              "term": "political instability",
+              "meaningEn": "a situation in which a government may change or fail",
+              "zhHint": "政治动荡"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "advocate",
+      "type": "word",
+      "pos": "n./v.",
+      "ipa": "/ˈædvəkət/ (n.) /ˈædvəkeɪt/ (v.)",
+      "surfaceForms": ["Advocates", "advocate", "advocates", "advocating"],
+      "meaningInContext": "a person who publicly supports an idea or policy; to publicly support",
+      "zhHint": "拥护者；提倡",
+      "collocation": "an advocate of / advocate for",
+      "example": "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "作名词重音在第一音节，作动词重音在第二音节。advocate of... = ……的拥护者；advocate doing sth = 提倡做某事。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "advocacy",
+              "pos": "n.",
+              "meaningEn": "public support for an idea or policy",
+              "zhHint": "倡导；拥护"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "supporter",
+              "pos": "n.",
+              "meaningEn": "a person who supports an idea or group",
+              "zhHint": "支持者"
+            },
+            {
+              "term": "proponent",
+              "pos": "n.",
+              "meaningEn": "a person who argues in favor of something",
+              "zhHint": "倡导者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "compelling",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/kəmˈpelɪŋ/",
+      "surfaceForms": ["compelling"],
+      "meaningInContext": "very convincing or interesting, so that you believe or pay attention",
+      "zhHint": "令人信服的；引人入胜的",
+      "collocation": "a compelling argument / compelling evidence",
+      "example": "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "compelling 有两个常见义：证据/论点“令人信服”，故事/画面“引人入胜”。文中指“热情原则”对拥护者很有说服力。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "compel",
+              "pos": "v.",
+              "meaningEn": "to force someone to do something",
+              "zhHint": "迫使"
+            },
+            {
+              "term": "compellingly",
+              "pos": "adv.",
+              "meaningEn": "in a way that is very convincing",
+              "zhHint": "令人信服地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "convincing",
+              "pos": "adj.",
+              "meaningEn": "able to make you believe something",
+              "zhHint": "有说服力的"
+            },
+            {
+              "term": "persuasive",
+              "pos": "adj.",
+              "meaningEn": "good at making people agree with you",
+              "zhHint": "有说服力的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "fulfillment",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/fʊlˈfɪlmənt/",
+      "surfaceForms": ["fulfillment"],
+      "meaningInContext": "a feeling of happiness and satisfaction because you are doing something meaningful",
+      "zhHint": "满足感；成就感",
+      "collocation": "a sense of fulfillment / find fulfillment in",
+      "example": "Advocates of the passion principle found it compelling because they believed that following one's passion can provide workers with both the motivation necessary to work hard and a place to find fulfillment.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "fulfillment 强调“自我实现、满足感”，不是“完成的任务”。动词 fulfill 既表示“实现（梦想）”，也表示“履行（承诺）”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "fulfill",
+              "pos": "v.",
+              "meaningEn": "to achieve a dream or keep a promise",
+              "zhHint": "实现；履行"
+            },
+            {
+              "term": "fulfilling",
+              "pos": "adj.",
+              "meaningEn": "making you feel happy and satisfied",
+              "zhHint": "令人满足的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "satisfaction",
+              "pos": "n.",
+              "meaningEn": "a feeling of pleasure because you have achieved something",
+              "zhHint": "满足；满意"
+            },
+            {
+              "term": "achievement",
+              "pos": "n.",
+              "meaningEn": "something important done successfully",
+              "zhHint": "成就"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "perpetuate",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/pəˈpetʃueɪt/",
+      "surfaceForms": ["perpetuating", "perpetuate", "perpetuates", "perpetuated"],
+      "meaningInContext": "to make something continue for a long time, especially something bad",
+      "zhHint": "使持续；助长",
+      "collocation": "perpetuate inequality / perpetuate a myth",
+      "example": "Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "perpetuate 带有贬义，常指让不好的现象“延续下去”。文中两次出现：perpetuating overwork、perpetuate social inequalities。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "perpetuation",
+              "pos": "n.",
+              "meaningEn": "the act of making something continue",
+              "zhHint": "延续；持续"
+            },
+            {
+              "term": "perpetual",
+              "pos": "adj.",
+              "meaningEn": "continuing for a very long time",
+              "zhHint": "永久的；持续的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "maintain",
+              "pos": "v.",
+              "meaningEn": "to make something continue",
+              "zhHint": "维持"
+            },
+            {
+              "term": "prolong",
+              "pos": "v.",
+              "meaningEn": "to make something last longer",
+              "zhHint": "延长"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "perpetuate a stereotype",
+              "meaningEn": "to make a fixed idea about a group continue",
+              "zhHint": "延续刻板印象"
+            },
+            {
+              "term": "perpetuate inequality",
+              "meaningEn": "to make inequality continue",
+              "zhHint": "使不平等持续"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "overwork",
+      "type": "word",
+      "pos": "n./v.",
+      "ipa": "/ˌəʊvəˈwɜːk/",
+      "surfaceForms": ["overwork"],
+      "meaningInContext": "the state of working too much or too hard",
+      "zhHint": "过度工作；劳累过度",
+      "collocation": "a culture of overwork / be overworked",
+      "example": "Yet, what I found is that following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "overwork 是“过度工作”，不是“加班”本身；overtime 才是“加班”。文中指一种推崇拼命工作的文化力量。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "overworked",
+              "pos": "adj.",
+              "meaningEn": "working too much and feeling tired",
+              "zhHint": "过度劳累的"
+            },
+            {
+              "term": "workaholic",
+              "pos": "n.",
+              "meaningEn": "a person who works too much",
+              "zhHint": "工作狂"
+            }
+          ]
+        },
+        {
+          "kind": "contrast",
+          "title": "易混辨析",
+          "items": [
+            {
+              "term": "overtime",
+              "pos": "n./adv.",
+              "meaningEn": "extra hours worked beyond normal working time",
+              "zhHint": "加班；超时",
+              "note": "overtime 强调“额外时长”，overwork 强调“过度劳累”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "internship",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈɪntɜːnʃɪp/",
+      "surfaceForms": ["internships", "internship"],
+      "meaningInContext": "a period of work experience for a student or recent graduate",
+      "zhHint": "实习；实习期",
+      "collocation": "an unpaid internship / do an internship",
+      "example": "They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "internship 是可数名词，do/take an internship 表示“做实习”。unpaid internship 无薪实习，是文中阶层差异的关键例子。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "intern",
+              "pos": "n./v.",
+              "meaningEn": "a student or graduate doing work experience",
+              "zhHint": "实习生；实习"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "placement",
+              "pos": "n.",
+              "meaningEn": "a period of work experience arranged as part of a course",
+              "zhHint": "实习岗位"
+            },
+            {
+              "term": "work experience",
+              "pos": "phr.",
+              "meaningEn": "time spent working to learn about a job",
+              "zhHint": "工作经验"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "get one's foot in the door",
+      "type": "phrase",
+      "ipa": "",
+      "surfaceForms": ["get their foot in the door", "get your foot in the door", "get a foot in the door", "foot in the door"],
+      "meaningInContext": "to get a first opportunity in an organization or industry, hoping for more later",
+      "zhHint": "迈出第一步；获得入行机会",
+      "collocation": "get a foot in the door",
+      "example": "They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "习语，字面是“把脚伸进门”，实际指先进入某个行业或公司，哪怕起点低，为以后发展铺路。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义表达",
+          "items": [
+            {
+              "term": "break into",
+              "pos": "phr.",
+              "meaningEn": "to enter a profession or industry for the first time",
+              "zhHint": "打入；进入（行业）"
+            },
+            {
+              "term": "get started",
+              "pos": "phr.",
+              "meaningEn": "to begin doing something",
+              "zhHint": "起步"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "get one's foot in the door of the industry",
+              "meaningEn": "to get a first chance in an industry",
+              "zhHint": "获得进入该行业的机会"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "level the playing field",
+      "type": "phrase",
+      "ipa": "",
+      "surfaceForms": ["leveling the playing field", "level the playing field", "level playing field"],
+      "meaningInContext": "to create fair conditions for everyone competing",
+      "zhHint": "创造公平竞争环境",
+      "collocation": "level the playing field for",
+      "example": "Colleges, workplaces and career counselors who promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socio-economic inequalities among career aspirants.",
+      "sentenceId": "s19",
+      "isCore": true,
+      "note": "level 在这里是动词“使平坦”。playing field 原指运动场，比喻竞争环境。文中指政策没有让不同家庭背景的人站在同一起跑线。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义表达",
+          "items": [
+            {
+              "term": "ensure fair competition",
+              "pos": "phr.",
+              "meaningEn": "to make sure everyone competes fairly",
+              "zhHint": "确保公平竞争"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "level the playing field for disadvantaged students",
+              "meaningEn": "to create fair conditions for students from poorer backgrounds",
+              "zhHint": "为弱势学生创造公平条件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v16",
+      "term": "well-off",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌwel ˈɒf/",
+      "surfaceForms": ["well-off"],
+      "meaningInContext": "rich or having enough money to live comfortably",
+      "zhHint": "富裕的；宽裕的",
+      "collocation": "a well-off family / better-off",
+      "example": "It's not just well-off passion-seekers who benefit from the passion principle.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "well-off 是“富裕的、家境好的”，比较级 better-off。文中与 working-class、first-generation 形成对照。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "wealthy",
+              "pos": "adj.",
+              "meaningEn": "having a lot of money",
+              "zhHint": "富有的"
+            },
+            {
+              "term": "affluent",
+              "pos": "adj.",
+              "meaningEn": "having plenty of money",
+              "zhHint": "富裕的"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "working-class",
+              "pos": "adj.",
+              "meaningEn": "relating to people who do manual or low-paid work",
+              "zhHint": "工人阶级的"
+            },
+            {
+              "term": "deprived",
+              "pos": "adj.",
+              "meaningEn": "not having the things needed for a comfortable life",
+              "zhHint": "贫困的；被剥夺的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v17",
+      "term": "sacrifice",
+      "type": "word",
+      "pos": "v./n.",
+      "ipa": "/ˈsækrɪfaɪs/",
+      "surfaceForms": ["sacrifice", "sacrifices", "sacrificed", "sacrificing"],
+      "meaningInContext": "to give up something important for a particular purpose",
+      "zhHint": "牺牲；舍弃",
+      "collocation": "sacrifice sth for sth / make sacrifices",
+      "example": "They even sacrifice a good salary, job stability and leisure time to work in a job they love.",
+      "sentenceId": "s23",
+      "isCore": true,
+      "note": "sacrifice A for B = 为了 B 放弃 A。文中指热情员工为了做热爱的工作，牺牲高薪、稳定和休闲时间。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "sacrificial",
+              "pos": "adj.",
+              "meaningEn": "relating to giving something up",
+              "zhHint": "牺牲的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "give up",
+              "pos": "phr.",
+              "meaningEn": "to stop having or doing something",
+              "zhHint": "放弃"
+            },
+            {
+              "term": "forgo",
+              "pos": "v.",
+              "meaningEn": "to decide not to have something",
+              "zhHint": "舍弃"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "make sacrifices",
+              "meaningEn": "to accept giving up something important",
+              "zhHint": "作出牺牲"
+            },
+            {
+              "term": "personal sacrifice",
+              "meaningEn": "giving up something for personal reasons or for others",
+              "zhHint": "个人牺牲"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v18",
+      "term": "stuff",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/stʌf/",
+      "surfaceForms": ["stuff"],
+      "meaningInContext": "things in general, especially when you do not need to name them exactly",
+      "zhHint": "东西；事情；材料",
+      "collocation": "the employment stuff / stuff like that",
+      "example": "\"You can figure out the employment stuff later.\"",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "口语化用词，指不具体说明的“东西、事情”。the employment stuff = 就业那些事。正式写作中可换成 things、matters、details。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "stuff",
+              "pos": "v.",
+              "meaningEn": "to fill something tightly with something else",
+              "zhHint": "填塞；塞满"
+            },
+            {
+              "term": "stuffing",
+              "pos": "n.",
+              "meaningEn": "material used to fill something",
+              "zhHint": "填料；填充物"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "things",
+              "pos": "n.",
+              "meaningEn": "objects or matters in general",
+              "zhHint": "东西；事情"
+            },
+            {
+              "term": "matters",
+              "pos": "n.",
+              "meaningEn": "subjects or situations being considered",
+              "zhHint": "事情；事项",
+              "note": "正式写作中比 stuff 更合适。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v19",
+      "term": "meantime",
+      "type": "word",
+      "pos": "n./adv.",
+      "ipa": "/ˈmiːntaɪm/",
+      "surfaceForms": ["meantime"],
+      "meaningInContext": "the period of time between two events",
+      "zhHint": "其间；同时",
+      "collocation": "in the meantime",
+      "example": "Passion-seekers from wealthy families are better able to wait until a job they are passionate about comes along without worrying about student loans in the meantime.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "in the meantime = 在此期间、与此同时，必须带 the，不能单独说 in meantime。副词 meanwhile 则可以单独使用。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "meanwhile",
+              "pos": "adv.",
+              "meaningEn": "at the same time or during the period between two events",
+              "zhHint": "同时；在此期间"
+            },
+            {
+              "term": "in the interim",
+              "pos": "phr.",
+              "meaningEn": "during the time between two events",
+              "zhHint": "在此期间"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "易混辨析",
+          "items": [
+            {
+              "term": "meantime",
+              "pos": "n.",
+              "meaningEn": "used in the fixed phrase in the meantime",
+              "zhHint": "其间",
+              "note": "常见结构是 in the meantime，不能省略 the。"
+            },
+            {
+              "term": "meanwhile",
+              "pos": "adv.",
+              "meaningEn": "at the same time; during the same period",
+              "zhHint": "同时",
+              "note": "meanwhile 可以独立作副词，如 Meanwhile, she kept working."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v20",
+      "term": "situated",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈsɪtʃueɪtɪd/",
+      "surfaceForms": ["situated"],
+      "meaningInContext": "in a particular situation or position, especially one that gives an advantage",
+      "zhHint": "处于……境地的；位于……的",
+      "collocation": "be well/better situated to do sth",
+      "example": "They are also better situated to take unpaid internships to get their foot in the door while their parents pay their rent.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "situated 不只是“位于”；be better situated to do sth = 更有条件做某事。原句说的是经济条件，不是地理位置。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "situate",
+              "pos": "v.",
+              "meaningEn": "to place something in a particular position",
+              "zhHint": "使位于；使处于"
+            },
+            {
+              "term": "situation",
+              "pos": "n.",
+              "meaningEn": "the conditions that exist at a particular time",
+              "zhHint": "情况；处境"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be well situated",
+              "meaningEn": "to be in a good or advantageous position",
+              "zhHint": "处于有利地位"
+            },
+            {
+              "term": "be ideally situated",
+              "meaningEn": "to be in a perfect position",
+              "zhHint": "位置理想"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v21",
+      "term": "applicant",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈæplɪkənt/",
+      "surfaceForms": ["applicants", "applicant"],
+      "meaningInContext": "a person who formally asks for a job, a place at university, etc.",
+      "zhHint": "申请人；求职者",
+      "collocation": "job applicant / applicants for a position",
+      "example": "Potential employers showed greater interest in passionate applicants in part because they believed the applicants would work hard at their jobs without expecting an increase in pay.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "apply 的名词派生：apply → applicant → application。文中 applicants 指求职者，不是泛指的“申请者”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "apply",
+              "pos": "v.",
+              "meaningEn": "to formally ask for a job, place, or permission",
+              "zhHint": "申请"
+            },
+            {
+              "term": "application",
+              "pos": "n.",
+              "meaningEn": "a formal request for a job or place",
+              "zhHint": "申请；申请书"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "job applicant",
+              "meaningEn": "a person applying for a job",
+              "zhHint": "求职者"
+            },
+            {
+              "term": "successful applicant",
+              "meaningEn": "a person who is accepted for a job or place",
+              "zhHint": "被录用的申请人"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "readingQuestions": [
+    {
+      "id": "q51",
+      "number": 51,
+      "stem": "What did the author advise people do for almost a decade?",
+      "stemZh": "在将近十年的时间里，作者建议人们做什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Figure out what is the most fascinating job.",
+          "textZh": "弄清楚什么是最迷人的工作。"
+        },
+        {
+          "label": "B",
+          "text": "Follow widely accepted career counsel.",
+          "textZh": "遵循被广泛接受的职业建议。"
+        },
+        {
+          "label": "C",
+          "text": "Pursue their careers with passion.",
+          "textZh": "带着热情去追求自己的职业。"
+        },
+        {
+          "label": "D",
+          "text": "Do whatever they are zealous for.",
+          "textZh": "做任何他们热忱投入的事情。"
+        }
+      ],
+      "answer": "D",
+      "explanation": "定位 s1 与 s3-s5：作者说自己 was determined to do what I love，又对遇到的人说 \"Follow your passion\"，并补充 \"You can figure out the employment stuff later\"。可见建议的核心是：让热爱决定你做什么，先选方向，就业问题以后再说，对应 D 项的 Do whatever they are zealous for。C 项是本题最强干扰，因为中文很容易把“带着热爱去追寻职业”理解成“从事自己热爱的职业”。但英文里 with passion 是方式状语，修饰 pursue，意思是“以充满热情的方式去追求或经营职业”，它并不说明这份职业本身是不是你热爱的东西；若要表达后者，英文会说 pursue a career they are passionate about 或 choose a career they love。C 只描述了工作的态度，没有表达“以热爱为择业标准”这层意思。D 项的 whatever 是 do 的宾语，zealous for 修饰“所做的事”，即“做什么由热爱决定”，与 s1 的 do what I love、s4 的 Follow your passion 结构一致。B 项把“作者给别人的建议”说成“遵循被广泛接受的建议”，主体颠倒；A 项把“以后再考虑就业”偷换成“先找出最迷人的工作”。",
+      "sourceSentenceIds": ["s3", "s4", "s5"],
+      "wordCards": [
+        {
+          "term": "zealous",
+          "pos": "adj.",
+          "ipa": "/ˈzeləs/",
+          "meaningInContext": "showing great energy and enthusiasm for something",
+          "zhHint": "热忱的；狂热的",
+          "collocation": "be zealous for/about",
+          "example": "Do whatever they are zealous for.",
+          "note": "D 项的 zealous 对应原文的 passion。C 项的 with passion 是方式状语，修饰 pursue，说的是“以充满热情的方式去工作”，并不说明这份职业本身是你热爱的方向；若要表达后者，英文要用 be passionate about a career。这是本题最大的干扰点。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "zeal",
+                  "pos": "n.",
+                  "meaningEn": "great energy and enthusiasm",
+                  "zhHint": "热情；热忱"
+                },
+                {
+                  "term": "zealously",
+                  "pos": "adv.",
+                  "meaningEn": "in a very enthusiastic way",
+                  "zhHint": "热心地"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "passionate",
+                  "pos": "adj.",
+                  "meaningEn": "having strong feelings or enthusiasm",
+                  "zhHint": "充满热情的"
+                },
+                {
+                  "term": "enthusiastic",
+                  "pos": "adj.",
+                  "meaningEn": "showing great interest and excitement",
+                  "zhHint": "热心的"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "stem": "How did the author feel about the passion principle through his research?",
+      "stemZh": "通过研究，作者对“热情原则”有什么感受？",
+      "options": [
+        {
+          "label": "A",
+          "text": "He was astonished by its consequences.",
+          "textZh": "他对它带来的后果感到震惊。"
+        },
+        {
+          "label": "B",
+          "text": "He was further convinced of its soundness.",
+          "textZh": "他更加确信它是合理的。"
+        },
+        {
+          "label": "C",
+          "text": "He was actually right to follow it through.",
+          "textZh": "他坚持追随它实际上是对的。"
+        },
+        {
+          "label": "D",
+          "text": "He was struck by its broad popularity.",
+          "textZh": "他对它的广泛流行感到触动。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "定位 s8 与 s12-s13：I was stunned by what I found out about this principle... 后面的具体发现是 following one's passion does not necessarily lead to fulfillment, but is one of the most powerful cultural forces perpetuating overwork，并且会 perpetuate social inequalities。stunned 对应 astonished，found out 的内容就是它的后果，所以 A 正确。D 项是强干扰：s9-s10 确实说它很流行，但作者在此之前已经推广这条建议近十年，流行并不是研究后让他震惊的新发现；“stunned”也比“struck”语气重得多。B、C 与作者研究后转向批判的态度相反。",
+      "sourceSentenceIds": ["s8", "s12", "s13"],
+      "wordCards": [
+        {
+          "term": "soundness",
+          "pos": "n.",
+          "ipa": "/ˈsaʊndnəs/",
+          "meaningInContext": "the quality of being based on good judgment and likely to be correct",
+          "zhHint": "合理性；可靠性",
+          "collocation": "the soundness of an argument",
+          "example": "He was further convinced of its soundness.",
+          "note": "soundness 来自 sound（adj. 合理的、可靠的）。B 项说作者“更加确信它合理”，与原文作者研究后认为它 problematic 完全相反。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "sound",
+                  "pos": "adj.",
+                  "meaningEn": "based on good judgment and likely to be correct",
+                  "zhHint": "合理的；可靠的"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "validity",
+                  "pos": "n.",
+                  "meaningEn": "the state of being based on truth or reason",
+                  "zhHint": "有效性；合理性"
+                },
+                {
+                  "term": "reasonableness",
+                  "pos": "n.",
+                  "meaningEn": "the quality of being fair and sensible",
+                  "zhHint": "合理性"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "strike",
+          "surfaceForms": ["strike", "struck", "strikes", "striking"],
+          "pos": "v.",
+          "ipa": "/straɪk/",
+          "meaningInContext": "to impress or affect someone strongly",
+          "zhHint": "使印象深刻；打动",
+          "collocation": "be struck by",
+          "example": "He was struck by its broad popularity.",
+          "note": "be struck by = 被……触动/吸引。D 项说作者被“广泛流行”触动，但原文的 stunned 指向研究发现的问题，而不是流行程度。",
+          "expansionGroups": [
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "be struck by",
+                  "meaningEn": "to be strongly affected or impressed by something",
+                  "zhHint": "被……触动"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "impress",
+                  "pos": "v.",
+                  "meaningEn": "to make someone feel admiration",
+                  "zhHint": "使印象深刻"
+                },
+                {
+                  "term": "stun",
+                  "pos": "v.",
+                  "meaningEn": "to shock or surprise someone very much",
+                  "zhHint": "使震惊"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "stem": "What is important to turning one's passion into a stable, good-paying job?",
+      "stemZh": "把热情转化为一份稳定、高薪的工作，什么很重要？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Willingness to take unpaid internships and low-paying jobs.",
+          "textZh": "愿意接受无薪实习和低薪工作。"
+        },
+        {
+          "label": "B",
+          "text": "Full academic preparedness and sound career counseling.",
+          "textZh": "充分的学业准备和可靠的职业咨询。"
+        },
+        {
+          "label": "C",
+          "text": "Hard work and sacrifice of leisure time.",
+          "textZh": "努力工作和牺牲休闲时间。"
+        },
+        {
+          "label": "D",
+          "text": "Financial backing and social connections.",
+          "textZh": "经济支持和社交关系。"
+        }
+      ],
+      "answer": "D",
+      "explanation": "定位 s14-s18：富裕家庭的热衷者能等待心仪工作、不必担心学生贷款，能接受无薪实习，因为父母付房租，还能利用父母的社交网络找工作。D 项的 financial backing 与 social connections 正好概括这两类资源。A 项“愿意接受无薪实习”只是表面行为，前提是有人替你承担生活成本，不是关键资源；B 项原文没有提到学业准备和职业咨询；C 项“努力工作和牺牲休闲”是 s23 描述热情员工为雇主付出的代价，不是把热情变成好工作的条件。",
+      "sourceSentenceIds": ["s14", "s15", "s16", "s17", "s18"],
+      "wordCards": [
+        {
+          "term": "backing",
+          "pos": "n.",
+          "ipa": "/ˈbækɪŋ/",
+          "meaningInContext": "support, especially financial support",
+          "zhHint": "支持；财力支持",
+          "collocation": "financial backing",
+          "example": "Financial backing and social connections.",
+          "note": "D 项的 financial backing 对应原文的 wealthy families、parents pay their rent 等经济支持；backing 比 support 更强调“背后托底”的资源。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "back",
+                  "pos": "v.",
+                  "meaningEn": "to support someone or something",
+                  "zhHint": "支持"
+                }
+              ]
+            },
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "financial backing",
+                  "meaningEn": "money provided to support a person or project",
+                  "zhHint": "资金支持"
+                },
+                {
+                  "term": "strong backing",
+                  "meaningEn": "powerful support",
+                  "zhHint": "有力支持"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "stem": "What happens when everyone is encouraged to follow their passion?",
+      "stemZh": "当每个人都被鼓励去追随自己的热情时，会发生什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Many more career aspirants end up unemployed.",
+          "textZh": "更多求职者最终会失业。"
+        },
+        {
+          "label": "B",
+          "text": "People are less concerned with socio-economic inequality.",
+          "textZh": "人们会不那么关心社会经济不平等。"
+        },
+        {
+          "label": "C",
+          "text": "Socio-economic inequality is likely to persist.",
+          "textZh": "社会经济不平等可能会持续存在。"
+        },
+        {
+          "label": "D",
+          "text": "Career counselors are going to lose credibility.",
+          "textZh": "职业顾问会失去公信力。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "定位 s13 与 s19：promoting the pursuit of one's passion helps perpetuate social inequalities；promote the \"follow your passion\" path for everyone, without leveling the playing field, help perpetuate socio-economic inequalities among career aspirants。C 项的 persist 对应 perpetuate（使持续存在）。A 项“失业”原文没有说；B 项“人们不再关心不平等”无中生有；D 项“职业顾问失去公信力”也不是原文结论。",
+      "sourceSentenceIds": ["s13", "s19"],
+      "wordCards": [
+        {
+          "term": "persist",
+          "pos": "v.",
+          "ipa": "/pəˈsɪst/",
+          "meaningInContext": "to continue to exist",
+          "zhHint": "持续存在",
+          "collocation": "persist in / persist for",
+          "example": "Socio-economic inequality is likely to persist.",
+          "note": "C 项的 persist 对应原文的 perpetuate（使持续）。注意 persist 是不及物动词，不能直接跟宾语；persist in doing sth 表示“坚持做某事”。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "persistent",
+                  "pos": "adj.",
+                  "meaningEn": "continuing for a long time",
+                  "zhHint": "持续的；坚持不懈的"
+                },
+                {
+                  "term": "persistence",
+                  "pos": "n.",
+                  "meaningEn": "the state of continuing to exist or try",
+                  "zhHint": "持续；坚持"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "continue",
+                  "pos": "v.",
+                  "meaningEn": "to keep existing or happening",
+                  "zhHint": "继续"
+                },
+                {
+                  "term": "endure",
+                  "pos": "v.",
+                  "meaningEn": "to continue to exist for a long time",
+                  "zhHint": "持续"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "stem": "What does the author say about employers of passionate workers?",
+      "stemZh": "作者如何评价雇用热情员工的雇主？",
+      "options": [
+        {
+          "label": "A",
+          "text": "They provide these workers with job stability and a good salary.",
+          "textZh": "他们为这些员工提供工作稳定性和高薪。"
+        },
+        {
+          "label": "B",
+          "text": "They exploit these workers' passion to benefit themselves.",
+          "textZh": "他们利用这些员工的热情为自己谋利。"
+        },
+        {
+          "label": "C",
+          "text": "They level the playing field for these workers to reach their goals.",
+          "textZh": "他们为这些员工创造公平竞争环境，帮助他们实现目标。"
+        },
+        {
+          "label": "D",
+          "text": "They encourage these workers to realize their aspirations.",
+          "textZh": "他们鼓励这些员工实现自己的抱负。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "定位 s20-s23：It's not just well-off passion-seekers who benefit... Employers of passionate workers do, too. 雇主偏爱热情求职者，部分原因是相信他们会努力工作却不期待加薪；员工甚至牺牲高薪、稳定和休闲时间。B 项的 exploit... to benefit themselves 是对“雇主从员工的热情中获益”的准确概括。A 项与原文相反，员工牺牲的正是高薪和稳定性；C 项把雇主说成公平环境的创造者，原文没有；D 项“鼓励员工实现抱负”只是表面说辞，作者强调的是雇主获利。",
+      "sourceSentenceIds": ["s20", "s21", "s22", "s23"],
+      "wordCards": [
+        {
+          "term": "exploit",
+          "pos": "v.",
+          "ipa": "/ɪkˈsplɔɪt/",
+          "meaningInContext": "to use something or someone unfairly for your own benefit",
+          "zhHint": "利用；剥削",
+          "collocation": "exploit workers / exploit a situation",
+          "example": "They exploit these workers' passion to benefit themselves.",
+          "note": "B 项的 exploit 对应原文 employers benefit from workers who accept low pay and sacrifice leisure. 这是对原文的概括，不是字面重复。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "exploitation",
+                  "pos": "n.",
+                  "meaningEn": "the unfair use of someone or something for profit",
+                  "zhHint": "剥削；利用"
+                },
+                {
+                  "term": "exploitative",
+                  "pos": "adj.",
+                  "meaningEn": "treating people unfairly to get benefit",
+                  "zhHint": "剥削性的"
+                }
+              ]
+            },
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "take advantage of",
+                  "pos": "phr.",
+                  "meaningEn": "to use someone or something unfairly for your own benefit",
+                  "zhHint": "利用"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "The author advised people to follow their passion and worry about employment later.",
+        "answer": true,
+        "evidenceSentenceId": "s4",
+        "explanation": "定位 s3-s5：作者说 \"Follow your passion\"，并补充 \"You can figure out the employment stuff later\"，即先追随热情，就业问题以后再考虑。陈述与原文一致。"
+      },
+      {
+        "id": "tf2",
+        "statement": "The author's research found that following one's passion always leads to fulfillment.",
+        "answer": false,
+        "evidenceSentenceId": "s12",
+        "explanation": "定位 s12：following one's passion does not necessarily lead to fulfillment。原文说的是“不一定”，不是“总是”，always 属于绝对化偷换。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Passion-seekers from wealthy families can better afford to wait for a desirable job because they do not worry about student loans.",
+        "answer": true,
+        "evidenceSentenceId": "s15",
+        "explanation": "定位 s15：Passion-seekers from wealthy families are better able to wait... without worrying about student loans in the meantime。陈述是原文的同义改写。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Working-class graduates are more likely than wealthier peers to end up in low-paying unskilled jobs when pursuing their passion.",
+        "answer": true,
+        "evidenceSentenceId": "s18",
+        "explanation": "定位 s18：working-class and first-generation college graduates... are more likely than their wealthier peers to end up in low-paying unskilled jobs when they pursue their passion。陈述与原文一致。"
+      },
+      {
+        "id": "tf5",
+        "statement": "Employers prefer passionate applicants mainly because they expect them to be more creative.",
+        "answer": false,
+        "evidenceSentenceId": "s22",
+        "explanation": "定位 s22：雇主偏爱热情求职者，部分原因是相信他们会 work hard at their jobs without expecting an increase in pay，而不是因为更有创造力。creative 属于无中生有。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "For almost a decade, I told everyone I ______ that they should do the same.",
+        "answer": "encountered",
+        "acceptedAnswers": ["encountered"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s3",
+        "explanation": "encounter 意为“遇到”；这里 I encountered 是定语从句，修饰 everyone，表示“我遇到的每个人”。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "It wasn't until I began to research this widely accepted career advice that I understood how ______ it really was.",
+        "answer": "problematic",
+        "acceptedAnswers": ["problematic"],
+        "wordId": "v03",
+        "evidenceSentenceId": "s6",
+        "explanation": "how + 形容词 + 主语 + 谓语：how problematic it really was。problematic 表示“有问题的、值得质疑的”。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "I was ______ by what I found out about this principle in the research for my new book.",
+        "answer": "stunned",
+        "acceptedAnswers": ["stunned"],
+        "wordId": "v05",
+        "evidenceSentenceId": "s8",
+        "explanation": "be stunned by = 被……震惊；stunned 是过去分词作表语。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "They are also better situated to take unpaid ______ to get their foot in the door.",
+        "answer": "internships",
+        "acceptedAnswers": ["internships"],
+        "wordId": "v13",
+        "evidenceSentenceId": "s16",
+        "explanation": "internship 是可数名词，这里用复数 internships；unpaid internships 指无薪实习。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "They even ______ a good salary, job stability and leisure time to work in a job they love.",
+        "answer": "sacrifice",
+        "acceptedAnswers": ["sacrifice"],
+        "wordId": "v17",
+        "evidenceSentenceId": "s23",
+        "explanation": "sacrifice A for B = 为了 B 放弃 A；主语 They 指热情员工，谓语用动词原形 sacrifice。"
+      }
+    ],
+    "wordBank": ["encountered", "problematic", "stunned", "internships", "sacrifice"]
+  }
+}

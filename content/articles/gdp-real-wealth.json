@@ -1,0 +1,2538 @@
+{
+  "schemaVersion": 1,
+  "id": "gdp-real-wealth",
+  "title": "Beyond GDP: Happiness, Real Wealth and the Common Good",
+  "titleZh": "超越 GDP：幸福、真实财富与共同福祉",
+  "source": "CET-6 阅读真题 · Passage Two（Questions 51–55）",
+  "difficulty": "CET-6",
+  "wordCount": 440,
+  "tags": ["economy", "happiness", "public policy"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "GDP growth is not a good indicator of how well a country is performing, and should not be the primary goal of governments.",
+          "translation": "GDP 增长并不能很好地衡量一个国家的运行状况，也不应成为政府的首要目标。"
+        },
+        {
+          "id": "s2",
+          "text": "Unlimited growth is not sustainable, and economic thinking is moving toward the idea that we should aim for sustainability in our economic models.",
+          "translation": "无限增长不可持续，经济思维正在转向这样一种观念：我们应当以经济模式的可持续性为目标。"
+        },
+        {
+          "id": "s3",
+          "text": "But while a sustainable economy is vital to our future, it is a means to an end, not an end in itself.",
+          "translation": "但是，尽管可持续的经济对我们的未来至关重要，它也只是达到目的的手段，而不是目的本身。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "text": "The idea that governments should focus on happiness has its critics.",
+          "translation": "政府应当关注幸福这一观点也有批评者。"
+        },
+        {
+          "id": "s5",
+          "text": "There are concerns about how happiness can be measured.",
+          "translation": "人们担心幸福究竟该如何衡量。"
+        },
+        {
+          "id": "s6",
+          "text": "Is happiness not a fleeting and subjective psychological state?",
+          "translation": "幸福难道不是一种短暂而主观的心理状态吗？"
+        },
+        {
+          "id": "s7",
+          "text": "Don't different people experience different levels of happiness?",
+          "translation": "不同的人体验到的幸福程度难道不相同吗？"
+        },
+        {
+          "id": "s8",
+          "text": "Even on the broadest interpretation of “happiness” as prosperity or “life satisfaction”, people want different things.",
+          "translation": "即便对“幸福”作最宽泛的解释，把它理解为繁荣或“生活满意度”，人们想要的东西也各不相同。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s9",
+          "text": "Of course, governments cannot impose life satisfaction on citizens.",
+          "translation": "当然，政府不能把生活满意度强加给公民。"
+        },
+        {
+          "id": "s10",
+          "text": "But our happiness relies on collaborative efforts as a society.",
+          "translation": "但我们的幸福依赖于整个社会的协作努力。"
+        },
+        {
+          "id": "s11",
+          "text": "A government's obligation lies in creating conditions that promote prosperity.",
+          "translation": "政府的义务在于创造促进繁荣的条件。"
+        },
+        {
+          "id": "s12",
+          "text": "And there is good reason to suppose that such conditions exist, are globally applicable, and are discoverable through research.",
+          "translation": "而且我们有充分理由认为，这样的条件确实存在、在全球范围内普遍适用，并且可以通过研究被发现。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s13",
+          "text": "In a recently published article, philosopher Julian Baggini suggests we should focus on “real wealth” for citizens, which does not depend on GDP growth.",
+          "translation": "在最近发表的一篇文章中，哲学家朱利安·巴吉尼建议我们应关注公民的“真实财富”，而这种财富并不取决于 GDP 增长。"
+        },
+        {
+          "id": "s14",
+          "text": "Access is key: people do not need to own, but rather access things that enable them to live well.",
+          "translation": "关键在于获取：人们不必拥有，而是要能够获取那些让他们过上好日子的东西。"
+        },
+        {
+          "id": "s15",
+          "text": "Technological advances and changes in social behavior enable us to make more efficient use of the assets that we already have.",
+          "translation": "技术进步和社会行为的变化使我们能够更高效地利用已有的资产。"
+        },
+        {
+          "id": "s16",
+          "text": "And focusing on access to the resources people need to live better lives could help reduce inequality.",
+          "translation": "而关注人们过上更好生活所需资源的获取，有助于减少不平等。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s17",
+          "text": "As far as it goes, this has much in common with proposals tabled by “happiness” advocates.",
+          "translation": "就目前而言，这与“幸福”倡导者提出的建议有很多共同之处。"
+        },
+        {
+          "id": "s18",
+          "text": "But it sets the bar far too low for what governments can and should be doing for their citizens.",
+          "translation": "但对政府能够而且应当为公民做的事情来说，它设定的标准远远太低。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s19",
+          "text": "For example, it's not clear how a “real wealth” economy would remedy the epidemic of mental ill-health that plagues our society.",
+          "translation": "例如，目前尚不清楚“真实财富”经济将如何解决困扰我们社会的心理健康问题蔓延。"
+        },
+        {
+          "id": "s20",
+          "text": "In Western countries, at least—poor mental health is more detrimental to wellbeing than poverty.",
+          "translation": "至少在西方国家，心理健康状况不佳对福祉的危害甚于贫困。"
+        },
+        {
+          "id": "s21",
+          "text": "Over and above a vastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.",
+          "translation": "除了大幅改善治疗性心理保健的供给之外，还有一些改善心理健康的预防性措施，政府能够而且应当采纳。"
+        },
+        {
+          "id": "s22",
+          "text": "The WHO recommends establishing institutions that facilitate community participation—educational programs and interventions that provide skills for promoting mental wellbeing.",
+          "translation": "世界卫生组织建议建立促进社区参与的机构——即能提供技能、提升心理健康的教育项目和干预措施。"
+        },
+        {
+          "id": "s23",
+          "text": "It says a lot, however, that the WHO needs to appeal to the economic benefits of improving mental health to persuade governments that the cost of taking proposed measures is justified.",
+          "translation": "然而，世卫组织竟需要借助改善心理健康的经济效益，才能说服政府相信采取拟议措施的花费是值得的——这很能说明问题。"
+        },
+        {
+          "id": "s24",
+          "text": "As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity.",
+          "translation": "只要经济仍是政府的优先事项，政府就只需确保公民持续的生产力，无需再往前走。"
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "sentences": [
+        {
+          "id": "s25",
+          "text": "To demand that governments set the “happiness” of citizens as their highest priority is to demand that they view citizens as ends in themselves.",
+          "translation": "要求政府把公民的“幸福”作为最高优先事项，就是要求政府把公民视为目的本身。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s1",
+      "kind": "grammar",
+      "title": "indicator of + should not be the primary goal",
+      "body": "indicator 是“指标”，indicator of 后接被衡量的对象：an indicator of how well a country is performing（国家运行状况的指标）。\nprimary goal 表示“首要目标”，比 main goal 更正式。\n注意主语 GDP growth 不可数，谓语用 is。",
+      "example": "Exam results are not always a good indicator of a student's ability."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s2",
+      "kind": "exam-tip",
+      "title": "economic thinking is moving toward the idea that...",
+      "body": "move toward the idea that... 表示“逐渐转向这样一种观念”，that 引导同位语从句解释 idea。\naim for + 名词 = 以……为目标，比 aim to do 更简洁。\nsustainability 是 sustainable 的名词形式；本句也是第 51 题的定位句。",
+      "example": "Public opinion is moving toward the idea that companies should pay for pollution."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s3",
+      "kind": "writing",
+      "title": "a means to an end, not an end in itself",
+      "body": "means to an end = 达到目的的手段；an end in itself = 目的本身。这是六级写作和翻译的高频哲理表达。\nwhile 引导让步状语从句，意为“尽管”，主句 it is a means to an end 用 it 指代 a sustainable economy。\n翻译时不要逐字译成“一个结束”，end 在这里是“目的”。",
+      "example": "For many people, money is a means to an end, not an end in itself."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s4",
+      "kind": "grammar",
+      "title": "The idea that... has its critics",
+      "body": "The idea that governments should focus on happiness 中 that 引导同位语从句，说明 idea 的具体内容；has its critics = 有批评者，critic 是“批评者”，不是“批评”这个动作。\n下一句 concerns about how happiness can be measured 中，about 后接 how 引导的宾语从句，how 表示“如何”。",
+      "example": "The proposal that the school should start later has its critics."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s6",
+      "kind": "exam-tip",
+      "title": "否定疑问句：Is happiness not...? / Don't different people...?",
+      "body": "这两个问句都是否定疑问句，作用不是询问，而是强调“难道不是……吗”，用反问支撑“幸福难以衡量”的观点。\n回答这类问题时，事实是肯定的仍答 Yes：Is happiness not subjective? — Yes, it is.（是的，它是主观的。）\nsubjective（主观的）与 objective（客观的）相对。",
+      "example": "Isn't it obvious that people define success differently?"
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s8",
+      "kind": "grammar",
+      "title": "Even on the broadest interpretation of...",
+      "body": "on the broadest interpretation of “happiness” = 按照对“幸福”最宽泛的解释，on 表示“依据、按照”。\nas prosperity or “life satisfaction” 是 interpretation 的具体内容，as 表示“作为”。\nEven 引导让步：即便把幸福放宽到繁荣、生活满意度，人们想要的东西仍然不同。",
+      "example": "Even on the broadest definition of success, people measure it differently."
+    },
+    {
+      "id": "n7",
+      "sentenceId": "s9",
+      "kind": "grammar",
+      "title": "impose sth on sb / rely on collaborative efforts",
+      "body": "impose life satisfaction on citizens = 把生活满意度强加给公民，impose A on B 是固定搭配。\nrely on = 依赖；collaborative efforts = 协作努力；as a society 表示“作为一个社会整体”。\nBut 转折：政府不能强加幸福，但可以创造条件，幸福仍依赖社会协作。",
+      "example": "You cannot impose your values on other people."
+    },
+    {
+      "id": "n8",
+      "sentenceId": "s11",
+      "kind": "writing",
+      "title": "obligation lies in doing / there is good reason to suppose that",
+      "body": "A government's obligation lies in creating conditions... 中 lie in 表示“在于”，后接动名词。\nThere is good reason to suppose that... = 有充分理由认为……，比 I think 更客观。\nexist, are globally applicable, are discoverable 三个动词并列，共同作 suppose 的宾语从句谓语。",
+      "example": "The solution lies in improving education rather than building more prisons."
+    },
+    {
+      "id": "n9",
+      "sentenceId": "s13",
+      "kind": "grammar",
+      "title": "which 非限制性定语从句 + suggest (that) sb (should) do",
+      "body": "which does not depend on GDP growth 是非限制性定语从句，先行词是 “real wealth”，不是 GDP growth；它补充说明“真实财富”不依赖 GDP。\nsuggest 表示“建议”时，后接的宾语从句用 (should) + 动词原形，所以是 focus 而不是 focuses。",
+      "example": "She suggests that the team (should) focus on quality rather than speed."
+    },
+    {
+      "id": "n10",
+      "sentenceId": "s14",
+      "kind": "exam-tip",
+      "title": "not... but rather... / access 的名词与动词用法",
+      "body": "people do not need to own, but rather access things... 是 not... but rather... 结构：不是……而是……；own 与 access 都是动词，形成对照。\nAccess is key 中 access 是名词“获取、接触的机会”；access things 中 access 是动词“获取、使用”。\n翻译时 own 是“拥有”，access 是“能够获得/使用”，不必译成“访问”。",
+      "example": "You don't need to own a car; you just need access to one."
+    },
+    {
+      "id": "n11",
+      "sentenceId": "s15",
+      "kind": "grammar",
+      "title": "enable sb to do / make efficient use of / 动名词作主语",
+      "body": "enable us to make more efficient use of... = 使我们能更高效地利用……；enable sb to do sth 是固定结构。\nmake efficient use of = 高效利用，use 前可有形容词修饰。\nAnd focusing on access... 是动名词短语作主语，谓语是 could help reduce，help 后接动词原形。",
+      "example": "Digital tools enable us to make better use of our time."
+    },
+    {
+      "id": "n12",
+      "sentenceId": "s17",
+      "kind": "writing",
+      "title": "As far as it goes / set the bar too low",
+      "body": "As far as it goes = 就目前而言、在某种程度上，常暗含“还不够”的转折。\nset the bar too low = 把标准定得太低；bar 比喻“标准、门槛”。\nwhat governments can and should be doing for their citizens 是 what 引导的名词性从句，作介词 for 的宾语。",
+      "example": "As far as it goes, the plan is reasonable, but it does not solve the root problem."
+    },
+    {
+      "id": "n13",
+      "sentenceId": "s19",
+      "kind": "exam-tip",
+      "title": "remedy / the epidemic of mental ill-health / detrimental to",
+      "body": "remedy 作动词表示“补救、解决（问题）”，比 solve 更强调“纠正不良状况”。\nthe epidemic of mental ill-health = 心理健康问题的蔓延；epidemic 本义“流行病”，此处是比喻。\nmore detrimental to wellbeing than poverty 是比较结构：对福祉的危害甚于贫困；detrimental to = 对……有害。",
+      "example": "Loneliness can be more detrimental to health than smoking."
+    },
+    {
+      "id": "n14",
+      "sentenceId": "s21",
+      "kind": "grammar",
+      "title": "Over and above / provision of / 定语从句与破折号解释",
+      "body": "Over and above = 除……之外还，后接名词短语，比 besides 更正式。\na vastly improved provision of therapeutic mental healthcare = 大幅改善的治疗性心理保健供给；provision of 表示“提供”。\ninstitutions that facilitate community participation 中 that 引导定语从句修饰 institutions；破折号后的 educational programs and interventions 是对 institutions 的具体解释。",
+      "example": "Over and above the salary, the job offers flexible hours."
+    },
+    {
+      "id": "n15",
+      "sentenceId": "s23",
+      "kind": "exam-tip",
+      "title": "It says a lot that... / appeal to / justify",
+      "body": "It says a lot that... = ……这件事很说明问题/耐人寻味，it 是形式主语，真正主语是 that 从句。\nappeal to the economic benefits = 借助经济效益来说服，appeal to 此处是“诉诸、援引”。\npersuade governments that the cost... is justified = 说服政府相信成本是合理的；justify 是“证明……正当/合理”。",
+      "example": "It says a lot that the company had to pay people to attend its own meeting."
+    },
+    {
+      "id": "n16",
+      "sentenceId": "s24",
+      "kind": "grammar",
+      "title": "As long as / need go no further than / demand that + (should) do",
+      "body": "As long as = 只要，引导条件状语从句。\nneed go no further than ensuring... = 只需做到确保……就够了；go no further than 强调“最低限度”。\nTo demand that governments set... is to demand that they view... 是不定式作主语，两个 demand that 后的从句都用虚拟语气 (should) + 动词原形；view... as... = 把……视为。",
+      "example": "To ask for honesty is to demand that people put facts before feelings."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "indicator",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈɪndɪkeɪtə(r)/",
+      "surfaceForms": ["indicator", "indicators"],
+      "meaningInContext": "a sign or measure that shows the condition or level of something",
+      "zhHint": "指标；标志",
+      "collocation": "an indicator of / a key indicator",
+      "example": "GDP growth is not a good indicator of how well a country is performing, and should not be the primary goal of governments.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "indicator of 后接名词或从句，表示“衡量……的指标”。economy 里 GDP 是经济指标，但作者认为它不是衡量国家运行状况的好指标。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "sign",
+              "pos": "n.",
+              "meaningEn": "something that shows that something exists or is happening",
+              "zhHint": "迹象；标志"
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningEn": "a standard used for judging something",
+              "zhHint": "衡量标准"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "indicate",
+              "pos": "v.",
+              "meaningEn": "to show or suggest something",
+              "zhHint": "表明；指示"
+            },
+            {
+              "term": "indicative",
+              "pos": "adj.",
+              "meaningEn": "showing that something is likely to be true",
+              "zhHint": "指示性的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "primary",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈpraɪməri/",
+      "surfaceForms": ["primary"],
+      "meaningInContext": "most important or main",
+      "zhHint": "首要的；主要的",
+      "collocation": "primary goal / primary concern",
+      "example": "GDP growth is not a good indicator of how well a country is performing, and should not be the primary goal of governments.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "primary goal = 首要目标，比 main goal 更正式；primary 还常表示“初级的”，如 primary school。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "chief",
+              "pos": "adj.",
+              "meaningEn": "most important",
+              "zhHint": "首要的"
+            },
+            {
+              "term": "main",
+              "pos": "adj.",
+              "meaningEn": "largest or most important",
+              "zhHint": "主要的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "sustainability",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/səˌsteɪnəˈbɪləti/",
+      "surfaceForms": ["sustainability", "sustainable"],
+      "meaningInContext": "the ability to continue over a long period without damaging the environment or using up resources",
+      "zhHint": "可持续性",
+      "collocation": "aim for sustainability / sustainable growth",
+      "example": "Unlimited growth is not sustainable, and economic thinking is moving toward the idea that we should aim for sustainability in our economic models.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "sustainable 是形容词“可持续的”，sustainability 是名词。经济语境常见 sustainable growth / sustainable development。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "sustainable",
+              "pos": "adj.",
+              "meaningEn": "able to continue without damaging the environment",
+              "zhHint": "可持续的"
+            },
+            {
+              "term": "sustain",
+              "pos": "v.",
+              "meaningEn": "to make something continue over time",
+              "zhHint": "维持；支撑"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "durability",
+              "pos": "n.",
+              "meaningEn": "the ability to last for a long time",
+              "zhHint": "持久性"
+            },
+            {
+              "term": "long-lasting",
+              "pos": "adj.",
+              "meaningEn": "continuing for a long time",
+              "zhHint": "持久的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "vital",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈvaɪtl/",
+      "surfaceForms": ["vital"],
+      "meaningInContext": "extremely important and necessary",
+      "zhHint": "至关重要的",
+      "collocation": "be vital to / play a vital role in",
+      "example": "But while a sustainable economy is vital to our future, it is a means to an end, not an end in itself.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "be vital to = 对……至关重要，to 是介词，后接名词或动名词。第 51 题 B 项就用 vital 设置了干扰。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "essential",
+              "pos": "adj.",
+              "meaningEn": "completely necessary",
+              "zhHint": "必不可少的"
+            },
+            {
+              "term": "crucial",
+              "pos": "adj.",
+              "meaningEn": "extremely important",
+              "zhHint": "至关重要的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "means to an end",
+      "type": "phrase",
+      "pos": "phrase",
+      "surfaceForms": ["means to an end"],
+      "meaningInContext": "something done only in order to achieve a certain result",
+      "zhHint": "达到目的的手段",
+      "collocation": "a means to an end / use sth as a means to an end",
+      "example": "But while a sustainable economy is vital to our future, it is a means to an end, not an end in itself.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "means 单复数同形，这里是单数“手段”。与 an end in itself（目的本身）成对记忆；末段“view citizens as ends in themselves”正是同一组概念。",
+      "expansionGroups": [
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "an end in itself",
+              "pos": "phrase",
+              "meaningEn": "something that is valuable for its own sake",
+              "zhHint": "目的本身"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "use sth as a means to an end",
+              "meaningEn": "to use something only as a way of achieving a goal",
+              "zhHint": "把某物当作达到目的的手段"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "critic",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈkrɪtɪk/",
+      "surfaceForms": ["critic", "critics"],
+      "meaningInContext": "a person who expresses disagreement with something",
+      "zhHint": "批评者；反对者",
+      "collocation": "has its critics / a fierce critic of",
+      "example": "The idea that governments should focus on happiness has its critics.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "critic 是“批评者”，不是“批评”；criticism 才是“批评”。has its critics = 有批评者，是客观报道常见说法。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "criticism",
+              "pos": "n.",
+              "meaningEn": "remarks expressing disapproval",
+              "zhHint": "批评"
+            },
+            {
+              "term": "critical",
+              "pos": "adj.",
+              "meaningEn": "expressing disapproval; extremely important",
+              "zhHint": "批判性的；关键的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "opponent",
+              "pos": "n.",
+              "meaningEn": "a person who disagrees with an idea",
+              "zhHint": "反对者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "fleeting",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈfliːtɪŋ/",
+      "surfaceForms": ["fleeting"],
+      "meaningInContext": "lasting for only a very short time",
+      "zhHint": "短暂的；转瞬即逝的",
+      "collocation": "a fleeting moment / a fleeting feeling",
+      "example": "Is happiness not a fleeting and subjective psychological state?",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "fleeting 常修饰 moment、feeling、state，强调“抓不住、很快消失”，是批评“幸福难以衡量”的理由之一。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "brief",
+              "pos": "adj.",
+              "meaningEn": "lasting for a short time",
+              "zhHint": "短暂的"
+            },
+            {
+              "term": "short-lived",
+              "pos": "adj.",
+              "meaningEn": "lasting for only a short time",
+              "zhHint": "短暂的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "subjective",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/səbˈdʒektɪv/",
+      "surfaceForms": ["subjective"],
+      "meaningInContext": "based on personal feelings or opinions rather than facts",
+      "zhHint": "主观的",
+      "collocation": "a subjective judgment / be subjective about",
+      "example": "Is happiness not a fleeting and subjective psychological state?",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "subjective 与 objective（客观的）相对。原文用它说明幸福因人而异、难以客观测量。",
+      "expansionGroups": [
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "objective",
+              "pos": "adj.",
+              "meaningEn": "based on facts rather than feelings",
+              "zhHint": "客观的"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "subjectivity",
+              "pos": "n.",
+              "meaningEn": "the quality of being based on personal feelings",
+              "zhHint": "主观性"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "interpretation",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪnˌtɜːprɪˈteɪʃn/",
+      "surfaceForms": ["interpretation", "interpretations"],
+      "meaningInContext": "the way in which something is understood or explained",
+      "zhHint": "解释；理解",
+      "collocation": "on the broadest interpretation of / a matter of interpretation",
+      "example": "Even on the broadest interpretation of “happiness” as prosperity or “life satisfaction”, people want different things.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "on the broadest interpretation of... = 按照对……最宽泛的解释。动词 interpret 还有“口译”的意思。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "interpret",
+              "pos": "v.",
+              "meaningEn": "to explain or understand the meaning of something",
+              "zhHint": "解释；口译"
+            },
+            {
+              "term": "interpreter",
+              "pos": "n.",
+              "meaningEn": "a person who translates speech orally",
+              "zhHint": "口译员"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "understanding",
+              "pos": "n.",
+              "meaningEn": "the way you think about something",
+              "zhHint": "理解"
+            },
+            {
+              "term": "explanation",
+              "pos": "n.",
+              "meaningEn": "a reason or description that makes something clear",
+              "zhHint": "解释"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "prosperity",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/prɒˈsperəti/",
+      "surfaceForms": ["prosperity"],
+      "meaningInContext": "the state of being successful and having a lot of money",
+      "zhHint": "繁荣；富足",
+      "collocation": "economic prosperity / promote prosperity",
+      "example": "Even on the broadest interpretation of “happiness” as prosperity or “life satisfaction”, people want different things.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "prosperity 是“繁荣、富足”，形容词是 prosperous。原文把它作为“幸福”的最宽泛解释之一。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "prosperous",
+              "pos": "adj.",
+              "meaningEn": "successful and wealthy",
+              "zhHint": "繁荣的"
+            },
+            {
+              "term": "prosper",
+              "pos": "v.",
+              "meaningEn": "to become successful, especially financially",
+              "zhHint": "繁荣；兴旺"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "wealth",
+              "pos": "n.",
+              "meaningEn": "a large amount of money or possessions",
+              "zhHint": "财富"
+            },
+            {
+              "term": "affluence",
+              "pos": "n.",
+              "meaningEn": "the state of having a lot of money",
+              "zhHint": "富足"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "impose",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪmˈpəʊz/",
+      "surfaceForms": ["impose", "imposes", "imposed", "imposing"],
+      "meaningInContext": "to force something on someone",
+      "zhHint": "强加",
+      "collocation": "impose sth on sb / impose a ban on",
+      "example": "Of course, governments cannot impose life satisfaction on citizens.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "impose A on B = 把 A 强加给 B，带强制意味；常用被动 be imposed on。第 52 题 A 项把这句话当成了反对理由，其实是作者的让步。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "impose a ban on",
+              "meaningEn": "to officially forbid something",
+              "zhHint": "对……实施禁令"
+            },
+            {
+              "term": "impose pressure on",
+              "meaningEn": "to force pressure on someone",
+              "zhHint": "向……施压"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "force",
+              "pos": "v.",
+              "meaningEn": "to make someone do something they do not want to do",
+              "zhHint": "强迫"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "collaborative",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/kəˈlæbərətɪv/",
+      "surfaceForms": ["collaborative"],
+      "meaningInContext": "involving two or more people or groups working together",
+      "zhHint": "协作的",
+      "collocation": "collaborative efforts / a collaborative project",
+      "example": "But our happiness relies on collaborative efforts as a society.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "collaborative efforts = 协作努力；动词 collaborate with sb（与某人合作），名词 collaboration。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "collaborate",
+              "pos": "v.",
+              "meaningEn": "to work together with someone",
+              "zhHint": "合作"
+            },
+            {
+              "term": "collaboration",
+              "pos": "n.",
+              "meaningEn": "the act of working together",
+              "zhHint": "合作"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "joint",
+              "pos": "adj.",
+              "meaningEn": "shared by two or more people",
+              "zhHint": "共同的"
+            },
+            {
+              "term": "cooperative",
+              "pos": "adj.",
+              "meaningEn": "willing to work with others",
+              "zhHint": "合作的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "obligation",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌɒblɪˈɡeɪʃn/",
+      "surfaceForms": ["obligation", "obligations"],
+      "meaningInContext": "a moral or legal duty to do something",
+      "zhHint": "义务；责任",
+      "collocation": "a legal obligation / fulfill an obligation",
+      "example": "A government's obligation lies in creating conditions that promote prosperity.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "obligation 比 duty 更正式；be under an obligation to do sth = 有义务做某事。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "duty",
+              "pos": "n.",
+              "meaningEn": "something you must do because it is right",
+              "zhHint": "责任；义务"
+            },
+            {
+              "term": "responsibility",
+              "pos": "n.",
+              "meaningEn": "something you are expected to take care of",
+              "zhHint": "责任"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "fulfill an obligation",
+              "meaningEn": "to do what you are required to do",
+              "zhHint": "履行义务"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "applicable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/əˈplɪkəbl/",
+      "surfaceForms": ["applicable"],
+      "meaningInContext": "relevant or able to be applied to a situation",
+      "zhHint": "适用的",
+      "collocation": "globally applicable / be applicable to",
+      "example": "And there is good reason to suppose that such conditions exist, are globally applicable, and are discoverable through research.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "globally applicable = 全球适用的；be applicable to = 适用于……。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "apply",
+              "pos": "v.",
+              "meaningEn": "to be relevant; to make a formal request",
+              "zhHint": "适用；申请"
+            },
+            {
+              "term": "application",
+              "pos": "n.",
+              "meaningEn": "the use of something; a formal request",
+              "zhHint": "应用；申请"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "relevant",
+              "pos": "adj.",
+              "meaningEn": "closely connected with the situation",
+              "zhHint": "相关的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "access",
+      "type": "word",
+      "pos": "n./v.",
+      "ipa": "/ˈækses/",
+      "surfaceForms": ["access", "accesses", "accessed", "accessing"],
+      "meaningInContext": "the opportunity or right to use something; to get and use something",
+      "zhHint": "获取；使用机会",
+      "collocation": "have access to / gain access to",
+      "example": "Access is key: people do not need to own, but rather access things that enable them to live well.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "原文一句里出现两种词性：Access is key 是名词，access things 是动词。翻译成“获取/使用”，不要译成“访问”。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "have access to",
+              "meaningEn": "to be able to use or reach something",
+              "zhHint": "可以使用；能够接触到"
+            },
+            {
+              "term": "gain access to",
+              "meaningEn": "to succeed in reaching or using something",
+              "zhHint": "获得使用机会"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "availability",
+              "pos": "n.",
+              "meaningEn": "the fact that something is available to be used",
+              "zhHint": "可获得性"
+            },
+            {
+              "term": "entry",
+              "pos": "n.",
+              "meaningEn": "the right or chance to enter a place",
+              "zhHint": "进入（权）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v16",
+      "term": "asset",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈæset/",
+      "surfaceForms": ["asset", "assets"],
+      "meaningInContext": "something valuable that a person or organization owns",
+      "zhHint": "资产；有价值的资源",
+      "collocation": "the assets we have / a valuable asset",
+      "example": "Technological advances and changes in social behavior enable us to make more efficient use of the assets that we already have.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "asset 不只指钱财，也可指“有价值的资源、优势”，如 Patience is an asset. 此处指已有的资产/资源。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "resource",
+              "pos": "n.",
+              "meaningEn": "something useful that can be used",
+              "zhHint": "资源"
+            },
+            {
+              "term": "property",
+              "pos": "n.",
+              "meaningEn": "things that someone owns",
+              "zhHint": "财产"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "liability",
+              "pos": "n.",
+              "meaningEn": "a debt or something that causes problems",
+              "zhHint": "负债；不利因素"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v17",
+      "term": "inequality",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌɪnɪˈkwɒləti/",
+      "surfaceForms": ["inequality", "inequalities"],
+      "meaningInContext": "an unfair difference between groups in wealth, opportunities, etc.",
+      "zhHint": "不平等",
+      "collocation": "income inequality / reduce inequality",
+      "example": "And focusing on access to the resources people need to live better lives could help reduce inequality.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "inequality 常指收入、机会、教育等方面的差距；reduce inequality = 缩小不平等。第 53 题 A 项把它当成建议本身，属偷换。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "equal",
+              "pos": "adj.",
+              "meaningEn": "the same in size, amount or status",
+              "zhHint": "平等的"
+            },
+            {
+              "term": "equality",
+              "pos": "n.",
+              "meaningEn": "the state of being equal",
+              "zhHint": "平等"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "income inequality",
+              "meaningEn": "the gap in income between different groups",
+              "zhHint": "收入不平等"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v18",
+      "term": "advocate",
+      "type": "word",
+      "pos": "n./v.",
+      "ipa": "/ˈædvəkət/",
+      "surfaceForms": ["advocate", "advocates", "advocated", "advocating"],
+      "meaningInContext": "a person who supports an idea; to support an idea publicly",
+      "zhHint": "倡导者；提倡",
+      "collocation": "a strong advocate of / advocate doing sth",
+      "example": "As far as it goes, this has much in common with proposals tabled by “happiness” advocates.",
+      "sentenceId": "s17",
+      "isCore": true,
+      "note": "happiness advocates = 幸福倡导者；作动词时 advocate doing sth（提倡做某事），后接动名词。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "advocacy",
+              "pos": "n.",
+              "meaningEn": "public support for a cause",
+              "zhHint": "倡导"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "supporter",
+              "pos": "n.",
+              "meaningEn": "a person who supports an idea",
+              "zhHint": "支持者"
+            },
+            {
+              "term": "proponent",
+              "pos": "n.",
+              "meaningEn": "a person who argues in favor of something",
+              "zhHint": "提倡者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v19",
+      "term": "set the bar",
+      "type": "phrase",
+      "pos": "phrase",
+      "surfaceForms": ["set the bar", "sets the bar", "setting the bar"],
+      "meaningInContext": "to set the standard that others have to meet",
+      "zhHint": "设定标准",
+      "collocation": "set the bar high / set the bar too low",
+      "example": "But it sets the bar far too low for what governments can and should be doing for their citizens.",
+      "sentenceId": "s18",
+      "isCore": true,
+      "note": "bar 原义“横杆”，引申为“标准、门槛”；set the bar too low = 标准定得太低。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "set the bar high",
+              "meaningEn": "to set a high standard",
+              "zhHint": "设定高标准"
+            },
+            {
+              "term": "lower the bar",
+              "meaningEn": "to make the standard easier to meet",
+              "zhHint": "降低标准"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "set the standard",
+              "meaningEn": "to decide what level is acceptable",
+              "zhHint": "设定标准"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v20",
+      "term": "remedy",
+      "type": "word",
+      "pos": "v./n.",
+      "ipa": "/ˈremədi/",
+      "surfaceForms": ["remedy", "remedies", "remedied", "remedying"],
+      "meaningInContext": "to correct or improve a bad situation",
+      "zhHint": "补救；解决",
+      "collocation": "remedy a problem / a remedy for",
+      "example": "For example, it's not clear how a “real wealth” economy would remedy the epidemic of mental ill-health that plagues our society.",
+      "sentenceId": "s19",
+      "isCore": true,
+      "note": "remedy 比 solve 更强调“纠正不良状况”；作名词是“补救办法、疗法”。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "fix",
+              "pos": "v.",
+              "meaningEn": "to repair or solve something",
+              "zhHint": "解决；修复"
+            },
+            {
+              "term": "cure",
+              "pos": "v.",
+              "meaningEn": "to make an illness or problem go away",
+              "zhHint": "治愈；消除"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v21",
+      "term": "plague",
+      "type": "word",
+      "pos": "v./n.",
+      "ipa": "/pleɪɡ/",
+      "surfaceForms": ["plague", "plagues", "plagued", "plaguing"],
+      "meaningInContext": "to cause continual trouble or suffering to someone or something",
+      "zhHint": "困扰；肆虐",
+      "collocation": "be plagued by / plague society",
+      "example": "For example, it's not clear how a “real wealth” economy would remedy the epidemic of mental ill-health that plagues our society.",
+      "sentenceId": "s19",
+      "isCore": true,
+      "note": "plague 本义“瘟疫”，作动词表示“长期困扰”；be plagued by problems = 饱受问题困扰。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "trouble",
+              "pos": "v.",
+              "meaningEn": "to cause problems for someone",
+              "zhHint": "困扰"
+            },
+            {
+              "term": "afflict",
+              "pos": "v.",
+              "meaningEn": "to affect someone with pain or suffering",
+              "zhHint": "折磨；使受苦"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be plagued by",
+              "meaningEn": "to suffer continually from a problem",
+              "zhHint": "饱受……困扰"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v22",
+      "term": "detrimental",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌdetrɪˈmentl/",
+      "surfaceForms": ["detrimental"],
+      "meaningInContext": "causing harm or damage",
+      "zhHint": "有害的",
+      "collocation": "be detrimental to / detrimental effects",
+      "example": "In Western countries, at least—poor mental health is more detrimental to wellbeing than poverty.",
+      "sentenceId": "s20",
+      "isCore": true,
+      "note": "be detrimental to = 对……有害，比 harmful 正式；第 54 题 C 项用 detrimental 设置了干扰。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "harmful",
+              "pos": "adj.",
+              "meaningEn": "causing harm",
+              "zhHint": "有害的"
+            },
+            {
+              "term": "damaging",
+              "pos": "adj.",
+              "meaningEn": "causing damage",
+              "zhHint": "有破坏性的"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "beneficial",
+              "pos": "adj.",
+              "meaningEn": "having a good effect",
+              "zhHint": "有益的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v23",
+      "term": "provision",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/prəˈvɪʒn/",
+      "surfaceForms": ["provision", "provisions"],
+      "meaningInContext": "the act of providing something that is needed",
+      "zhHint": "提供；供给",
+      "collocation": "the provision of healthcare / make provision for",
+      "example": "Over and above a vastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.",
+      "sentenceId": "s21",
+      "isCore": true,
+      "note": "provision of sth = 对……的提供；动词 provide sb with sth / provide sth for sb。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "provide",
+              "pos": "v.",
+              "meaningEn": "to give someone something they need",
+              "zhHint": "提供"
+            },
+            {
+              "term": "provider",
+              "pos": "n.",
+              "meaningEn": "a person or organization that provides something",
+              "zhHint": "提供者"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "supply",
+              "pos": "n.",
+              "meaningEn": "an amount of something provided",
+              "zhHint": "供给"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v24",
+      "term": "facilitate",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/fəˈsɪlɪteɪt/",
+      "surfaceForms": ["facilitate", "facilitates", "facilitated", "facilitating"],
+      "meaningInContext": "to make an action or process easier",
+      "zhHint": "促进；使便利",
+      "collocation": "facilitate community participation / facilitate learning",
+      "example": "The WHO recommends establishing institutions that facilitate community participation—educational programs and interventions that provide skills for promoting mental wellbeing.",
+      "sentenceId": "s22",
+      "isCore": true,
+      "note": "facilitate 后接名词或动名词，不接 to do；比 help 正式，强调“为……创造条件”。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "promote",
+              "pos": "v.",
+              "meaningEn": "to help something develop or happen",
+              "zhHint": "促进"
+            },
+            {
+              "term": "make easier",
+              "pos": "phrase",
+              "meaningEn": "to make something less difficult",
+              "zhHint": "使更容易"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "facilitation",
+              "pos": "n.",
+              "meaningEn": "the act of making something easier",
+              "zhHint": "促进；便利化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v25",
+      "term": "appeal to",
+      "type": "phrase",
+      "pos": "phrase",
+      "surfaceForms": ["appeal to", "appeals to", "appealed to", "appealing to"],
+      "meaningInContext": "to use something as a reason or support for an argument",
+      "zhHint": "诉诸；借助",
+      "collocation": "appeal to the economic benefits / appeal to the public",
+      "example": "It says a lot, however, that the WHO needs to appeal to the economic benefits of improving mental health to persuade governments that the cost of taking proposed measures is justified.",
+      "sentenceId": "s23",
+      "isCore": true,
+      "note": "appeal to 有两个高频义：① 诉诸、借助（本句）；② 对……有吸引力（The idea appeals to young people.）。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "turn to",
+              "pos": "phrase",
+              "meaningEn": "to use or ask for help from something",
+              "zhHint": "求助于"
+            },
+            {
+              "term": "rely on",
+              "pos": "phrase",
+              "meaningEn": "to depend on something",
+              "zhHint": "依靠"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "一词多义",
+          "items": [
+            {
+              "term": "appeal to sb",
+              "meaningEn": "to be attractive or interesting to someone",
+              "zhHint": "对某人有吸引力"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v26",
+      "term": "justify",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈdʒʌstɪfaɪ/",
+      "surfaceForms": ["justify", "justifies", "justified", "justifying"],
+      "meaningInContext": "to show that something is reasonable or right",
+      "zhHint": "证明……合理",
+      "collocation": "justify the cost / be justified in doing sth",
+      "example": "It says a lot, however, that the WHO needs to appeal to the economic benefits of improving mental health to persuade governments that the cost of taking proposed measures is justified.",
+      "sentenceId": "s23",
+      "isCore": true,
+      "note": "justify 是“证明……正当/合理”，不是“调整”；the cost is justified = 成本是合理的、值得的。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "justification",
+              "pos": "n.",
+              "meaningEn": "a good reason for something",
+              "zhHint": "正当理由"
+            },
+            {
+              "term": "justified",
+              "pos": "adj.",
+              "meaningEn": "having a good reason",
+              "zhHint": "有道理的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "defend",
+              "pos": "v.",
+              "meaningEn": "to speak in support of something",
+              "zhHint": "为……辩护"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v27",
+      "term": "priority",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/praɪˈɒrəti/",
+      "surfaceForms": ["priority", "priorities"],
+      "meaningInContext": "something that is more important than other things and should be dealt with first",
+      "zhHint": "优先事项；首要任务",
+      "collocation": "top priority / take priority over",
+      "example": "As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity.",
+      "sentenceId": "s24",
+      "isCore": true,
+      "note": "priority 是“优先事项”；take priority over = 比……优先。第 54 题 D 项直接对应 their priority。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "top concern",
+              "pos": "phrase",
+              "meaningEn": "the thing treated as most important",
+              "zhHint": "首要关切"
+            },
+            {
+              "term": "precedence",
+              "pos": "n.",
+              "meaningEn": "the right to come before others",
+              "zhHint": "优先（权）"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "take priority over",
+              "meaningEn": "to be treated as more important than something",
+              "zhHint": "优先于"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v28",
+      "term": "productivity",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌprɒdʌkˈtɪvəti/",
+      "surfaceForms": ["productivity"],
+      "meaningInContext": "the rate at which a person or company produces goods or work",
+      "zhHint": "生产力；生产率",
+      "collocation": "continued productivity / increase productivity",
+      "example": "As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity.",
+      "sentenceId": "s24",
+      "isCore": true,
+      "note": "continued productivity = 持续的生产力；作者用它说明：只要政府以经济为先，它关心的就只是公民能否持续产出。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "produce",
+              "pos": "v.",
+              "meaningEn": "to make or grow something",
+              "zhHint": "生产"
+            },
+            {
+              "term": "productive",
+              "pos": "adj.",
+              "meaningEn": "producing good results",
+              "zhHint": "高效的；多产的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "output",
+              "pos": "n.",
+              "meaningEn": "the amount produced",
+              "zhHint": "产出"
+            },
+            {
+              "term": "efficiency",
+              "pos": "n.",
+              "meaningEn": "the quality of working well without waste",
+              "zhHint": "效率"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v29",
+      "term": "end in itself",
+      "type": "phrase",
+      "pos": "phrase",
+      "surfaceForms": ["an end in itself", "end in itself", "ends in themselves"],
+      "meaningInContext": "something that is considered valuable for its own sake, not as a means to something else",
+      "zhHint": "目的本身",
+      "collocation": "an end in itself / view sth as an end in itself",
+      "example": "To demand that governments set the “happiness” of citizens as their highest priority is to demand that they view citizens as ends in themselves.",
+      "sentenceId": "s25",
+      "isCore": true,
+      "note": "an end in itself = 目的本身，与 a means to an end 相对。末句 ends in themselves 是复数形式，意思是“把公民当作目的本身”，这正是第 55 题 people-oriented 的依据。",
+      "expansionGroups": [
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "a means to an end",
+              "pos": "phrase",
+              "meaningEn": "something done only to achieve a result",
+              "zhHint": "达到目的的手段"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "view sth as an end in itself",
+              "meaningEn": "to treat something as valuable for its own sake",
+              "zhHint": "把某物视为目的本身"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v30",
+      "term": "table",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈteɪbl/",
+      "surfaceForms": ["table", "tables", "tabled", "tabling"],
+      "meaningInContext": "to officially present a proposal, motion, or report so that it can be discussed",
+      "zhHint": "提交讨论；正式提出（议案、建议）",
+      "collocation": "table a proposal / table a motion / table a bill",
+      "example": "As far as it goes, this has much in common with proposals tabled by “happiness” advocates.",
+      "sentenceId": "s17",
+      "isCore": true,
+      "note": "table 作动词是英式用法，意为“提交讨论、正式提出”，本句 proposals tabled by “happiness” advocates 即“幸福倡导者提交的提案”。美式英语中 table 常指“搁置、推迟讨论”，与英式含义相反，是高频易混考点。",
+      "expansionGroups": [
+        {
+          "kind": "confusable",
+          "title": "英美差异（易混）",
+          "items": [
+            {
+              "term": "table (AmE)",
+              "pos": "v.",
+              "meaningEn": "to postpone discussion of a proposal until a later time",
+              "zhHint": "（美）搁置；推迟讨论"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "put forward",
+              "pos": "phrase",
+              "meaningEn": "to offer an idea or plan for other people to consider",
+              "zhHint": "提出（供考虑）"
+            },
+            {
+              "term": "propose",
+              "pos": "v.",
+              "meaningEn": "to formally suggest a plan or idea for discussion",
+              "zhHint": "提议；提出"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "table a bill",
+              "meaningEn": "to formally present a bill to a parliament for discussion",
+              "zhHint": "提交法案"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v31",
+      "term": "vastly",
+      "type": "word",
+      "pos": "adv.",
+      "ipa": "/ˈvɑːstli/",
+      "surfaceForms": ["vastly"],
+      "meaningInContext": "to a very great degree; by a very large amount",
+      "zhHint": "极大地；大幅度地",
+      "collocation": "vastly improved / vastly different / vastly increased",
+      "example": "Over and above a vastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.",
+      "sentenceId": "s21",
+      "isCore": true,
+      "note": "vastly 源自形容词 vast（巨大的），作副词表示程度“极大地”，常修饰过去分词或形容词；本句 vastly improved provision 即“大幅改善的供给”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "vast",
+              "pos": "adj.",
+              "meaningEn": "extremely large in size, amount, or degree",
+              "zhHint": "巨大的；辽阔的"
+            },
+            {
+              "term": "vastness",
+              "pos": "n.",
+              "meaningEn": "the quality of being extremely large",
+              "zhHint": "巨大；广阔"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "greatly",
+              "pos": "adv.",
+              "meaningEn": "to a large degree",
+              "zhHint": "极大地"
+            },
+            {
+              "term": "enormously",
+              "pos": "adv.",
+              "meaningEn": "to an extremely great degree",
+              "zhHint": "极其；非常"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v32",
+      "term": "therapeutic",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌθerəˈpjuːtɪk/",
+      "surfaceForms": ["therapeutic"],
+      "meaningInContext": "relating to the treatment of illness or mental health problems; having a healing effect",
+      "zhHint": "治疗的；有疗效的",
+      "collocation": "therapeutic mental healthcare / therapeutic effect / therapeutic intervention",
+      "example": "Over and above a vastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.",
+      "sentenceId": "s21",
+      "isCore": true,
+      "note": "therapeutic 由 therapy（治疗）+ 形容词后缀 -ic 构成；therapeutic mental healthcare 指“治疗性心理保健”，与后文 preventative measures（预防性措施）形成对照——一个重在治，一个重在防。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "therapy",
+              "pos": "n.",
+              "meaningEn": "treatment intended to relieve or heal a disorder",
+              "zhHint": "治疗；疗法"
+            },
+            {
+              "term": "therapist",
+              "pos": "n.",
+              "meaningEn": "a person trained to provide therapy",
+              "zhHint": "治疗师"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换（更简单的说法）",
+          "items": [
+            {
+              "term": "curative",
+              "pos": "adj.",
+              "meaningEn": "able to cure a disease or illness",
+              "zhHint": "治疗的；有疗效的"
+            },
+            {
+              "term": "healing",
+              "pos": "adj.",
+              "meaningEn": "having the power to restore health",
+              "zhHint": "有治疗作用的"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "readingQuestions": [
+    {
+      "id": "q51",
+      "number": 51,
+      "stem": "What does the passage say is the more recent thinking of economic growth?",
+      "stemZh": "文章认为关于经济增长的较新观念是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "It should be made sustainable.",
+          "textZh": "经济增长应当变得可持续。"
+        },
+        {
+          "label": "B",
+          "text": "It is vital to the future of humanity.",
+          "textZh": "经济增长对人类的未来至关重要。"
+        },
+        {
+          "label": "C",
+          "text": "It should be governments' chief concern.",
+          "textZh": "经济增长应当成为政府的首要关切。"
+        },
+        {
+          "label": "D",
+          "text": "It is an indicator of government performance.",
+          "textZh": "经济增长是政府表现的指标。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "定位 s2：Unlimited growth is not sustainable, and economic thinking is moving toward the idea that we should aim for sustainability in our economic models。题干 more recent thinking 对应 moving toward the idea，A 项的 made sustainable 对应 aim for sustainability。B 项偷换对象：原文说 a sustainable economy is vital to our future（可持续的经济），不是增长；C 项与 s1 的 should not be the primary goal 相反；D 项与 s1 的 is not a good indicator 相反。",
+      "sourceSentenceIds": ["s1", "s2", "s3"],
+      "wordCards": [
+        {
+          "term": "sustainability",
+          "surfaceForms": ["sustainability", "sustainable"],
+          "pos": "n.",
+          "ipa": "/səˌsteɪnəˈbɪləti/",
+          "meaningInContext": "the ability to continue over time without using up resources",
+          "zhHint": "可持续性",
+          "collocation": "aim for sustainability / sustainable growth",
+          "example": "It should be made sustainable.",
+          "note": "A 项 should be made sustainable 是原文 aim for sustainability 的同义改写。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "long-lasting",
+                  "pos": "adj.",
+                  "meaningEn": "continuing for a long time",
+                  "zhHint": "持久的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "vital",
+          "surfaceForms": ["vital"],
+          "pos": "adj.",
+          "ipa": "/ˈvaɪtl/",
+          "meaningInContext": "extremely important and necessary",
+          "zhHint": "至关重要的",
+          "collocation": "be vital to",
+          "example": "It is vital to the future of humanity.",
+          "note": "B 项的 vital 原词复现，但原文说的是 a sustainable economy is vital to our future，不是 growth；humanity 也把 our future 夸大为“全人类”。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "essential",
+                  "pos": "adj.",
+                  "meaningEn": "completely necessary",
+                  "zhHint": "必不可少的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "humanity",
+          "surfaceForms": ["humanity"],
+          "pos": "n.",
+          "ipa": "/hjuːˈmænəti/",
+          "meaningInContext": "all the people in the world",
+          "zhHint": "人类",
+          "collocation": "the future of humanity / all humanity",
+          "example": "It is vital to the future of humanity.",
+          "note": "B 项把原文的 our future（我们的未来）夸大为 the future of humanity（全人类的未来），属于范围扩大。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "humankind",
+                  "pos": "n.",
+                  "meaningEn": "all people",
+                  "zhHint": "人类"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "indicator",
+          "surfaceForms": ["indicator"],
+          "pos": "n.",
+          "ipa": "/ˈɪndɪkeɪtə(r)/",
+          "meaningInContext": "a sign or measure that shows a condition",
+          "zhHint": "指标",
+          "collocation": "an indicator of",
+          "example": "It is an indicator of government performance.",
+          "note": "D 项 indicator 原词复现，但原文明确说 GDP growth is not a good indicator，D 把否定说成了肯定。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "sign",
+                  "pos": "n.",
+                  "meaningEn": "something that shows a fact exists",
+                  "zhHint": "迹象"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "stem": "Why are some people opposed to the idea that governments should focus on happiness?",
+      "stemZh": "为什么有些人反对政府应关注幸福这一观点？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Governments cannot impose happiness on citizens.",
+          "textZh": "政府无法把幸福强加给公民。"
+        },
+        {
+          "label": "B",
+          "text": "People's happiness is built upon their own endeavor.",
+          "textZh": "人们的幸福建立在自己的努力之上。"
+        },
+        {
+          "label": "C",
+          "text": "Happiness means different things to different people.",
+          "textZh": "幸福对不同的人意味着不同的东西。"
+        },
+        {
+          "label": "D",
+          "text": "Happiness depends on sustainable economic growth.",
+          "textZh": "幸福取决于可持续的经济增长。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "定位 s4-s8：批评者担心 happiness 如何衡量；它是 fleeting and subjective 的心理状态；不同的人体验不同；即便作最宽泛解释，people want different things。C 项“幸福因人而异”正是这些论据的概括。A 项是 s9 作者的让步（Of course, governments cannot impose...），不是批评者反对的理由，属于张冠李戴；B 项 own endeavor 原文未提；D 项把 sustainable economic growth 硬塞进来，原文没有这层因果。",
+      "sourceSentenceIds": ["s4", "s5", "s6", "s7", "s8", "s9"],
+      "wordCards": [
+        {
+          "term": "opposed",
+          "surfaceForms": ["opposed", "oppose", "opposes", "opposing"],
+          "pos": "adj./v.",
+          "ipa": "/əˈpəʊzd/",
+          "meaningInContext": "disagreeing with or against something",
+          "zhHint": "反对的",
+          "collocation": "be opposed to / oppose an idea",
+          "example": "Why are some people opposed to the idea that governments should focus on happiness?",
+          "note": "题干 be opposed to 对应原文 has its critics；oppose 是动词“反对”，be opposed to 是形容词化的被动结构。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "against",
+                  "pos": "prep.",
+                  "meaningEn": "opposed to",
+                  "zhHint": "反对"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "impose",
+          "surfaceForms": ["impose", "imposes", "imposed"],
+          "pos": "v.",
+          "ipa": "/ɪmˈpəʊz/",
+          "meaningInContext": "to force something on someone",
+          "zhHint": "强加",
+          "collocation": "impose sth on sb",
+          "example": "Governments cannot impose happiness on citizens.",
+          "note": "A 项 governments cannot impose happiness 出自 s9，是作者承认的困难，不是批评者反对“关注幸福”的理由。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "force",
+                  "pos": "v.",
+                  "meaningEn": "to make someone accept something",
+                  "zhHint": "强迫"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "endeavor",
+          "surfaceForms": ["endeavor", "endeavors", "endeavour"],
+          "pos": "n.",
+          "ipa": "/ɪnˈdevə(r)/",
+          "meaningInContext": "an attempt or effort",
+          "zhHint": "努力",
+          "collocation": "one's own endeavor / make an endeavor",
+          "example": "People's happiness is built upon their own endeavor.",
+          "note": "B 项的 own endeavor 是原文没有的内容，属于无中生有。endeavour 是英式拼写。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "effort",
+                  "pos": "n.",
+                  "meaningEn": "an attempt to do something",
+                  "zhHint": "努力"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "subjective",
+          "surfaceForms": ["subjective"],
+          "pos": "adj.",
+          "ipa": "/səbˈdʒektɪv/",
+          "meaningInContext": "based on personal feelings rather than facts",
+          "zhHint": "主观的",
+          "collocation": "a subjective state / subjective judgment",
+          "example": "Happiness means different things to different people.",
+          "note": "C 项的依据是 s6-s8：幸福是 fleeting and subjective 的状态，不同人体验不同、想要的东西不同。",
+          "expansionGroups": [
+            {
+              "kind": "antonym",
+              "title": "反义对照",
+              "items": [
+                {
+                  "term": "objective",
+                  "pos": "adj.",
+                  "meaningEn": "based on facts",
+                  "zhHint": "客观的"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "stem": "What does philosopher Julian Baggini suggest governments do in a recently published article?",
+      "stemZh": "哲学家朱利安·巴吉尼在最近发表的文章中建议政府做什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Try to reduce inequality between the rich and the poor.",
+          "textZh": "努力缩小贫富之间的不平等。"
+        },
+        {
+          "label": "B",
+          "text": "Provide people with access to resources for a better life.",
+          "textZh": "为人们提供获取改善生活所需资源的机会。"
+        },
+        {
+          "label": "C",
+          "text": "Change people's behaviors to put social wealth to better use.",
+          "textZh": "改变人们的行为，以更好地利用社会财富。"
+        },
+        {
+          "label": "D",
+          "text": "Make use of advanced technologies to improve people's lives.",
+          "textZh": "利用先进技术改善人们的生活。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "定位 s13-s16：Baggini 建议 focus on “real wealth”；Access is key；people do not need to own, but rather access things that enable them to live well；关注资源获取 could help reduce inequality。B 项 provide people with access to resources 是原文的同义改写。A 项把“有助于减少不平等”的结果当成了建议本身；C 项把 changes in social behavior enable us... 说成政府应改变人们的行为；D 项把 technological advances 这一背景当成建议，均属偷换。",
+      "sourceSentenceIds": ["s13", "s14", "s15", "s16"],
+      "wordCards": [
+        {
+          "term": "access",
+          "surfaceForms": ["access", "accesses"],
+          "pos": "n./v.",
+          "ipa": "/ˈækses/",
+          "meaningInContext": "the opportunity to use or get something",
+          "zhHint": "获取；使用机会",
+          "collocation": "access to resources / have access to",
+          "example": "Provide people with access to resources for a better life.",
+          "note": "B 项的 access to resources 直接对应原文 Access is key 与 access things that enable them to live well。",
+          "expansionGroups": [
+            {
+              "kind": "collocation",
+              "title": "高频搭配",
+              "items": [
+                {
+                  "term": "have access to",
+                  "meaningEn": "to be able to use something",
+                  "zhHint": "可以使用"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "inequality",
+          "surfaceForms": ["inequality"],
+          "pos": "n.",
+          "ipa": "/ˌɪnɪˈkwɒləti/",
+          "meaningInContext": "an unfair difference in wealth or opportunities",
+          "zhHint": "不平等",
+          "collocation": "reduce inequality",
+          "example": "Try to reduce inequality between the rich and the poor.",
+          "note": "A 项的 reduce inequality 在原文中是“关注资源获取”可能带来的结果（could help reduce inequality），不是 Baggini 建议政府直接去做的事。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "gap",
+                  "pos": "n.",
+                  "meaningEn": "a difference between two groups",
+                  "zhHint": "差距"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "resources",
+          "surfaceForms": ["resources", "resource"],
+          "pos": "n.",
+          "ipa": "/rɪˈsɔːsɪz/",
+          "meaningInContext": "things that can be used to help people live better",
+          "zhHint": "资源",
+          "collocation": "access to resources / natural resources",
+          "example": "Provide people with access to resources for a better life.",
+          "note": "B 项的 resources 对应原文 things that enable them to live well 与 the resources people need to live better lives。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "assets",
+                  "pos": "n.",
+                  "meaningEn": "valuable things that can be used",
+                  "zhHint": "资产；资源"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "stem": "Why does the WHO feel the need to appeal to the economic benefits of improving mental health to justify its recommendations?",
+      "stemZh": "为什么世卫组织觉得有必要借助改善心理健康的经济效益来证明其建议的合理性？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Mental health programs cannot be executed without GDP growth.",
+          "textZh": "没有 GDP 增长，心理健康项目就无法执行。"
+        },
+        {
+          "label": "B",
+          "text": "Psychological interventions are conducive to people's wellbeing.",
+          "textZh": "心理干预有助于人们的福祉。"
+        },
+        {
+          "label": "C",
+          "text": "Poor mental health is detrimental to a nation's economic system.",
+          "textZh": "心理健康状况不佳会损害一个国家的经济体系。"
+        },
+        {
+          "label": "D",
+          "text": "Governments still take economic development as their priority.",
+          "textZh": "政府仍然把经济发展作为优先事项。"
+        }
+      ],
+      "answer": "D",
+      "explanation": "定位 s23-s24：WHO 需要 appeal to the economic benefits... to persuade governments；原因是 As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity。D 项“政府仍以经济发展为优先”正是这一原因。A 项把“借助经济效益”曲解为“没有 GDP 增长就无法执行”，原文无此条件；B 项本身符合原文（心理干预有益），但答非所问，它解释的是“为什么值得做”，不是“为什么 WHO 要诉诸经济效益”；C 项把原文“对 wellbeing 有害”偷换成“对国家经济体系有害”。",
+      "sourceSentenceIds": ["s23", "s24"],
+      "wordCards": [
+        {
+          "term": "appeal to",
+          "surfaceForms": ["appeal to", "appeals to", "appealed to"],
+          "pos": "phrase",
+          "meaningInContext": "to use something as a reason or support",
+          "zhHint": "诉诸；借助",
+          "collocation": "appeal to the economic benefits",
+          "example": "Why does the WHO feel the need to appeal to the economic benefits of improving mental health?",
+          "note": "题干直接复现 s23 的 appeal to the economic benefits of improving mental health。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "rely on",
+                  "pos": "phrase",
+                  "meaningEn": "to depend on something",
+                  "zhHint": "依靠"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "justify",
+          "surfaceForms": ["justify", "justifies", "justified"],
+          "pos": "v.",
+          "ipa": "/ˈdʒʌstɪfaɪ/",
+          "meaningInContext": "to show that something is reasonable",
+          "zhHint": "证明……合理",
+          "collocation": "justify its recommendations",
+          "example": "Why does the WHO feel the need to appeal to the economic benefits to justify its recommendations?",
+          "note": "原文 the cost of taking proposed measures is justified 是被动形式，意为“成本是合理的”。",
+          "expansionGroups": [
+            {
+              "kind": "form",
+              "title": "词形家族",
+              "items": [
+                {
+                  "term": "justification",
+                  "pos": "n.",
+                  "meaningEn": "a good reason for something",
+                  "zhHint": "正当理由"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "conducive",
+          "surfaceForms": ["conducive"],
+          "pos": "adj.",
+          "ipa": "/kənˈdjuːsɪv/",
+          "meaningInContext": "helping to make something happen",
+          "zhHint": "有助于……的",
+          "collocation": "be conducive to",
+          "example": "Psychological interventions are conducive to people's wellbeing.",
+          "note": "B 项 conducive to wellbeing 与原文意思相近，但答非所问：它说明心理干预有好处，不解释 WHO 为什么必须诉诸经济效益。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "helpful",
+                  "pos": "adj.",
+                  "meaningEn": "making something easier or better",
+                  "zhHint": "有帮助的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "detrimental",
+          "surfaceForms": ["detrimental"],
+          "pos": "adj.",
+          "ipa": "/ˌdetrɪˈmentl/",
+          "meaningInContext": "causing harm",
+          "zhHint": "有害的",
+          "collocation": "be detrimental to",
+          "example": "Poor mental health is detrimental to a nation's economic system.",
+          "note": "C 项偷换宾语：原文说 poor mental health is more detrimental to wellbeing than poverty，危害的是 wellbeing，不是国家的经济体系。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "harmful",
+                  "pos": "adj.",
+                  "meaningEn": "causing harm",
+                  "zhHint": "有害的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "priority",
+          "surfaceForms": ["priority"],
+          "pos": "n.",
+          "ipa": "/praɪˈɒrəti/",
+          "meaningInContext": "something treated as more important than others",
+          "zhHint": "优先事项",
+          "collocation": "take priority / top priority",
+          "example": "Governments still take economic development as their priority.",
+          "note": "D 项直接对应 s24 的 As long as the economy is their priority。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "top concern",
+                  "pos": "phrase",
+                  "meaningEn": "the most important thing",
+                  "zhHint": "首要关切"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "stem": "What message does the author try to convey at the end of the passage?",
+      "stemZh": "作者在文章结尾试图传达什么信息？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Governments' goal should be prosperity-driven.",
+          "textZh": "政府的目标应当以繁荣为导向。"
+        },
+        {
+          "label": "B",
+          "text": "Governments' goal should be people-oriented.",
+          "textZh": "政府的目标应当以人为本。"
+        },
+        {
+          "label": "C",
+          "text": "Governments should consider citizens' views in decision-making.",
+          "textZh": "政府应在决策中考虑公民的意见。"
+        },
+        {
+          "label": "D",
+          "text": "Governments should set sustained productivity as their top priority.",
+          "textZh": "政府应把持续的生产力作为首要任务。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "定位 s25：To demand that governments set the “happiness” of citizens as their highest priority is to demand that they view citizens as ends in themselves。作者主张政府以公民幸福为最高优先、把公民视为目的本身，即以人为本（people-oriented）。A 项 prosperity-driven 仍偏向经济繁荣，与作者批评的思路接近；C 项是典型的“听起来正确”的干扰项：consider citizens' views in decision-making 讲的是决策程序（听取公民意见），而末句讲的是政府目标的价值取向——把公民幸福当作最高优先、把公民视为目的本身；原文全篇没有出现 views、opinions、consult、decision-making 等表述，C 把“以人为本”偷换成了“听取意见”，属于无中生有；D 项是 s24 所描述的“以经济为优先”的政府做法，恰是作者不赞成的。",
+      "sourceSentenceIds": ["s24", "s25"],
+      "wordCards": [
+        {
+          "term": "convey",
+          "surfaceForms": ["convey", "conveys", "conveyed"],
+          "pos": "v.",
+          "ipa": "/kənˈveɪ/",
+          "meaningInContext": "to communicate an idea or feeling",
+          "zhHint": "传达",
+          "collocation": "convey a message / convey an idea",
+          "example": "What message does the author try to convey at the end of the passage?",
+          "note": "题干 convey a message 是主旨题常见问法，答案要回到末句作者的态度。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "communicate",
+                  "pos": "v.",
+                  "meaningEn": "to make an idea understood",
+                  "zhHint": "传达"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "people-oriented",
+          "surfaceForms": ["people-oriented"],
+          "pos": "adj.",
+          "meaningInContext": "focused on the needs and interests of ordinary people",
+          "zhHint": "以人为本的",
+          "collocation": "a people-oriented policy",
+          "example": "Governments' goal should be people-oriented.",
+          "note": "B 项 people-oriented 对应末句 view citizens as ends in themselves（把公民视为目的本身）。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "citizen-centered",
+                  "pos": "adj.",
+                  "meaningEn": "focused on citizens' needs",
+                  "zhHint": "以公民为中心的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "prosperity-driven",
+          "surfaceForms": ["prosperity-driven"],
+          "pos": "adj.",
+          "meaningInContext": "guided mainly by the goal of economic prosperity",
+          "zhHint": "以繁荣为导向的",
+          "collocation": "a prosperity-driven policy",
+          "example": "Governments' goal should be prosperity-driven.",
+          "note": "A 项仍以 prosperity 为核心，和作者批评的“经济优先”思路接近，不是末句主张。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换",
+              "items": [
+                {
+                  "term": "growth-driven",
+                  "pos": "adj.",
+                  "meaningEn": "guided mainly by economic growth",
+                  "zhHint": "以增长为导向的"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "term": "sustained productivity",
+          "surfaceForms": ["sustained productivity"],
+          "pos": "phrase",
+          "meaningInContext": "the ability to keep producing goods or work over time",
+          "zhHint": "持续的生产力",
+          "collocation": "ensure sustained productivity",
+          "example": "Governments should set sustained productivity as their top priority.",
+          "note": "D 项出自 s24：只要经济是优先事项，政府只需 ensuring citizens' continued productivity；这是作者批评的做法，不是主张。",
+          "expansionGroups": [
+            {
+              "kind": "synonym",
+              "title": "近义替换（更简单的说法）",
+              "items": [
+                {
+                  "term": "continued output",
+                  "pos": "phrase",
+                  "meaningEn": "the amount continually produced",
+                  "zhHint": "持续产出"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "GDP growth should be the primary goal of governments.",
+        "answer": false,
+        "evidenceSentenceId": "s1",
+        "explanation": "定位 s1：GDP growth is not a good indicator... and should not be the primary goal of governments。陈述与原文相反。"
+      },
+      {
+        "id": "tf2",
+        "statement": "Recent economic thinking is moving toward sustainability in economic models.",
+        "answer": true,
+        "evidenceSentenceId": "s2",
+        "explanation": "定位 s2：economic thinking is moving toward the idea that we should aim for sustainability in our economic models。陈述是原文的同义概括。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Critics of the happiness agenda mainly doubt whether happiness can be measured.",
+        "answer": true,
+        "evidenceSentenceId": "s5",
+        "explanation": "定位 s4-s8：The idea that governments should focus on happiness has its critics. There are concerns about how happiness can be measured，并进一步指出幸福是 fleeting and subjective 的状态、因人而异。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Julian Baggini suggests people should own more goods in order to live well.",
+        "answer": false,
+        "evidenceSentenceId": "s14",
+        "explanation": "定位 s14：people do not need to own, but rather access things that enable them to live well。原文强调“获取/使用”而非“拥有更多”，陈述与原文相反。"
+      },
+      {
+        "id": "tf5",
+        "statement": "The WHO appeals to economic benefits because governments still put the economy first.",
+        "answer": true,
+        "evidenceSentenceId": "s24",
+        "explanation": "定位 s23-s24：WHO 需要 appeal to the economic benefits 来说服政府；As long as the economy is their priority, governments need go no further than ensuring citizens' continued productivity。陈述与原文一致。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "GDP growth is not a good ______ of how well a country is performing.",
+        "answer": "indicator",
+        "acceptedAnswers": ["indicator"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s1",
+        "explanation": "a good indicator of... 表示“衡量……的好指标”；冠词 a 后接单数名词 indicator。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "Economic thinking is moving toward the idea that we should aim for ______ in our economic models.",
+        "answer": "sustainability",
+        "acceptedAnswers": ["sustainability"],
+        "wordId": "v03",
+        "evidenceSentenceId": "s2",
+        "explanation": "aim for 后接名词；sustainability 是 sustainable 的名词形式，表示“可持续性”。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Of course, governments cannot ______ life satisfaction on citizens.",
+        "answer": "impose",
+        "acceptedAnswers": ["impose"],
+        "wordId": "v11",
+        "evidenceSentenceId": "s9",
+        "explanation": "情态动词 cannot 后接动词原形；impose sth on sb 表示“把……强加给某人”。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "The WHO recommends establishing institutions that ______ community participation.",
+        "answer": "facilitate",
+        "acceptedAnswers": ["facilitate"],
+        "wordId": "v24",
+        "evidenceSentenceId": "s22",
+        "explanation": "that 引导定语从句修饰 institutions，先行词为复数，谓语用动词原形 facilitate；facilitate 表示“促进、使便利”。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "As long as the economy is their ______, governments need go no further than ensuring citizens' continued productivity.",
+        "answer": "priority",
+        "acceptedAnswers": ["priority"],
+        "wordId": "v27",
+        "evidenceSentenceId": "s24",
+        "explanation": "their 后接名词；priority 表示“优先事项”，the economy is their priority 即“经济是他们的优先事项”。"
+      }
+    ],
+    "wordBank": ["indicator", "sustainability", "impose", "facilitate", "priority"]
+  }
+}

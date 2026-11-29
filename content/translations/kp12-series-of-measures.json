@@ -1,0 +1,758 @@
+{
+  "id": "kp12-series-of-measures",
+  "category": "措施与实施",
+  "title": "必考点 12｜「采取 / 出台一系列措施」",
+  "pattern": "take a series of measures to do / introduce a series of policies / implement / establish",
+  "image": "/translations/kp12-00.png",
+  "rule": "固定搭配：take a series of measures to do（采取措施）；introduce a series of policies（出台政策）；implement 实施；establish 制定 / 建立（标准、体系）。「为应对……」把目的状语提前：To address the challenges posed by ...。a series of 后接复数名词，且 series 单复数同形。「采取了 / 出台了」用现在完成时 have/has taken / has introduced。",
+  "pitfalls": [
+    "a series of + 复数名词：a series of measures / policies，series 本身不加 s",
+    "「采取措施」是 take measures，不用 take measure / do measures",
+    "「出台政策」用 introduce / issue，不用 open",
+    "目的状语用 to do / in order to do，不写 for + 动词原形",
+    "「采取了」配现在完成时 has taken / have taken"
+  ],
+  "examples": [
+    {
+      "id": "kp12-e01",
+      "title": null,
+      "sourceZh": "中国采取了一系列措施改善生态环境。",
+      "image": "/translations/kp12-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e01-s1",
+          "zh": "中国采取了一系列措施改善生态环境。",
+          "reference": "China has taken a series of measures to improve the ecological environment.",
+          "focus": "has taken a series of measures to do",
+          "note": "课件给的完整原句；to improve 是目的状语。",
+          "wordCards": [
+            {
+              "term": "series",
+              "pos": "n.",
+              "meaningInContext": "a number of similar things following one another",
+              "zhHint": "一系列",
+              "collocation": "a series of measures / a series of policies",
+              "note": "a series of + 复数名词；series 单复数同形。",
+              "surfaceForms": [
+                "series"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            },
+            {
+              "term": "ecological",
+              "pos": "adj.",
+              "meaningInContext": "relating to the relations between organisms and their environment",
+              "zhHint": "生态的",
+              "collocation": "the ecological environment",
+              "note": "名词 ecology。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "ecologicaling",
+                "ecologicaled",
+                "ecologicals",
+                "ecological"
+              ]
+            },
+            {
+              "term": "environment",
+              "pos": "n.",
+              "meaningInContext": "the natural world and the conditions around us",
+              "zhHint": "环境",
+              "collocation": "the ecological environment / protect the environment",
+              "note": "与 ecological 搭配成「生态环境」。",
+              "surfaceForms": [
+                "environmenting",
+                "environmented",
+                "environments",
+                "environment"
+              ]
+            },
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp12-e02",
+      "title": null,
+      "sourceZh": "政府出台了一系列政策支持私营企业发展。",
+      "image": "/translations/kp12-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e02-s1",
+          "zh": "政府出台了一系列政策支持私营企业发展。",
+          "reference": "The government has introduced a series of policies to support the development of private enterprises.",
+          "focus": "introduce a series of policies to support",
+          "note": "「出台」用 introduce；与上一句同构，换动词和宾语即可。",
+          "wordCards": [
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "introduce",
+              "pos": "v.",
+              "meaningInContext": "to bring in a new policy, law or product",
+              "zhHint": "出台；引入",
+              "collocation": "introduce a series of policies",
+              "note": "「出台政策」用 introduce / issue，不用 open。",
+              "surfaceForms": [
+                "introducing",
+                "introduces",
+                "introduced",
+                "introduce"
+              ]
+            },
+            {
+              "term": "series",
+              "pos": "n.",
+              "meaningInContext": "a number of similar things following one another",
+              "zhHint": "一系列",
+              "collocation": "a series of measures / a series of policies",
+              "note": "a series of + 复数名词；series 单复数同形。",
+              "surfaceForms": [
+                "series"
+              ]
+            },
+            {
+              "term": "policy",
+              "pos": "n.",
+              "meaningInContext": "a plan of action chosen by a government or organisation",
+              "zhHint": "政策",
+              "collocation": "a series of policies / introduce policies",
+              "note": "可数，a series of 后用复数。",
+              "surfaceForms": [
+                "policying",
+                "policyed",
+                "policies",
+                "policy"
+              ]
+            },
+            {
+              "term": "support",
+              "pos": "v.",
+              "meaningInContext": "to help something succeed",
+              "zhHint": "支持",
+              "collocation": "support the development of / support enterprises",
+              "note": "不定式 to support 表目的。",
+              "surfaceForms": [
+                "supporting",
+                "supported",
+                "supports",
+                "support"
+              ]
+            },
+            {
+              "term": "private",
+              "pos": "adj.",
+              "meaningInContext": "owned by individuals rather than the state",
+              "zhHint": "私营的；私人的",
+              "collocation": "the private economy / private enterprises",
+              "note": "「私营经济」the private economy。",
+              "surfaceForms": [
+                "privating",
+                "privates",
+                "privated",
+                "private"
+              ]
+            },
+            {
+              "term": "enterprise",
+              "pos": "n.",
+              "meaningInContext": "a business company",
+              "zhHint": "企业",
+              "collocation": "private enterprises / small enterprises",
+              "note": "可数名词，用复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "enterprising",
+                "enterprises",
+                "enterprised",
+                "enterprise"
+              ]
+            },
+            {
+              "term": "development",
+              "pos": "n.",
+              "meaningInContext": "the process of growing or becoming more advanced",
+              "zhHint": "发展",
+              "collocation": "the development of / economic development",
+              "note": "「随着……的发展」用 with the development of，动词 develop 要名词化。",
+              "surfaceForms": [
+                "developmenting",
+                "developmented",
+                "developments",
+                "development"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp12-e03",
+      "title": null,
+      "sourceZh": "为应对人口老龄化带来的挑战，中国采取了一系列措施。",
+      "image": "/translations/kp12-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e03-s1",
+          "zh": "为应对人口老龄化带来的挑战，中国采取了一系列措施。",
+          "reference": "To address the challenges posed by an aging population, China has taken a series of measures.",
+          "focus": "目的状语提前 + posed by 后置定语",
+          "note": "「为应对」To address；「带来的挑战」用过去分词短语 posed by 作后置定语，比定语从句更简洁。",
+          "wordCards": [
+            {
+              "term": "address",
+              "pos": "v.",
+              "meaningInContext": "to deal with a problem or challenge",
+              "zhHint": "应对；处理",
+              "collocation": "address the challenges / address a problem",
+              "note": "「为应对……」To address ...，不是 address to。",
+              "surfaceForms": [
+                "addressing",
+                "addresses",
+                "addressed",
+                "address"
+              ]
+            },
+            {
+              "term": "challenge",
+              "pos": "n.",
+              "meaningInContext": "a difficult task that tests ability",
+              "zhHint": "挑战",
+              "collocation": "pose challenges / meet a challenge",
+              "note": "过去分词 posed by 作后置定语。",
+              "surfaceForms": [
+                "challenging",
+                "challenges",
+                "challenged",
+                "challenge"
+              ]
+            },
+            {
+              "term": "pose",
+              "pos": "v.",
+              "meaningInContext": "to create or present a difficulty",
+              "zhHint": "造成；提出",
+              "collocation": "challenges posed by",
+              "note": "posed by ... = 由……带来的。",
+              "surfaceForms": [
+                "posing",
+                "posed",
+                "poses",
+                "pose"
+              ]
+            },
+            {
+              "term": "aging",
+              "pos": "adj.",
+              "meaningInContext": "becoming old; relating to old age",
+              "zhHint": "老龄化的",
+              "collocation": "an aging population / aging society",
+              "note": "「人口老龄化」an aging population。",
+              "surfaceForms": [
+                "aginging",
+                "aginged",
+                "agings",
+                "aging"
+              ]
+            },
+            {
+              "term": "population",
+              "pos": "n.",
+              "meaningInContext": "all the people living in a place",
+              "zhHint": "人口",
+              "collocation": "an aging population / a large population",
+              "note": "不可数集体名词。",
+              "surfaceForms": [
+                "populationing",
+                "populationed",
+                "populations",
+                "population"
+              ]
+            },
+            {
+              "term": "series",
+              "pos": "n.",
+              "meaningInContext": "a number of similar things following one another",
+              "zhHint": "一系列",
+              "collocation": "a series of measures / a series of policies",
+              "note": "a series of + 复数名词；series 单复数同形。",
+              "surfaceForms": [
+                "series"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp12-e04",
+      "title": null,
+      "sourceZh": "政府制定了一系列标准，以提高养老服务质量。",
+      "image": "/translations/kp12-01.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e04-s1",
+          "zh": "政府制定了一系列标准，以提高养老服务质量。",
+          "reference": "The government has established a series of standards to improve the quality of elderly care services.",
+          "focus": "establish a series of standards to improve",
+          "note": "课件只给中文（截图底部被裁），译文为补全；「制定标准」用 establish standards，比 set 更正式。",
+          "wordCards": [
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "establish",
+              "pos": "v.",
+              "meaningInContext": "to set up or create something lasting",
+              "zhHint": "制定；建立",
+              "collocation": "establish standards / establish a system",
+              "note": "「制定标准」用 establish，比 make 正式。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "establishing",
+                "establishes",
+                "established",
+                "establish"
+              ]
+            },
+            {
+              "term": "series",
+              "pos": "n.",
+              "meaningInContext": "a number of similar things following one another",
+              "zhHint": "一系列",
+              "collocation": "a series of measures / a series of policies",
+              "note": "a series of + 复数名词；series 单复数同形。",
+              "surfaceForms": [
+                "series"
+              ]
+            },
+            {
+              "term": "standard",
+              "pos": "n.",
+              "meaningInContext": "a level of quality accepted as a norm",
+              "zhHint": "标准",
+              "collocation": "establish a series of standards",
+              "note": "可数，用复数。",
+              "surfaceForms": [
+                "standarding",
+                "standarded",
+                "standards",
+                "standard"
+              ]
+            },
+            {
+              "term": "quality",
+              "pos": "n.",
+              "meaningInContext": "how good something is",
+              "zhHint": "质量",
+              "collocation": "the quality of services / high quality",
+              "note": "「服务质量」the quality of services。",
+              "surfaceForms": [
+                "qualitying",
+                "qualities",
+                "qualityed",
+                "quality"
+              ]
+            },
+            {
+              "term": "elderly",
+              "pos": "adj.",
+              "meaningInContext": "relating to old people",
+              "zhHint": "老年的；养老的",
+              "collocation": "elderly care services",
+              "note": "「养老服务」elderly care services。",
+              "surfaceForms": [
+                "elderlying",
+                "elderlies",
+                "elderlyed",
+                "elderly"
+              ]
+            },
+            {
+              "term": "service",
+              "pos": "n.",
+              "meaningInContext": "work that helps or supports the public",
+              "zhHint": "服务",
+              "collocation": "elderly care services / public services",
+              "note": "常用复数。",
+              "surfaceForms": [
+                "servicing",
+                "services",
+                "serviced",
+                "service"
+              ]
+            },
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp12-e05",
+      "title": null,
+      "sourceZh": "当地政府采取了多种措施加强森林资源保护。",
+      "image": "/translations/kp12-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e05-s1",
+          "zh": "当地政府采取了多种措施加强森林资源保护。",
+          "reference": "Local governments have taken various measures to strengthen the protection of forest resources.",
+          "focus": "various measures to strengthen the protection of",
+          "note": "课件旁注了 conservation（比 protection 更书面），可替换成 forest conservation；主语复数用 have taken。",
+          "wordCards": [
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            },
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "various",
+              "pos": "adj.",
+              "meaningInContext": "of several different kinds",
+              "zhHint": "多种的",
+              "collocation": "various styles / various measures",
+              "note": "后接复数名词。",
+              "surfaceForms": [
+                "variousing",
+                "varioused",
+                "variouses",
+                "various"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            },
+            {
+              "term": "strengthen",
+              "pos": "v.",
+              "meaningInContext": "to make something stronger",
+              "zhHint": "加强",
+              "collocation": "strengthen the protection of",
+              "note": "后接名词短语，不接动词原形。",
+              "surfaceForms": [
+                "strengthening",
+                "strengthened",
+                "strengthens",
+                "strengthen"
+              ]
+            },
+            {
+              "term": "forest",
+              "pos": "n.",
+              "meaningInContext": "a large area covered with trees",
+              "zhHint": "森林",
+              "collocation": "forest resources / forest protection",
+              "note": "作定语用单数。",
+              "surfaceForms": [
+                "foresting",
+                "forested",
+                "forests",
+                "forest"
+              ]
+            },
+            {
+              "term": "resource",
+              "pos": "n.",
+              "meaningInContext": "a supply of something useful",
+              "zhHint": "资源",
+              "collocation": "forest resources / natural resources",
+              "note": "常用复数。",
+              "surfaceForms": [
+                "resourcing",
+                "resources",
+                "resourced",
+                "resource"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "conservation",
+                      "pos": "n.",
+                      "meaningEn": "the protection of natural resources",
+                      "zhHint": "（资源）保护"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp12-e06",
+      "title": null,
+      "sourceZh": "铁路建设者采取了严格措施，尽量减少工程对生态环境的影响。",
+      "image": "/translations/kp12-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp12-e06-s1",
+          "zh": "铁路建设者采取了严格措施，尽量减少工程对生态环境的影响。",
+          "reference": "Railway builders have taken strict measures to reduce the influence of projects on the ecological environment as much as possible.",
+          "focus": "take strict measures to reduce ... as much as possible",
+          "note": "课件高亮了 as much as possible；「对……的影响」the influence of A on B，介词用 on。",
+          "wordCards": [
+            {
+              "term": "railway",
+              "pos": "n.",
+              "meaningInContext": "a track system for trains",
+              "zhHint": "铁路",
+              "collocation": "railway builders / railway construction",
+              "note": "作定语用单数。",
+              "surfaceForms": [
+                "railwaying",
+                "railwayed",
+                "railways",
+                "railway"
+              ]
+            },
+            {
+              "term": "builder",
+              "pos": "n.",
+              "meaningInContext": "a person or company that constructs something",
+              "zhHint": "建设者",
+              "collocation": "railway builders",
+              "note": "复数主语配 have taken。",
+              "surfaceForms": [
+                "buildering",
+                "buildered",
+                "builders",
+                "builder"
+              ]
+            },
+            {
+              "term": "strict",
+              "pos": "adj.",
+              "meaningInContext": "demanding that rules are followed exactly",
+              "zhHint": "严格的",
+              "collocation": "take strict measures / strict rules",
+              "note": "修饰 measures。",
+              "surfaceForms": [
+                "stricting",
+                "stricted",
+                "stricts",
+                "strict"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            },
+            {
+              "term": "reduce",
+              "pos": "v.",
+              "meaningInContext": "to make something smaller or less",
+              "zhHint": "减少",
+              "collocation": "reduce the influence of / reduce costs",
+              "note": "目的状语 to reduce。",
+              "surfaceForms": [
+                "reducing",
+                "reduces",
+                "reduced",
+                "reduce"
+              ]
+            },
+            {
+              "term": "influence",
+              "pos": "n.",
+              "meaningInContext": "the power to affect people or events",
+              "zhHint": "影响力",
+              "collocation": "international influence / have an influence on",
+              "note": "「影响力的增强」用 the growth of ... influence，不必另译动词。",
+              "surfaceForms": [
+                "influencing",
+                "influences",
+                "influenced",
+                "influence"
+              ]
+            },
+            {
+              "term": "ecological",
+              "pos": "adj.",
+              "meaningInContext": "relating to the relations between organisms and their environment",
+              "zhHint": "生态的",
+              "collocation": "the ecological environment",
+              "note": "名词 ecology。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "ecologicaling",
+                "ecologicaled",
+                "ecologicals",
+                "ecological"
+              ]
+            },
+            {
+              "term": "environment",
+              "pos": "n.",
+              "meaningInContext": "the natural world and the conditions around us",
+              "zhHint": "环境",
+              "collocation": "the ecological environment / protect the environment",
+              "note": "与 ecological 搭配成「生态环境」。",
+              "surfaceForms": [
+                "environmenting",
+                "environmented",
+                "environments",
+                "environment"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

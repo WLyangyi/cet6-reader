@@ -1,0 +1,506 @@
+{
+  "id": "kp16-by-to-thus",
+  "category": "方式与目的",
+  "title": "必考点 16｜「通过…… / 为了…… / 从而……」",
+  "pattern": "By doing / through doing / via doing；To do / in order to do；thus / thereby doing",
+  "image": "/translations/kp16-00.jpg",
+  "rule": "「通过……」用 By / through / via + 动名词（doing），作方式状语放句首，后面主句照常要有主语和谓语；「为了……」用 To do / in order to do 作目的状语；「从而……」用 thus / thereby + doing 或 so that 从句。注意 by 后不能接句子，中文里带主语的「通过政府采取措施」要名词化（by taking various measures）或改从句。",
+  "pitfalls": [
+    "by / through / via 后接动名词或名词，不接句子：By taking various measures ✓ / By China takes measures ✗",
+    "「为了」后接动词原形，不写 for + doing",
+    "方式状语后主句不能缺主语",
+    "「从而」别写成 so（so 表结果），用 thus / thereby + doing",
+    "与必考点 12 联动：采取多种措施 → taking various measures"
+  ],
+  "examples": [
+    {
+      "id": "kp16-e01",
+      "title": null,
+      "sourceZh": "通过采取多种措施，中国的生态环境得到明显改善。",
+      "image": "/translations/kp16-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp16-e01-s1",
+          "zh": "通过采取多种措施，中国的生态环境得到明显改善。",
+          "reference": "By taking various measures, China has significantly improved its ecological environment.",
+          "focus": "By + 动名词（方式状语）+ 现在完成时主句",
+          "note": "中文「得到改善」看似被动，课件给的是主动 has significantly improved；by 短语后必须补出主语 China。",
+          "wordCards": [
+            {
+              "term": "take",
+              "pos": "v.",
+              "meaningInContext": "to carry out an action",
+              "zhHint": "采取；拿",
+              "collocation": "take measures / taking various measures",
+              "note": "不规则变化 take / took / taken；「采取措施」take measures。",
+              "surfaceForms": [
+                "taking",
+                "takes",
+                "taken",
+                "taked",
+                "took",
+                "take"
+              ]
+            },
+            {
+              "term": "various",
+              "pos": "adj.",
+              "meaningInContext": "of several different kinds",
+              "zhHint": "多种的",
+              "collocation": "various styles / various measures",
+              "note": "后接复数名词。",
+              "surfaceForms": [
+                "variousing",
+                "varioused",
+                "variouses",
+                "various"
+              ]
+            },
+            {
+              "term": "measure",
+              "pos": "n.",
+              "meaningInContext": "an action taken to achieve a purpose",
+              "zhHint": "措施",
+              "collocation": "take measures / various measures",
+              "note": "「采取措施」take measures，常复数。",
+              "surfaceForms": [
+                "measuring",
+                "measures",
+                "measured",
+                "measure"
+              ]
+            },
+            {
+              "term": "significantly",
+              "pos": "adv.",
+              "meaningInContext": "by a large or noticeable amount",
+              "zhHint": "大幅地；显著地",
+              "collocation": "increase significantly / significantly different",
+              "note": "修饰动词用副词。",
+              "surfaceForms": [
+                "significantlying",
+                "significantlyed",
+                "significantlies",
+                "significantly"
+              ]
+            },
+            {
+              "term": "ecological",
+              "pos": "adj.",
+              "meaningInContext": "relating to the relations between organisms and their environment",
+              "zhHint": "生态的",
+              "collocation": "the ecological environment",
+              "note": "名词 ecology。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "ecologicaling",
+                "ecologicaled",
+                "ecologicals",
+                "ecological"
+              ]
+            },
+            {
+              "term": "environment",
+              "pos": "n.",
+              "meaningInContext": "the natural world and the conditions around us",
+              "zhHint": "环境",
+              "collocation": "the ecological environment / protect the environment",
+              "note": "与 ecological 搭配成「生态环境」。",
+              "surfaceForms": [
+                "environmenting",
+                "environmented",
+                "environments",
+                "environment"
+              ]
+            },
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "通过采取多种措施",
+          "en": "By taking various measures",
+          "note": "by + 动名词作方式状语"
+        },
+        {
+          "chunk": "中国的生态环境",
+          "en": "China ... its ecological environment",
+          "note": "主句补出主语"
+        },
+        {
+          "chunk": "得到明显改善",
+          "en": "has significantly improved",
+          "note": "现在完成时主动语态"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp16-e02",
+      "title": null,
+      "sourceZh": "当地政府通过加强森林资源保护，促进了生态恢复。",
+      "image": "/translations/kp16-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp16-e02-s1",
+          "zh": "当地政府通过加强森林资源保护，促进了生态恢复。",
+          "reference": "By strengthening the protection of forest resources, local governments have promoted ecological restoration.",
+          "focus": "By strengthening ... + have promoted",
+          "note": "「加强……保护」strengthen the protection of；「生态恢复」ecological restoration。",
+          "wordCards": [
+            {
+              "term": "strengthen",
+              "pos": "v.",
+              "meaningInContext": "to make something stronger",
+              "zhHint": "加强",
+              "collocation": "strengthen the protection of",
+              "note": "后接名词短语，不接动词原形。",
+              "surfaceForms": [
+                "strengthening",
+                "strengthened",
+                "strengthens",
+                "strengthen"
+              ]
+            },
+            {
+              "term": "forest",
+              "pos": "n.",
+              "meaningInContext": "a large area covered with trees",
+              "zhHint": "森林",
+              "collocation": "forest resources / forest protection",
+              "note": "作定语用单数。",
+              "surfaceForms": [
+                "foresting",
+                "forested",
+                "forests",
+                "forest"
+              ]
+            },
+            {
+              "term": "resource",
+              "pos": "n.",
+              "meaningInContext": "a supply of something useful",
+              "zhHint": "资源",
+              "collocation": "forest resources / natural resources",
+              "note": "常用复数。",
+              "surfaceForms": [
+                "resourcing",
+                "resources",
+                "resourced",
+                "resource"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "conservation",
+                      "pos": "n.",
+                      "meaningEn": "the protection of natural resources",
+                      "zhHint": "（资源）保护"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            },
+            {
+              "term": "government",
+              "pos": "n.",
+              "meaningInContext": "the group of people who govern a country or region",
+              "zhHint": "政府",
+              "collocation": "the Chinese government / local governments",
+              "note": "单数机构用单数谓语 attaches，复数 governments 用 are paying。",
+              "surfaceForms": [
+                "governmenting",
+                "governmented",
+                "governments",
+                "government"
+              ]
+            },
+            {
+              "term": "promote",
+              "pos": "v.",
+              "meaningInContext": "to help something develop or become more popular",
+              "zhHint": "促进；推动",
+              "collocation": "promote exchanges / promote growth",
+              "note": "in 后接动名词 promoting。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "promoting",
+                "promoted",
+                "promotes",
+                "promote"
+              ]
+            },
+            {
+              "term": "restoration",
+              "pos": "n.",
+              "meaningInContext": "the process of returning something to its former state",
+              "zhHint": "恢复",
+              "collocation": "ecological restoration",
+              "note": "「生态恢复」ecological restoration。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "restorationing",
+                "restorationed",
+                "restorations",
+                "restoration"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp16-e03",
+      "title": null,
+      "sourceZh": "为了改善居民的生活环境，许多城市实施了老旧小区改造。",
+      "image": "/translations/kp16-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp16-e03-s1",
+          "zh": "为了改善居民的生活环境，许多城市实施了老旧小区改造。",
+          "reference": "To improve residents' living environment, many cities have renovated old residential communities.",
+          "focus": "To do 目的状语提前 + 现在完成时",
+          "note": "「老旧小区改造」renovate old residential communities；目的状语放句首时用逗号与主句隔开。",
+          "wordCards": [
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            },
+            {
+              "term": "resident",
+              "pos": "n.",
+              "meaningInContext": "a person who lives in a particular place",
+              "zhHint": "居民",
+              "collocation": "enable residents to / local residents",
+              "note": "复数作 enable 的宾语。",
+              "surfaceForms": [
+                "residenting",
+                "residented",
+                "residents",
+                "resident"
+              ]
+            },
+            {
+              "term": "living",
+              "pos": "adj.",
+              "meaningInContext": "relating to everyday life",
+              "zhHint": "生活的",
+              "collocation": "basic living needs / living environment",
+              "note": "作定语，不是动词。",
+              "surfaceForms": [
+                "livinging",
+                "livinged",
+                "livings",
+                "living"
+              ]
+            },
+            {
+              "term": "environment",
+              "pos": "n.",
+              "meaningInContext": "the natural world and the conditions around us",
+              "zhHint": "环境",
+              "collocation": "the ecological environment / protect the environment",
+              "note": "与 ecological 搭配成「生态环境」。",
+              "surfaceForms": [
+                "environmenting",
+                "environmented",
+                "environments",
+                "environment"
+              ]
+            },
+            {
+              "term": "renovate",
+              "pos": "v.",
+              "meaningInContext": "to repair and improve an old building",
+              "zhHint": "改造；翻新",
+              "collocation": "renovate old residential communities",
+              "note": "「老旧小区改造」renovate old residential communities。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "renovating",
+                "renovates",
+                "renovated",
+                "renovate"
+              ]
+            },
+            {
+              "term": "residential",
+              "pos": "adj.",
+              "meaningInContext": "used for living in",
+              "zhHint": "住宅的",
+              "collocation": "residential communities / a residential area",
+              "note": "修饰 communities。",
+              "surfaceForms": [
+                "residentialing",
+                "residentialed",
+                "residentials",
+                "residential"
+              ]
+            },
+            {
+              "term": "community",
+              "pos": "n.",
+              "meaningInContext": "a group of people living in one area",
+              "zhHint": "社区",
+              "collocation": "community life circle / local community",
+              "note": "作定语用单数。",
+              "surfaceForms": [
+                "communitying",
+                "communities",
+                "communityed",
+                "community"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp16-e04",
+      "title": null,
+      "sourceZh": "为了保障每个人都能接受教育，中国不断完善教育体系。",
+      "image": "/translations/kp16-00.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp16-e04-s1",
+          "zh": "为了保障每个人都能接受教育，中国不断完善教育体系。",
+          "reference": "To ensure that everyone has access to education, China has continuously improved its education system.",
+          "focus": "To ensure that + 从句（目的状语）",
+          "note": "课件只给中文（截图底部被裁），译文为补全；「每个人都能接受教育」用 ensure that ... has access to education。",
+          "wordCards": [
+            {
+              "term": "ensure",
+              "pos": "v.",
+              "meaningInContext": "to make certain that something happens",
+              "zhHint": "保障；确保",
+              "collocation": "ensure food security / ensure that ...",
+              "note": "to 后接动名词 ensuring。",
+              "surfaceForms": [
+                "ensuring",
+                "ensured",
+                "ensures",
+                "ensure"
+              ]
+            },
+            {
+              "term": "access",
+              "pos": "n.",
+              "meaningInContext": "the opportunity or right to use something",
+              "zhHint": "机会；使用权",
+              "collocation": "have access to education",
+              "note": "「能接受教育」has access to education。",
+              "surfaceForms": [
+                "accessing",
+                "accessed",
+                "accesses",
+                "access"
+              ]
+            },
+            {
+              "term": "education",
+              "pos": "n.",
+              "meaningInContext": "the process of teaching and learning",
+              "zhHint": "教育",
+              "collocation": "higher education / the education system",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "educationing",
+                "educationed",
+                "educations",
+                "education"
+              ]
+            },
+            {
+              "term": "continuously",
+              "pos": "adv.",
+              "meaningInContext": "without interruption over time",
+              "zhHint": "不断地",
+              "collocation": "has continuously improved",
+              "note": "修饰动词用副词。",
+              "surfaceForms": [
+                "continuouslying",
+                "continuouslies",
+                "continuouslyed",
+                "continuously"
+              ]
+            },
+            {
+              "term": "improve",
+              "pos": "v.",
+              "meaningInContext": "to make something better",
+              "zhHint": "改善",
+              "collocation": "improve the visitor experience",
+              "note": "不定式 to improve 表目的。",
+              "surfaceForms": [
+                "improving",
+                "improves",
+                "improved",
+                "improve"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

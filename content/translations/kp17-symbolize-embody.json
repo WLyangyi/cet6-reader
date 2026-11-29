@@ -1,0 +1,551 @@
+{
+  "id": "kp17-symbolize-embody",
+  "category": "文化意象",
+  "title": "必考点 17｜「体现 / 象征 / 代表 / 标志着」",
+  "pattern": "embody / symbolize / represent / be a symbol of / symbolic",
+  "image": "/translations/kp17-00.png",
+  "rule": "词族要分清词性：symbol (n.) 象征 → a symbol of ...；symbolize (v.) 象征着；symbolic (adj.) 象征性的；embody (v.) 体现（把抽象品质具体化）；represent (v.) 代表（代表某一类型或含义）；mark / signal (v.) 标志着。「是……的象征」用 be a symbol of + 名词，别写成 symbolize of。专有文化词按固定译法：Peking Opera / Zheng He / Dujiangyan。",
+  "pitfalls": [
+    "symbolize 是及物动词，后面直接接宾语：symbolizes happiness ✓ / symbolizes of happiness ✗",
+    "「是……的象征」用 be a symbol of，名词前加 a",
+    "embody 主语是事物，宾语是抽象品质（wisdom / spirit）",
+    "represent 强调「代表某一类」，symbolize 强调「象征某一含义」",
+    "专有文化词用固定译名，不要逐字硬译"
+  ],
+  "examples": [
+    {
+      "id": "kp17-e01",
+      "title": null,
+      "sourceZh": "都江堰体现了中国古代劳动人民的智慧。",
+      "image": "/translations/kp17-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp17-e01-s1",
+          "zh": "都江堰体现了中国古代劳动人民的智慧。",
+          "reference": "Dujiangyan embodies the wisdom of ancient Chinese working people.",
+          "focus": "embody + 抽象品质（wisdom）",
+          "note": "课件高亮了 embodies；「劳动人民」working people，不用 labours。",
+          "wordCards": [
+            {
+              "term": "embody",
+              "pos": "v.",
+              "meaningInContext": "to express an abstract quality in a concrete form",
+              "zhHint": "体现",
+              "collocation": "embody the wisdom of / embodies",
+              "note": "主语是事物，宾语是抽象品质。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "embodying",
+                "embodies",
+                "embodyed",
+                "embody"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换",
+                  "items": [
+                    {
+                      "term": "represent",
+                      "pos": "v.",
+                      "meaningEn": "to stand for a group or idea",
+                      "zhHint": "代表"
+                    },
+                    {
+                      "term": "reflect",
+                      "pos": "v.",
+                      "meaningEn": "to show a quality clearly",
+                      "zhHint": "反映"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "wisdom",
+              "pos": "n.",
+              "meaningInContext": "knowledge gained from experience and good judgement",
+              "zhHint": "智慧",
+              "collocation": "the wisdom of working people",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "wisdoming",
+                "wisdomed",
+                "wisdoms",
+                "wisdom"
+              ]
+            },
+            {
+              "term": "ancient",
+              "pos": "adj.",
+              "meaningInContext": "belonging to times long past",
+              "zhHint": "古代的",
+              "collocation": "in ancient times / ancient China",
+              "note": "in ancient times 固定搭配。",
+              "surfaceForms": [
+                "ancienting",
+                "anciented",
+                "ancients",
+                "ancient"
+              ]
+            },
+            {
+              "term": "working",
+              "pos": "adj.",
+              "meaningInContext": "doing physical or manual work",
+              "zhHint": "劳动的",
+              "collocation": "working people / the working class",
+              "note": "「劳动人民」working people。",
+              "surfaceForms": [
+                "workinging",
+                "workinged",
+                "workings",
+                "working"
+              ]
+            },
+            {
+              "term": "people",
+              "pos": "n.",
+              "meaningInContext": "human beings considered as a group",
+              "zhHint": "人们；人民",
+              "collocation": "working people / Chinese people",
+              "note": "复数概念，谓语用复数。",
+              "surfaceForms": [
+                "peopling",
+                "peoples",
+                "peopled",
+                "people"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "都江堰",
+          "en": "Dujiangyan",
+          "note": "专有名词作主语"
+        },
+        {
+          "chunk": "体现了",
+          "en": "embodies",
+          "note": "及物动词，单数第三人称"
+        },
+        {
+          "chunk": "中国古代劳动人民的智慧",
+          "en": "the wisdom of ancient Chinese working people",
+          "note": "of 结构作宾语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp17-e02",
+      "title": null,
+      "sourceZh": "汉字「福」象征着幸福和好运。",
+      "image": "/translations/kp17-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp17-e02-s1",
+          "zh": "汉字「福」象征着幸福和好运。",
+          "reference": "The Chinese character fu symbolizes happiness and good fortune.",
+          "focus": "symbolize + 并列抽象名词",
+          "note": "symbolize 后直接接宾语，不加介词；「好运」good fortune。",
+          "wordCards": [
+            {
+              "term": "character",
+              "pos": "n.",
+              "meaningInContext": "a written symbol used in a language",
+              "zhHint": "汉字",
+              "collocation": "the Chinese character fu",
+              "note": "与「性格」同词不同义，此处是汉字。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "charactering",
+                "charactered",
+                "characters",
+                "character"
+              ]
+            },
+            {
+              "term": "symbolize",
+              "pos": "v.",
+              "meaningInContext": "to stand for or represent an idea",
+              "zhHint": "象征",
+              "collocation": "symbolize abundance and prosperity",
+              "note": "主语 fish 作单数概念时用 symbolizes。",
+              "surfaceForms": [
+                "symbolizing",
+                "symbolizes",
+                "symbolized",
+                "symbolize"
+              ]
+            },
+            {
+              "term": "happiness",
+              "pos": "n.",
+              "meaningInContext": "the state of being happy",
+              "zhHint": "幸福",
+              "collocation": "symbolize happiness and good fortune",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "happinessing",
+                "happinesses",
+                "happinessed",
+                "happiness"
+              ]
+            },
+            {
+              "term": "fortune",
+              "pos": "n.",
+              "meaningInContext": "luck, especially good luck",
+              "zhHint": "好运",
+              "collocation": "good fortune / good luck",
+              "note": "「好运」good fortune。",
+              "surfaceForms": [
+                "fortuning",
+                "fortuned",
+                "fortunes",
+                "fortune"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp17-e03",
+      "title": null,
+      "sourceZh": "京剧脸谱中的不同颜色代表不同的人物性格。",
+      "image": "/translations/kp17-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp17-e03-s1",
+          "zh": "京剧脸谱中的不同颜色代表不同的人物性格。",
+          "reference": "Different colors in Peking Opera facial makeup represent different personality traits.",
+          "focus": "represent + 复数宾语",
+          "note": "「京剧」Peking Opera；「脸谱」facial makeup；「人物性格」personality traits。",
+          "wordCards": [
+            {
+              "term": "color",
+              "pos": "n.",
+              "meaningInContext": "a shade such as red, blue or green",
+              "zhHint": "颜色",
+              "collocation": "different colors / facial makeup colors",
+              "note": "可数名词，多种颜色用复数。",
+              "surfaceForms": [
+                "coloring",
+                "colored",
+                "colors",
+                "color"
+              ]
+            },
+            {
+              "term": "opera",
+              "pos": "n.",
+              "meaningInContext": "a play in which the words are sung",
+              "zhHint": "戏曲；歌剧",
+              "collocation": "Chinese opera / Beijing opera",
+              "note": "中国戏曲固定译法 Chinese opera。",
+              "surfaceForms": [
+                "operaing",
+                "operaed",
+                "operas",
+                "opera"
+              ]
+            },
+            {
+              "term": "facial",
+              "pos": "adj.",
+              "meaningInContext": "relating to the face",
+              "zhHint": "面部的",
+              "collocation": "facial makeup / facial expressions",
+              "note": "「脸谱」facial makeup。",
+              "surfaceForms": [
+                "facialing",
+                "facialed",
+                "facials",
+                "facial"
+              ]
+            },
+            {
+              "term": "makeup",
+              "pos": "n.",
+              "meaningInContext": "paint or colouring applied to the face",
+              "zhHint": "脸谱；化妆",
+              "collocation": "Peking Opera facial makeup",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "makeup"
+              ]
+            },
+            {
+              "term": "represent",
+              "pos": "v.",
+              "meaningInContext": "to stand for or be a sign of something",
+              "zhHint": "代表",
+              "collocation": "represent different personality traits",
+              "note": "强调「代表某一类」，与 symbolize 略有差别。",
+              "surfaceForms": [
+                "representing",
+                "represented",
+                "represents",
+                "represent"
+              ]
+            },
+            {
+              "term": "personality",
+              "pos": "n.",
+              "meaningInContext": "the combination of qualities that make a person unique",
+              "zhHint": "性格",
+              "collocation": "personality traits / a strong personality",
+              "note": "作定语修饰 traits。",
+              "surfaceForms": [
+                "personalitying",
+                "personalities",
+                "personalityed",
+                "personality"
+              ]
+            },
+            {
+              "term": "trait",
+              "pos": "n.",
+              "meaningInContext": "a particular quality of a person or thing",
+              "zhHint": "特征",
+              "collocation": "different personality traits",
+              "note": "可数，多种特征用复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "traiting",
+                "traited",
+                "traits",
+                "trait"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp17-e04",
+      "title": null,
+      "sourceZh": "竹子象征着正直、坚韧和谦逊。",
+      "image": "/translations/kp17-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp17-e04-s1",
+          "zh": "竹子象征着正直、坚韧和谦逊。",
+          "reference": "Bamboo symbolizes integrity, resilience, and modesty.",
+          "focus": "symbolize + 三个并列抽象名词",
+          "note": "三个抽象品质都不可数；主语 Bamboo 不可数，谓语用 symbolizes。",
+          "wordCards": [
+            {
+              "term": "bamboo",
+              "pos": "n.",
+              "meaningInContext": "a tall plant with hollow woody stems",
+              "zhHint": "竹子",
+              "collocation": "Bamboo symbolizes integrity",
+              "note": "不可数，谓语用单数 symbolizes。",
+              "surfaceForms": [
+                "bambooing",
+                "bambooed",
+                "bamboos",
+                "bamboo"
+              ]
+            },
+            {
+              "term": "symbolize",
+              "pos": "v.",
+              "meaningInContext": "to stand for or represent an idea",
+              "zhHint": "象征",
+              "collocation": "symbolize abundance and prosperity",
+              "note": "主语 fish 作单数概念时用 symbolizes。",
+              "surfaceForms": [
+                "symbolizing",
+                "symbolizes",
+                "symbolized",
+                "symbolize"
+              ]
+            },
+            {
+              "term": "integrity",
+              "pos": "n.",
+              "meaningInContext": "the quality of being honest and morally upright",
+              "zhHint": "正直",
+              "collocation": "integrity, resilience and modesty",
+              "note": "抽象名词不可数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "integritying",
+                "integrities",
+                "integrityed",
+                "integrity"
+              ]
+            },
+            {
+              "term": "resilience",
+              "pos": "n.",
+              "meaningInContext": "the ability to recover from difficulties",
+              "zhHint": "坚韧",
+              "collocation": "resilience and modesty",
+              "note": "抽象名词不可数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "resiliencing",
+                "resilienced",
+                "resiliences",
+                "resilience"
+              ]
+            },
+            {
+              "term": "modesty",
+              "pos": "n.",
+              "meaningInContext": "the quality of not boasting about oneself",
+              "zhHint": "谦逊",
+              "collocation": "integrity, resilience, and modesty",
+              "note": "抽象名词不可数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "modestying",
+                "modestyed",
+                "modesties",
+                "modesty"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp17-e05",
+      "title": null,
+      "sourceZh": "在古代中国，印章是身份和权力的象征。",
+      "image": "/translations/kp17-01.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp17-e05-s1",
+          "zh": "在古代中国，印章是身份和权力的象征。",
+          "reference": "In ancient China, seals were a symbol of status and power.",
+          "focus": "be a symbol of + 名词（不是 symbolize of）",
+          "note": "课件只给中文（截图底部被裁），译文为补全；历史状态用过去时 were，主语复数配 a symbol of（整体视作一个象征）。",
+          "wordCards": [
+            {
+              "term": "ancient",
+              "pos": "adj.",
+              "meaningInContext": "belonging to times long past",
+              "zhHint": "古代的",
+              "collocation": "in ancient times / ancient China",
+              "note": "in ancient times 固定搭配。",
+              "surfaceForms": [
+                "ancienting",
+                "anciented",
+                "ancients",
+                "ancient"
+              ]
+            },
+            {
+              "term": "seal",
+              "pos": "n.",
+              "meaningInContext": "a stamped mark or object used to sign documents",
+              "zhHint": "印章",
+              "collocation": "Seals have ... / a personal seal",
+              "note": "复数主语 Seals 配 have。",
+              "surfaceForms": [
+                "sealing",
+                "sealed",
+                "seals",
+                "seal"
+              ]
+            },
+            {
+              "term": "symbol",
+              "pos": "n.",
+              "meaningInContext": "something that stands for an idea or quality",
+              "zhHint": "象征",
+              "collocation": "a symbol of / be a symbol of",
+              "note": "「是……的象征」用 be a symbol of，别写 symbolize of。",
+              "surfaceForms": [
+                "symboling",
+                "symboled",
+                "symbols",
+                "symbol"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "symbolize",
+                      "pos": "v.",
+                      "meaningEn": "to stand for an idea",
+                      "zhHint": "象征着"
+                    },
+                    {
+                      "term": "symbolic",
+                      "pos": "adj.",
+                      "meaningEn": "serving as a symbol",
+                      "zhHint": "象征性的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "status",
+              "pos": "n.",
+              "meaningInContext": "a person's social or legal position",
+              "zhHint": "身份；地位",
+              "collocation": "a symbol of status and power",
+              "note": "与 power 并列。",
+              "surfaceForms": [
+                "statusing",
+                "statuses",
+                "statused",
+                "status"
+              ]
+            },
+            {
+              "term": "power",
+              "pos": "n.",
+              "meaningInContext": "the ability to control or influence others",
+              "zhHint": "权力",
+              "collocation": "a symbol of status and power",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "powering",
+                "powered",
+                "powers",
+                "power"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

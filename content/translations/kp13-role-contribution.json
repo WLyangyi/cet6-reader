@@ -1,0 +1,1134 @@
+{
+  "id": "kp13-role-contribution",
+  "category": "作用与贡献",
+  "title": "必考点 13｜「发挥重要作用 / 做出贡献」",
+  "pattern": "play an important role in doing / make a great contribution to doing",
+  "image": "/translations/kp13-00.png",
+  "rule": "「发挥重要作用」play an important role in + 名词 / doing；「做出贡献」make a contribution to + 名词 / doing。两处的 in 和 to 都是介词，后面接动名词（in maintaining / to ensuring）。「长期以来一直发挥」用现在完成时 has long played；贡献可加 great / positive / important 等形容词，泛指多次贡献用复数 contributions。",
+  "pitfalls": [
+    "play a role in 后接 doing，不接动词原形：in maintaining / in promoting",
+    "make a contribution to 的 to 是介词：to ensuring / to exploration",
+    "role 可数，前面加 an：an important role",
+    "「长期以来」配 has long played，别用一般过去时",
+    "contribution 可数，泛指用复数 positive contributions"
+  ],
+  "examples": [
+    {
+      "id": "kp13-e01",
+      "title": null,
+      "sourceZh": "餐桌礼仪在维系家庭和社会关系方面发挥着重要作用。",
+      "image": "/translations/kp13-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e01-s1",
+          "zh": "餐桌礼仪在维系家庭和社会关系方面发挥着重要作用。",
+          "reference": "Dining etiquette plays an important role in maintaining family and social relationships.",
+          "focus": "play an important role in + 动名词",
+          "note": "in 后接 maintaining；「家庭和社会关系」family and social relationships，用复数。",
+          "wordCards": [
+            {
+              "term": "dining",
+              "pos": "n./adj.",
+              "meaningInContext": "relating to eating a meal",
+              "zhHint": "用餐的",
+              "collocation": "dining etiquette / dining hall",
+              "note": "动名词作定语。",
+              "surfaceForms": [
+                "dininging",
+                "dininged",
+                "dinings",
+                "dining"
+              ]
+            },
+            {
+              "term": "etiquette",
+              "pos": "n.",
+              "meaningInContext": "the formal rules of polite behaviour",
+              "zhHint": "礼仪",
+              "collocation": "dining etiquette / social etiquette",
+              "note": "不可数名词，谓语用单数 is。「礼仪」也可以用更简单的 manners（复数），但 manner 单数是「方式、态度」，只有复数 manners 才表示「礼貌、礼节」；餐桌礼仪也可说 table manners，etiquette 更正式、更强调约定俗成的规范。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "etiquetting",
+                "etiquettes",
+                "etiquetted",
+                "etiquette"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "synonym",
+                  "title": "近义替换（更简单的说法）",
+                  "items": [
+                    {
+                      "term": "manners",
+                      "pos": "n. (pl.)",
+                      "meaningEn": "polite ways of behaving in social situations",
+                      "zhHint": "礼貌；礼节"
+                    },
+                    {
+                      "term": "table manners",
+                      "pos": "phrase",
+                      "meaningEn": "the rules of polite behaviour when eating",
+                      "zhHint": "餐桌礼仪"
+                    }
+                  ]
+                },
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "manner",
+                      "pos": "n.",
+                      "meaningEn": "the way in which something is done",
+                      "zhHint": "方式；态度（单数）"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "role",
+              "pos": "n.",
+              "meaningInContext": "the part something plays in a situation",
+              "zhHint": "作用；角色",
+              "collocation": "play an important role in / a key role",
+              "note": "in 是介词，后接名词或动名词。",
+              "surfaceForms": [
+                "roling",
+                "roled",
+                "roles",
+                "role"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "collocation",
+                  "title": "常用搭配",
+                  "items": [
+                    {
+                      "term": "play an important role in",
+                      "pos": "phr.",
+                      "meaningEn": "to have a significant effect on",
+                      "zhHint": "在……发挥重要作用"
+                    },
+                    {
+                      "term": "play a part in",
+                      "pos": "phr.",
+                      "meaningEn": "to be involved in",
+                      "zhHint": "参与 / 起作用"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "maintain",
+              "pos": "v.",
+              "meaningInContext": "to keep something going over time",
+              "zhHint": "保持；维持",
+              "collocation": "maintain the tradition / maintain order",
+              "note": "「一直保持着」have maintained。",
+              "surfaceForms": [
+                "maintaining",
+                "maintained",
+                "maintains",
+                "maintain"
+              ]
+            },
+            {
+              "term": "relationship",
+              "pos": "n.",
+              "meaningInContext": "the way people or groups are connected",
+              "zhHint": "关系",
+              "collocation": "family and social relationships",
+              "note": "表多种关系时用复数。",
+              "surfaceForms": [
+                "relationshiping",
+                "relationshiped",
+                "relationships",
+                "relationship"
+              ]
+            },
+            {
+              "term": "social",
+              "pos": "adj.",
+              "meaningInContext": "relating to society and relationships between people",
+              "zhHint": "社会的",
+              "collocation": "family and social relationships",
+              "note": "与 family 并列修饰 relationships。",
+              "surfaceForms": [
+                "socialing",
+                "socialed",
+                "socials",
+                "social"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e02",
+      "title": null,
+      "sourceZh": "农历在中国人的日常生活中发挥着重要作用。",
+      "image": "/translations/kp13-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e02-s1",
+          "zh": "农历在中国人的日常生活中发挥着重要作用。",
+          "reference": "The lunar calendar plays an important role in the daily lives of Chinese people.",
+          "focus": "play an important role in + 名词短语",
+          "note": "「日常生活」the daily lives of Chinese people，lives 是 life 的复数。",
+          "wordCards": [
+            {
+              "term": "lunar",
+              "pos": "adj.",
+              "meaningInContext": "relating to the moon",
+              "zhHint": "农历的；月亮的",
+              "collocation": "the lunar calendar / lunar New Year",
+              "note": "农历固定译法 the lunar calendar。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "lunaring",
+                "lunared",
+                "lunars",
+                "lunar"
+              ]
+            },
+            {
+              "term": "calendar",
+              "pos": "n.",
+              "meaningInContext": "a system for dividing and naming the days of a year",
+              "zhHint": "历法；日历",
+              "collocation": "the lunar calendar / the solar calendar",
+              "note": "与 solar calendar（阳历）相对。",
+              "surfaceForms": [
+                "calendaring",
+                "calendared",
+                "calendars",
+                "calendar"
+              ]
+            },
+            {
+              "term": "role",
+              "pos": "n.",
+              "meaningInContext": "the part something plays in a situation",
+              "zhHint": "作用；角色",
+              "collocation": "play an important role in / a key role",
+              "note": "in 是介词，后接名词或动名词。",
+              "surfaceForms": [
+                "roling",
+                "roled",
+                "roles",
+                "role"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "collocation",
+                  "title": "常用搭配",
+                  "items": [
+                    {
+                      "term": "play an important role in",
+                      "pos": "phr.",
+                      "meaningEn": "to have a significant effect on",
+                      "zhHint": "在……发挥重要作用"
+                    },
+                    {
+                      "term": "play a part in",
+                      "pos": "phr.",
+                      "meaningEn": "to be involved in",
+                      "zhHint": "参与 / 起作用"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "daily",
+              "pos": "adj.",
+              "meaningInContext": "happening every day",
+              "zhHint": "日常的",
+              "collocation": "daily communication / daily life",
+              "note": "daily 是形容词不是副词。",
+              "surfaceForms": [
+                "dailying",
+                "dailies",
+                "dailyed",
+                "daily"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e03",
+      "title": null,
+      "sourceZh": "京杭大运河长期以来在促进南北经济文化交流方面发挥着重要作用。",
+      "image": "/translations/kp13-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e03-s1",
+          "zh": "京杭大运河长期以来在促进南北经济文化交流方面发挥着重要作用。",
+          "reference": "The Beijing-Hangzhou Grand Canal has long played an important role in promoting economic and cultural exchanges between northern and southern China.",
+          "focus": "has long played ... in promoting（完成时 + 动名词）",
+          "note": "「长期以来」用 has long played；「南北」between northern and southern China。",
+          "wordCards": [
+            {
+              "term": "canal",
+              "pos": "n.",
+              "meaningInContext": "a man-made waterway",
+              "zhHint": "运河",
+              "collocation": "the Grand Canal / the Beijing-Hangzhou Grand Canal",
+              "note": "专有名词首字母大写。",
+              "surfaceForms": [
+                "canaling",
+                "canaled",
+                "canals",
+                "canal"
+              ]
+            },
+            {
+              "term": "role",
+              "pos": "n.",
+              "meaningInContext": "the part something plays in a situation",
+              "zhHint": "作用；角色",
+              "collocation": "play an important role in / a key role",
+              "note": "in 是介词，后接名词或动名词。",
+              "surfaceForms": [
+                "roling",
+                "roled",
+                "roles",
+                "role"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "collocation",
+                  "title": "常用搭配",
+                  "items": [
+                    {
+                      "term": "play an important role in",
+                      "pos": "phr.",
+                      "meaningEn": "to have a significant effect on",
+                      "zhHint": "在……发挥重要作用"
+                    },
+                    {
+                      "term": "play a part in",
+                      "pos": "phr.",
+                      "meaningEn": "to be involved in",
+                      "zhHint": "参与 / 起作用"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "promote",
+              "pos": "v.",
+              "meaningInContext": "to help something develop or become more popular",
+              "zhHint": "促进；推动",
+              "collocation": "promote exchanges / promote growth",
+              "note": "in 后接动名词 promoting。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "promoting",
+                "promoted",
+                "promotes",
+                "promote"
+              ]
+            },
+            {
+              "term": "economic",
+              "pos": "adj.",
+              "meaningInContext": "connected with the economy",
+              "zhHint": "经济的",
+              "collocation": "economic regions / economic growth",
+              "note": "易混：economical 是「节约的」，不是「经济的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "economicing",
+                "economiced",
+                "economics",
+                "economic"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "economic",
+                      "pos": "adj.",
+                      "meaningEn": "relating to the economy",
+                      "zhHint": "经济上的"
+                    },
+                    {
+                      "term": "economical",
+                      "pos": "adj.",
+                      "meaningEn": "not wasting money or resources",
+                      "zhHint": "节约的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "exchange",
+              "pos": "n./v.",
+              "meaningInContext": "the act of giving and receiving between two sides",
+              "zhHint": "交流；交换",
+              "collocation": "economic and cultural exchanges / exchange gifts",
+              "note": "可数名词，多种交流用复数 exchanges。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "exchanging",
+                "exchanges",
+                "exchanged",
+                "exchange"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "一词多义",
+                  "items": [
+                    {
+                      "term": "exchange (n.)",
+                      "pos": "n.",
+                      "meaningEn": "giving and receiving between sides",
+                      "zhHint": "交流 / 交换"
+                    },
+                    {
+                      "term": "exchange (v.)",
+                      "pos": "v.",
+                      "meaningEn": "to give something and receive something",
+                      "zhHint": "交换"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "northern",
+              "pos": "adj.",
+              "meaningInContext": "in or from the north of a place",
+              "zhHint": "北部的",
+              "collocation": "northern Zhejiang Province",
+              "note": "形容词不是名词，别写成 north of Zhejiang 的名词短语。",
+              "surfaceForms": [
+                "northerning",
+                "northerned",
+                "northerns",
+                "northern"
+              ]
+            },
+            {
+              "term": "southern",
+              "pos": "adj.",
+              "meaningInContext": "in or from the south of a place",
+              "zhHint": "南部的",
+              "collocation": "southern Anhui Province / southern Beijing",
+              "note": "与 northern / central 一组方位形容词。",
+              "surfaceForms": [
+                "southerning",
+                "southerned",
+                "southerns",
+                "southern"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e04",
+      "title": null,
+      "sourceZh": "继续教育在建设学习型社会中发挥着重要作用。",
+      "image": "/translations/kp13-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e04-s1",
+          "zh": "继续教育在建设学习型社会中发挥着重要作用。",
+          "reference": "Continuing education plays an important role in building a learning society.",
+          "focus": "play an important role in building",
+          "note": "「继续教育」continuing education；「学习型社会」a learning society。",
+          "wordCards": [
+            {
+              "term": "continuing",
+              "pos": "adj.",
+              "meaningInContext": "going on over a long period",
+              "zhHint": "继续的；持续的",
+              "collocation": "continuing education",
+              "note": "「继续教育」固定译法 continuing education。",
+              "surfaceForms": [
+                "continuinging",
+                "continuinged",
+                "continuings",
+                "continuing"
+              ]
+            },
+            {
+              "term": "education",
+              "pos": "n.",
+              "meaningInContext": "the process of teaching and learning",
+              "zhHint": "教育",
+              "collocation": "higher education / the education system",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "educationing",
+                "educationed",
+                "educations",
+                "education"
+              ]
+            },
+            {
+              "term": "role",
+              "pos": "n.",
+              "meaningInContext": "the part something plays in a situation",
+              "zhHint": "作用；角色",
+              "collocation": "play an important role in / a key role",
+              "note": "in 是介词，后接名词或动名词。",
+              "surfaceForms": [
+                "roling",
+                "roled",
+                "roles",
+                "role"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "collocation",
+                  "title": "常用搭配",
+                  "items": [
+                    {
+                      "term": "play an important role in",
+                      "pos": "phr.",
+                      "meaningEn": "to have a significant effect on",
+                      "zhHint": "在……发挥重要作用"
+                    },
+                    {
+                      "term": "play a part in",
+                      "pos": "phr.",
+                      "meaningEn": "to be involved in",
+                      "zhHint": "参与 / 起作用"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "learning",
+              "pos": "n./adj.",
+              "meaningInContext": "the process of gaining knowledge",
+              "zhHint": "学习（的）",
+              "collocation": "a learning society / lifelong learning",
+              "note": "「学习型社会」a learning society。",
+              "surfaceForms": [
+                "learninging",
+                "learninged",
+                "learnings",
+                "learning"
+              ]
+            },
+            {
+              "term": "society",
+              "pos": "n.",
+              "meaningInContext": "people living together in a community",
+              "zhHint": "社会",
+              "collocation": "Chinese society / modern society",
+              "note": "in Chinese society。",
+              "surfaceForms": [
+                "societying",
+                "societies",
+                "societyed",
+                "society"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e05",
+      "title": null,
+      "sourceZh": "杂交水稻技术为保障中国粮食安全做出了巨大贡献。",
+      "image": "/translations/kp13-02.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e05-s1",
+          "zh": "杂交水稻技术为保障中国粮食安全做出了巨大贡献。",
+          "reference": "Hybrid rice technology has made a great contribution to ensuring China's food security.",
+          "focus": "make a great contribution to + 动名词 ensuring",
+          "note": "to 是介词，后接 ensuring；「粮食安全」food security。",
+          "wordCards": [
+            {
+              "term": "hybrid",
+              "pos": "adj./n.",
+              "meaningInContext": "produced by crossing two different varieties",
+              "zhHint": "杂交的",
+              "collocation": "hybrid rice / the Father of Hybrid Rice",
+              "note": "专有称号中实词首字母大写。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "hybriding",
+                "hybrided",
+                "hybrids",
+                "hybrid"
+              ]
+            },
+            {
+              "term": "rice",
+              "pos": "n.",
+              "meaningInContext": "a common grain used as food",
+              "zhHint": "水稻；大米",
+              "collocation": "hybrid rice / rice production",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "ricing",
+                "riced",
+                "rices",
+                "rice"
+              ]
+            },
+            {
+              "term": "technology",
+              "pos": "n.",
+              "meaningInContext": "the use of scientific knowledge for practical purposes",
+              "zhHint": "技术",
+              "collocation": "energy-saving technologies / digital technology",
+              "note": "复数 technologies，别写成 technologys；形容词 technological。",
+              "surfaceForms": [
+                "technology",
+                "technologies",
+                "technological"
+              ]
+            },
+            {
+              "term": "contribution",
+              "pos": "n.",
+              "meaningInContext": "something done to help achieve a result",
+              "zhHint": "贡献",
+              "collocation": "make a contribution to / positive contributions",
+              "note": "to 是介词，后接名词或动名词；泛指用复数 contributions。",
+              "surfaceForms": [
+                "contributioning",
+                "contributioned",
+                "contributions",
+                "contribution"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "contribute",
+                      "pos": "v.",
+                      "meaningEn": "to help bring about a result",
+                      "zhHint": "贡献 / 促成"
+                    },
+                    {
+                      "term": "contributor",
+                      "pos": "n.",
+                      "meaningEn": "a person or thing that contributes",
+                      "zhHint": "贡献者"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "ensure",
+              "pos": "v.",
+              "meaningInContext": "to make certain that something happens",
+              "zhHint": "保障；确保",
+              "collocation": "ensure food security / ensure that ...",
+              "note": "to 后接动名词 ensuring。",
+              "surfaceForms": [
+                "ensuring",
+                "ensured",
+                "ensures",
+                "ensure"
+              ]
+            },
+            {
+              "term": "food",
+              "pos": "n.",
+              "meaningInContext": "things that people or animals eat",
+              "zhHint": "粮食；食物",
+              "collocation": "food security / food production",
+              "note": "「粮食安全」food security。",
+              "surfaceForms": [
+                "fooding",
+                "fooded",
+                "foods",
+                "food"
+              ]
+            },
+            {
+              "term": "security",
+              "pos": "n.",
+              "meaningInContext": "the state of being safe or protected",
+              "zhHint": "安全",
+              "collocation": "food security / national security",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "securitying",
+                "securities",
+                "securityed",
+                "security"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e06",
+      "title": null,
+      "sourceZh": "中国航天事业为人类探索宇宙做出了积极贡献。",
+      "image": "/translations/kp13-02.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e06-s1",
+          "zh": "中国航天事业为人类探索宇宙做出了积极贡献。",
+          "reference": "China's space program has made positive contributions to humanity's exploration of the universe.",
+          "focus": "make positive contributions to + 名词短语",
+          "note": "泛指多次贡献用复数 contributions；「人类探索宇宙」humanity’s exploration of the universe。",
+          "wordCards": [
+            {
+              "term": "space",
+              "pos": "n.",
+              "meaningInContext": "the area beyond the earth where planets and stars are",
+              "zhHint": "太空；空间",
+              "collocation": "the space program / active space",
+              "note": "课件同时出现「航天」与「活动空间」两义。",
+              "surfaceForms": [
+                "spacing",
+                "spaces",
+                "spaced",
+                "space"
+              ]
+            },
+            {
+              "term": "program",
+              "pos": "n.",
+              "meaningInContext": "a planned set of activities",
+              "zhHint": "事业；项目",
+              "collocation": "China's space program / a training program",
+              "note": "「航天事业」space program。",
+              "surfaceForms": [
+                "programing",
+                "programed",
+                "programs",
+                "program"
+              ]
+            },
+            {
+              "term": "positive",
+              "pos": "adj.",
+              "meaningInContext": "useful or helpful",
+              "zhHint": "积极的",
+              "collocation": "positive contributions / a positive impact",
+              "note": "修饰复数 contributions。",
+              "surfaceForms": [
+                "positiving",
+                "positived",
+                "positives",
+                "positive"
+              ]
+            },
+            {
+              "term": "contribution",
+              "pos": "n.",
+              "meaningInContext": "something done to help achieve a result",
+              "zhHint": "贡献",
+              "collocation": "make a contribution to / positive contributions",
+              "note": "to 是介词，后接名词或动名词；泛指用复数 contributions。",
+              "surfaceForms": [
+                "contributioning",
+                "contributioned",
+                "contributions",
+                "contribution"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "contribute",
+                      "pos": "v.",
+                      "meaningEn": "to help bring about a result",
+                      "zhHint": "贡献 / 促成"
+                    },
+                    {
+                      "term": "contributor",
+                      "pos": "n.",
+                      "meaningEn": "a person or thing that contributes",
+                      "zhHint": "贡献者"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "humanity",
+              "pos": "n.",
+              "meaningInContext": "all human beings considered as a group",
+              "zhHint": "人类",
+              "collocation": "humanity's exploration of the universe",
+              "note": "比 human beings 更书面。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "humanitying",
+                "humanityed",
+                "humanities",
+                "humanity"
+              ]
+            },
+            {
+              "term": "exploration",
+              "pos": "n.",
+              "meaningInContext": "the act of travelling to learn about unknown places",
+              "zhHint": "探索",
+              "collocation": "the exploration of the universe",
+              "note": "to 后接名词 exploration。",
+              "surfaceForms": [
+                "explorationing",
+                "explorationed",
+                "explorations",
+                "exploration"
+              ]
+            },
+            {
+              "term": "universe",
+              "pos": "n.",
+              "meaningInContext": "all of space and everything in it",
+              "zhHint": "宇宙",
+              "collocation": "the exploration of the universe",
+              "note": "常与 the 连用。",
+              "surfaceForms": [
+                "universing",
+                "universed",
+                "universes",
+                "universe"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e07",
+      "title": null,
+      "sourceZh": "郑和下西洋为中国与其他国家的友好交往做出了重要贡献。",
+      "image": "/translations/kp13-02.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e07-s1",
+          "zh": "郑和下西洋为中国与其他国家的友好交往做出了重要贡献。",
+          "reference": "Zheng He's voyages made an important contribution to friendly exchanges between China and other countries.",
+          "focus": "make an important contribution to + 名词短语",
+          "note": "截图右侧被裁（friendly exchanges b...），按中文补全 between China and other countries；历史动作用一般过去时 made。",
+          "wordCards": [
+            {
+              "term": "voyage",
+              "pos": "n.",
+              "meaningInContext": "a long journey, especially by sea",
+              "zhHint": "航行；远航",
+              "collocation": "Zheng He's voyages",
+              "note": "郑和下西洋 → voyages，复数。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "voyaging",
+                "voyaged",
+                "voyages",
+                "voyage"
+              ]
+            },
+            {
+              "term": "contribution",
+              "pos": "n.",
+              "meaningInContext": "something done to help achieve a result",
+              "zhHint": "贡献",
+              "collocation": "make a contribution to / positive contributions",
+              "note": "to 是介词，后接名词或动名词；泛指用复数 contributions。",
+              "surfaceForms": [
+                "contributioning",
+                "contributioned",
+                "contributions",
+                "contribution"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "contribute",
+                      "pos": "v.",
+                      "meaningEn": "to help bring about a result",
+                      "zhHint": "贡献 / 促成"
+                    },
+                    {
+                      "term": "contributor",
+                      "pos": "n.",
+                      "meaningEn": "a person or thing that contributes",
+                      "zhHint": "贡献者"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "friendly",
+              "pos": "adj.",
+              "meaningInContext": "showing kindness and goodwill",
+              "zhHint": "友好的",
+              "collocation": "friendly exchanges / friendly relations",
+              "note": "修饰 exchanges。",
+              "surfaceForms": [
+                "friendlying",
+                "friendlies",
+                "friendlyed",
+                "friendly"
+              ]
+            },
+            {
+              "term": "exchange",
+              "pos": "n./v.",
+              "meaningInContext": "the act of giving and receiving between two sides",
+              "zhHint": "交流；交换",
+              "collocation": "economic and cultural exchanges / exchange gifts",
+              "note": "可数名词，多种交流用复数 exchanges。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "exchanging",
+                "exchanges",
+                "exchanged",
+                "exchange"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "一词多义",
+                  "items": [
+                    {
+                      "term": "exchange (n.)",
+                      "pos": "n.",
+                      "meaningEn": "giving and receiving between sides",
+                      "zhHint": "交流 / 交换"
+                    },
+                    {
+                      "term": "exchange (v.)",
+                      "pos": "v.",
+                      "meaningEn": "to give something and receive something",
+                      "zhHint": "交换"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp13-e08",
+      "title": null,
+      "sourceZh": "冰雪旅游为东北地区的经济增长做出了重要贡献。",
+      "image": "/translations/kp13-02.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp13-e08-s1",
+          "zh": "冰雪旅游为东北地区的经济增长做出了重要贡献。",
+          "reference": "Ice and snow tourism has made an important contribution to the economic growth of northeast China.",
+          "focus": "make an important contribution to + 名词短语",
+          "note": "课件只给中文（截图底部被裁），译文为补全；「冰雪旅游」ice and snow tourism。",
+          "wordCards": [
+            {
+              "term": "ice",
+              "pos": "n.",
+              "meaningInContext": "frozen water",
+              "zhHint": "冰",
+              "collocation": "ice and snow tourism",
+              "note": "「冰雪旅游」ice and snow tourism。",
+              "surfaceForms": [
+                "icing",
+                "iced",
+                "ices",
+                "ice"
+              ]
+            },
+            {
+              "term": "snow",
+              "pos": "n.",
+              "meaningInContext": "soft white flakes of frozen water",
+              "zhHint": "雪",
+              "collocation": "ice and snow tourism",
+              "note": "与 ice 构成固定搭配。",
+              "surfaceForms": [
+                "snowing",
+                "snowed",
+                "snows",
+                "snow"
+              ]
+            },
+            {
+              "term": "tourism",
+              "pos": "n.",
+              "meaningInContext": "the business of providing services for travellers",
+              "zhHint": "旅游业",
+              "collocation": "China's tourism industry / red tourism",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "tourisming",
+                "tourismed",
+                "tourisms",
+                "tourism"
+              ]
+            },
+            {
+              "term": "contribution",
+              "pos": "n.",
+              "meaningInContext": "something done to help achieve a result",
+              "zhHint": "贡献",
+              "collocation": "make a contribution to / positive contributions",
+              "note": "to 是介词，后接名词或动名词；泛指用复数 contributions。",
+              "surfaceForms": [
+                "contributioning",
+                "contributioned",
+                "contributions",
+                "contribution"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "contribute",
+                      "pos": "v.",
+                      "meaningEn": "to help bring about a result",
+                      "zhHint": "贡献 / 促成"
+                    },
+                    {
+                      "term": "contributor",
+                      "pos": "n.",
+                      "meaningEn": "a person or thing that contributes",
+                      "zhHint": "贡献者"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "economic",
+              "pos": "adj.",
+              "meaningInContext": "connected with the economy",
+              "zhHint": "经济的",
+              "collocation": "economic regions / economic growth",
+              "note": "易混：economical 是「节约的」，不是「经济的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "economicing",
+                "economiced",
+                "economics",
+                "economic"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "economic",
+                      "pos": "adj.",
+                      "meaningEn": "relating to the economy",
+                      "zhHint": "经济上的"
+                    },
+                    {
+                      "term": "economical",
+                      "pos": "adj.",
+                      "meaningEn": "not wasting money or resources",
+                      "zhHint": "节约的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "growth",
+              "pos": "n.",
+              "meaningInContext": "the process of increasing in size or amount",
+              "zhHint": "增长",
+              "collocation": "economic growth / population growth",
+              "note": "「经济增长」economic growth。",
+              "surfaceForms": [
+                "growthing",
+                "growthed",
+                "growths",
+                "growth"
+              ]
+            },
+            {
+              "term": "northeast",
+              "pos": "n.",
+              "meaningInContext": "the north-eastern part of a country",
+              "zhHint": "东北",
+              "collocation": "northeast China / the northeast region",
+              "note": "「东北地区」northeast China。",
+              "surfaceForms": [
+                "northeasting",
+                "northeasted",
+                "northeasts",
+                "northeast"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}

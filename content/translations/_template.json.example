@@ -1,0 +1,72 @@
+{
+  "_note": "格式模板，不会被加载（loader 只扫描 *.json）。正式内容请另存为 xxx.json。句子里凡值得讲的词都要做卡片：highfreq 为词表命中，extended 为扩展词，difficult 为难词/熟词僻义，confusable 为易混词；词表只用于预填释义与打标，不做准入门槛。",
+  "schemaVersion": 1,
+  "id": "one-of-plural",
+  "category": "数量与范围",
+  "title": "「……之一」：one of + 复数名词",
+  "pattern": "one of + the + 最高级 + 复数名词 + 单数谓语",
+  "rule": "中文「……之一」用 one of 表达；of 后面必须接复数名词，主句谓语与 one 保持一致用单数。若定语从句修饰复数名词，从句谓语用复数；the only one of 例外。",
+  "pitfalls": [
+    "of 后的名词必须用复数",
+    "主句谓语用单数 is / has，不用 are / have",
+    "最高级前通常加 the"
+  ],
+  "examples": [
+    {
+      "id": "ex01",
+      "title": "例题 01",
+      "sourceZh": "中国是世界上最古老的文明之一。",
+      "image": "/translations/ex01.png",
+      "tags": ["六级真题", "单句"],
+      "sentences": [
+        {
+          "id": "ex01-s1",
+          "zh": "中国是世界上最古老的文明之一。",
+          "reference": "China is one of the oldest civilizations in the world.",
+          "focus": "one of + the + 最高级 + 复数名词",
+          "note": "先定主干 China is one of ...，再补 in the world。",
+          "wordCards": [
+            {
+              "term": "civilization",
+              "pos": "n.",
+              "ipa": "/ˌsɪvəlaɪˈzeɪʃn/",
+              "surfaceForms": ["civilization", "civilizations"],
+              "meaningInContext": "a society and its culture at a particular stage of development",
+              "zhHint": "文明；文明社会",
+              "collocation": "ancient civilization / modern civilization",
+              "example": "China is one of the oldest civilizations in the world.",
+              "note": "此处必须用复数 civilizations，因为 one of 后接可数名词复数。",
+              "tier": "difficult",
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    { "term": "civilize", "pos": "v.", "meaningEn": "to bring a society to a more developed stage", "zhHint": "使文明化" },
+                    { "term": "civilized", "pos": "adj.", "meaningEn": "having a developed society and culture", "zhHint": "文明的" }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "ancient",
+              "pos": "adj.",
+              "meaningInContext": "very old; belonging to times long past",
+              "zhHint": "古老的",
+              "collocation": "ancient times / ancient culture",
+              "tier": "extended",
+              "expansionGroups": []
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        { "chunk": "中国", "en": "China", "note": "主语" },
+        { "chunk": "是……之一", "en": "is one of", "note": "谓语用单数" },
+        { "chunk": "最古老的文明", "en": "the oldest civilizations", "note": "复数名词" },
+        { "chunk": "世界上", "en": "in the world", "note": "范围状语" }
+      ],
+      "pitfalls": ["不要写成 one of the oldest civilization"]
+    }
+  ]
+}

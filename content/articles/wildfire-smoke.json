@@ -1,0 +1,1269 @@
+{
+  "schemaVersion": 1,
+  "id": "wildfire-smoke",
+  "title": "Wildfire Smoke Can Travel Far",
+  "titleZh": "野火烟雾可以飘得很远",
+  "source": "U.S. Environmental Protection Agency · Wildland Fires and Public Health Effects",
+  "difficulty": "CET-6",
+  "wordCount": 302,
+  "tags": ["wildfire", "air quality", "public health"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "A wildfire may burn in one region while its smoke affects people hundreds or even thousands of kilometers away.",
+          "translation": "一场野火可能在一个地区燃烧，而它的烟雾却影响数百甚至数千公里之外的人。"
+        },
+        {
+          "id": "s2",
+          "text": "Winds can carry a wide mixture of gases and particles across borders.",
+          "translation": "风能把多种气体和颗粒物的混合物跨越国界输送。"
+        },
+        {
+          "id": "s3",
+          "text": "A clear sky can turn hazy long after the flames themselves are out of sight.",
+          "translation": "即使火焰本身早已消失在视野之外，晴朗的天空仍可能变得雾蒙蒙的。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "text": "The pollutant of greatest health concern is often fine particulate matter, known as PM2.5.",
+          "translation": "最令人担忧健康的污染物往往是细颗粒物，即 PM2.5。"
+        },
+        {
+          "id": "s5",
+          "text": "These particles are small enough to travel deep into the lungs.",
+          "translation": "这些颗粒小到可以深入肺部。"
+        },
+        {
+          "id": "s6",
+          "text": "Exposure can cause burning eyes, coughing, breathing difficulty, and the worsening of heart or lung disease.",
+          "translation": "接触这种烟雾可能导致眼睛刺痛、咳嗽、呼吸困难，以及心脏或肺部疾病的加重。"
+        },
+        {
+          "id": "s7",
+          "text": "Risk is not equal for everyone.",
+          "translation": "风险对每个人并不相同。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "text": "Children, older adults, pregnant people, outdoor workers, and people with asthma or heart conditions may be more vulnerable.",
+          "translation": "儿童、老年人、孕妇、户外工作者，以及患有哮喘或心脏疾病的人，可能更容易受到伤害。"
+        },
+        {
+          "id": "s9",
+          "text": "The amount of risk also depends on how smoky the air is, how long exposure lasts, and whether a person can reach cleaner indoor air.",
+          "translation": "风险的大小还取决于空气有多烟、接触持续多久，以及一个人能否进入更清洁的室内空气。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s10",
+          "text": "Public air-quality systems translate measurements into practical advice.",
+          "translation": "公共空气质量系统把测量数据转化为实用建议。"
+        },
+        {
+          "id": "s11",
+          "text": "During a smoke event, people may be told to reduce outdoor activity, close windows, or use effective filtration.",
+          "translation": "在烟雾事件期间，人们可能被告知减少户外活动、关闭窗户，或使用有效的过滤设备。"
+        },
+        {
+          "id": "s12",
+          "text": "A portable air cleaner or a high-efficiency filter can lower indoor particle levels when it is used correctly.",
+          "translation": "便携式空气净化器或高效过滤器如果使用得当，可以降低室内颗粒物水平。"
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s13",
+          "text": "Wildfire policy involves a difficult balance.",
+          "translation": "野火政策涉及一种困难的平衡。"
+        },
+        {
+          "id": "s14",
+          "text": "Some planned fires can reduce built-up fuel and lower the chance of a much larger disaster, but any fire produces smoke.",
+          "translation": "一些计划烧除可以减少堆积的可燃物，降低发生更大灾难的可能，但任何火灾都会产生烟雾。"
+        },
+        {
+          "id": "s15",
+          "text": "Communities need forecasts, public communication, safe indoor spaces, and plans for vulnerable residents.",
+          "translation": "社区需要预报、公共沟通、安全的室内空间，以及针对脆弱居民的计划。"
+        },
+        {
+          "id": "s16",
+          "text": "Managing smoke is therefore both an environmental task and a public-health responsibility.",
+          "translation": "因此，管理烟雾既是一项环境任务，也是一项公共卫生责任。"
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s17",
+          "text": "Personal protection depends on the situation.",
+          "translation": "个人防护取决于具体情况。"
+        },
+        {
+          "id": "s18",
+          "text": "When particle levels rise, official advice may recommend staying indoors, improving filtration, or changing the time of outdoor activity.",
+          "translation": "当颗粒物水平上升时，官方建议可能推荐待在室内、改善过滤，或调整户外活动的时间。"
+        },
+        {
+          "id": "s19",
+          "text": "Schools, care homes, and employers need plans before smoke arrives because vulnerable people may not be able to act quickly.",
+          "translation": "学校、养老院和雇主需要在烟雾到来之前制定计划，因为脆弱人群可能无法迅速采取行动。"
+        },
+        {
+          "id": "s20",
+          "text": "The larger lesson is that exposure is shaped by buildings, work rules, public information, and access to cleaner air, not only by personal choice.",
+          "translation": "更重要的启示是：暴露程度由建筑、工作规则、公共信息和获得更清洁空气的机会所塑造，而不只是由个人选择决定。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s3",
+      "kind": "grammar",
+      "title": "turn + 形容词 / long after 从句",
+      "body": "turn 在这里是系动词，后接形容词 hazy，表示“变得…”，类似 become/go。long after 引导时间状语从句，long 修饰 after，强调“在…之后很久”。整句用 clear sky 与 hazy 的对比，写出烟雾的滞后影响。",
+      "example": "The sky turned grey long after the fire had been put out."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s4",
+      "kind": "exam-tip",
+      "title": "最高级后置定语 + 过去分词同位语",
+      "body": "The pollutant of greatest health concern 中，of greatest health concern 后置修饰 pollutant，相当于 the pollutant that causes the greatest health concern。known as PM2.5 是过去分词短语，补充说明 fine particulate matter 的名称。阅读题常把这种后置修饰改写成定语从句来设题。",
+      "example": "The issue of greatest public concern is often air pollution, known as a silent killer."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s7",
+      "kind": "cohesion",
+      "title": "短句总结，承上启下",
+      "body": "Risk is not equal for everyone 只有六个词，却起到段落枢纽的作用：它总结前文“症状”，又引出后文“哪些人更脆弱”。学术写作中这种短句叫 transition sentence，用来从普遍现象过渡到具体人群。",
+      "example": "The benefits are real. They are not equal for everyone."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s10",
+      "kind": "vocabulary",
+      "title": "translate A into B 的引申义",
+      "body": "translate 本义是“翻译”，这里引申为“把…转化为…”，translate measurements into practical advice = 把测量数据转化为实用建议。另注意 s11 的 be told to do 是被动结构，表示“被告知去做某事”，不是“被告知某事”。",
+      "example": "Good research should translate evidence into practical guidance."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s14",
+      "kind": "cohesion",
+      "title": "some... but any... 的让步对比",
+      "body": "Some planned fires can reduce... 先承认计划烧除的好处，but any fire produces smoke 再用 any 强调“无一例外”的代价，呼应前句 a difficult balance。some 与 any 的对举，是议论文中“承认一方、再指出局限”的典型写法。",
+      "example": "Some online courses save time, but any course still requires real practice."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s20",
+      "kind": "writing",
+      "title": "is shaped by..., not only by...",
+      "body": "shape 在此不是“形状”，而是“塑造、决定”。句子用被动 is shaped by 引出四个并列名词短语（buildings、work rules、public information、access to cleaner air），最后用 not only by personal choice 收尾，把责任从个人扩大到社会条件。这个句式很适合议论文结尾。",
+      "example": "Health is shaped by diet, sleep, income, and access to care, not only by personal willpower."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "hazy",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈheɪzi/",
+      "surfaceForms": ["hazy"],
+      "meaningInContext": "unclear or misty because smoke or dust is hanging in the air",
+      "zhHint": "雾蒙蒙的；朦胧的",
+      "collocation": "a hazy sky / hazy conditions",
+      "example": "A clear sky can turn hazy long after the flames themselves are out of sight.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "haze 是名词“霾、薄雾”；hazy 也可引申为“模糊的”：a hazy memory。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "haze",
+              "pos": "n.",
+              "meaningEn": "thin smoke, dust, or mist in the air that makes it less clear",
+              "zhHint": "霾；薄雾"
+            },
+            {
+              "term": "hazily",
+              "pos": "adv.",
+              "meaningEn": "in an unclear or misty way",
+              "zhHint": "朦胧地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "misty",
+              "pos": "adj.",
+              "meaningEn": "covered with small drops of water that make it hard to see far",
+              "zhHint": "有雾的",
+              "note": "misty 多指水雾；hazy 常指烟尘造成的能见度下降。"
+            },
+            {
+              "term": "blurry",
+              "pos": "adj.",
+              "meaningEn": "not clear in shape or detail",
+              "zhHint": "模糊的",
+              "note": "blurry 多指画面、视力；hazy 可指空气，也可指记忆。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a hazy sky",
+              "meaningEn": "a sky that is not clear because of smoke or dust",
+              "zhHint": "雾蒙蒙的天空"
+            },
+            {
+              "term": "hazy conditions",
+              "meaningEn": "weather in which it is hard to see far",
+              "zhHint": "能见度低的天气"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "pollutant",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/pəˈluːtənt/",
+      "surfaceForms": ["pollutant"],
+      "meaningInContext": "a substance that makes air, water, or soil dirty and harmful",
+      "zhHint": "污染物",
+      "collocation": "air pollutant / industrial pollutants",
+      "example": "The pollutant of greatest health concern is often fine particulate matter, known as PM2.5.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "pollute 是动词“污染”，pollution 是名词“污染”，pollutant 指具体的“污染物”，可数。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "pollute",
+              "pos": "v.",
+              "meaningEn": "to make air, water, or soil dirty and unsafe",
+              "zhHint": "污染"
+            },
+            {
+              "term": "pollution",
+              "pos": "n.",
+              "meaningEn": "the state of being dirty or harmful because of waste",
+              "zhHint": "污染（不可数）"
+            },
+            {
+              "term": "polluted",
+              "pos": "adj.",
+              "meaningEn": "made dirty or harmful by waste",
+              "zhHint": "受污染的"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "particulate matter",
+              "meaningEn": "tiny solid or liquid particles that hang in the air",
+              "zhHint": "颗粒物"
+            },
+            {
+              "term": "emission",
+              "pos": "n.",
+              "meaningEn": "gas or other substance sent out into the air",
+              "zhHint": "排放物"
+            },
+            {
+              "term": "contaminant",
+              "pos": "n.",
+              "meaningEn": "a substance that makes something less pure or safe",
+              "zhHint": "污染物；杂质"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "air pollutant",
+              "meaningEn": "a substance that makes the air harmful to breathe",
+              "zhHint": "空气污染物"
+            },
+            {
+              "term": "industrial pollutants",
+              "meaningEn": "harmful substances released by factories",
+              "zhHint": "工业污染物"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "particulate matter",
+      "type": "collocation",
+      "pos": "n.",
+      "surfaceForms": ["particulate matter"],
+      "meaningInContext": "tiny solid or liquid particles suspended in the air that can be breathed into the lungs",
+      "zhHint": "颗粒物",
+      "collocation": "fine particulate matter / airborne particulate matter",
+      "example": "The pollutant of greatest health concern is often fine particulate matter, known as PM2.5.",
+      "sentenceId": "s4",
+      "isCore": true,
+      "note": "常用缩写 PM（PM2.5、PM10）。particulate 是形容词“颗粒状的”；matter 在这里是“物质”，不是“事情”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形拆解",
+          "items": [
+            {
+              "term": "particle",
+              "pos": "n.",
+              "meaningEn": "an extremely small piece of something",
+              "zhHint": "颗粒；微粒"
+            },
+            {
+              "term": "particulate",
+              "pos": "adj.",
+              "meaningEn": "existing as tiny separate particles",
+              "zhHint": "颗粒状的"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "PM2.5",
+              "meaningEn": "particles smaller than 2.5 micrometres that can reach deep into the lungs",
+              "zhHint": "细颗粒物",
+              "note": "2.5 指直径不超过 2.5 微米。"
+            },
+            {
+              "term": "PM10",
+              "meaningEn": "particles smaller than 10 micrometres that can enter the nose and throat",
+              "zhHint": "可吸入颗粒物"
+            },
+            {
+              "term": "dust",
+              "pos": "n.",
+              "meaningEn": "fine dry powder made of tiny particles",
+              "zhHint": "粉尘"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "fine particulate matter",
+              "meaningEn": "very small particles that pose the greatest health risk",
+              "zhHint": "细颗粒物"
+            },
+            {
+              "term": "airborne particulate matter",
+              "meaningEn": "particles carried in the air",
+              "zhHint": "空气中的颗粒物"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "exposure",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪkˈspəʊʒə/",
+      "surfaceForms": ["exposure"],
+      "meaningInContext": "the state of being in contact with smoke or another harmful substance over time",
+      "zhHint": "暴露；接触",
+      "collocation": "exposure to smoke / long-term exposure",
+      "example": "Exposure can cause burning eyes, coughing, breathing difficulty, and the worsening of heart or lung disease.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "expose v.；固定结构 exposure to + 名词。本篇三次出现 exposure（s6、s9、s20），都是“暴露于烟雾”的意思。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "expose",
+              "pos": "v.",
+              "meaningEn": "to put someone in contact with something harmful",
+              "zhHint": "使暴露于；使接触"
+            },
+            {
+              "term": "exposed",
+              "pos": "adj.",
+              "meaningEn": "not protected from something harmful",
+              "zhHint": "暴露的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "exposure to smoke",
+              "meaningEn": "being in contact with smoke",
+              "zhHint": "接触烟雾"
+            },
+            {
+              "term": "long-term exposure",
+              "meaningEn": "being in contact with something harmful for a long time",
+              "zhHint": "长期暴露"
+            },
+            {
+              "term": "reduce exposure",
+              "meaningEn": "to make contact with something harmful less frequent",
+              "zhHint": "减少暴露"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "exposure vs contact",
+          "items": [
+            {
+              "term": "contact",
+              "pos": "n.",
+              "meaningEn": "the state of touching or communicating with someone or something",
+              "zhHint": "接触；联系",
+              "note": "contact 是中性词；exposure 常含“暴露于有害物、且可能持续”的意味。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "vulnerable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈvʌlnərəbl/",
+      "surfaceForms": ["vulnerable"],
+      "meaningInContext": "more likely to be harmed because of age, health, or living conditions",
+      "zhHint": "脆弱的；易受伤害的",
+      "collocation": "vulnerable groups / be vulnerable to",
+      "example": "Children, older adults, pregnant people, outdoor workers, and people with asthma or heart conditions may be more vulnerable.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "be vulnerable to + 名词；名词 vulnerability。公共卫生文件里的 vulnerable groups 指需要优先保护的人群。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "vulnerability",
+              "pos": "n.",
+              "meaningEn": "the state of being easily harmed",
+              "zhHint": "脆弱性；易受伤害"
+            },
+            {
+              "term": "vulnerably",
+              "pos": "adv.",
+              "meaningEn": "in a way that shows weakness or lack of protection",
+              "zhHint": "脆弱地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "susceptible",
+              "pos": "adj.",
+              "meaningEn": "easily affected or harmed by something",
+              "zhHint": "易受影响的；易感的",
+              "note": "be susceptible to infection；比 vulnerable 更强调“容易被影响”。"
+            },
+            {
+              "term": "at risk",
+              "meaningEn": "likely to be harmed",
+              "zhHint": "处于风险中的",
+              "note": "at-risk groups 与 vulnerable groups 常可互换。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "vulnerable groups",
+              "meaningEn": "people who need extra protection from harm",
+              "zhHint": "脆弱群体"
+            },
+            {
+              "term": "be vulnerable to disease",
+              "meaningEn": "to be more likely to become ill",
+              "zhHint": "易患病"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "air quality",
+      "type": "collocation",
+      "pos": "n.",
+      "surfaceForms": ["air-quality"],
+      "meaningInContext": "the condition of the air, especially how clean or polluted it is",
+      "zhHint": "空气质量",
+      "collocation": "air-quality standards / improve air quality",
+      "example": "Public air-quality systems translate measurements into practical advice.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "作定语时带连字符：air-quality systems；作名词短语写 air quality。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "air quality index (AQI)",
+              "meaningEn": "a number used to show how polluted the air is",
+              "zhHint": "空气质量指数"
+            },
+            {
+              "term": "air pollution",
+              "meaningEn": "the presence of harmful substances in the air",
+              "zhHint": "空气污染"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "air-quality standards",
+              "meaningEn": "official limits on how much pollution is allowed in the air",
+              "zhHint": "空气质量标准"
+            },
+            {
+              "term": "improve air quality",
+              "meaningEn": "to make the air cleaner",
+              "zhHint": "改善空气质量"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "filtration",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/fɪlˈtreɪʃn/",
+      "surfaceForms": ["filtration"],
+      "meaningInContext": "the process of passing air through a filter so that particles are removed",
+      "zhHint": "过滤",
+      "collocation": "effective filtration / air filtration",
+      "example": "During a smoke event, people may be told to reduce outdoor activity, close windows, or use effective filtration.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "filter 既可作名词“过滤器”，也可作动词“过滤”。HEPA filter 是高效空气过滤器。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "filter",
+              "pos": "n./v.",
+              "meaningEn": "a device that removes particles from air or water; to remove particles",
+              "zhHint": "过滤器；过滤"
+            },
+            {
+              "term": "filtered",
+              "pos": "adj.",
+              "meaningEn": "passed through a filter to remove particles",
+              "zhHint": "经过滤的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "effective filtration",
+              "meaningEn": "filtration that actually removes most harmful particles",
+              "zhHint": "有效过滤"
+            },
+            {
+              "term": "air filtration system",
+              "meaningEn": "equipment that cleans the air indoors",
+              "zhHint": "空气过滤系统"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "HEPA filter",
+              "meaningEn": "a high-efficiency filter that traps very small particles",
+              "zhHint": "高效空气过滤器"
+            },
+            {
+              "term": "air purifier",
+              "meaningEn": "a machine that cleans the air in a room",
+              "zhHint": "空气净化器"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "portable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈpɔːtəbl/",
+      "surfaceForms": ["portable"],
+      "meaningInContext": "light and easy to carry or move from place to place",
+      "zhHint": "便携的",
+      "collocation": "a portable device / portable air cleaner",
+      "example": "A portable air cleaner or a high-efficiency filter can lower indoor particle levels when it is used correctly.",
+      "sentenceId": "s12",
+      "isCore": true,
+      "note": "反义 fixed / stationary。portable air cleaner 指可搬动的空气净化器。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "portability",
+              "pos": "n.",
+              "meaningEn": "the quality of being easy to carry",
+              "zhHint": "便携性"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "portable air cleaner",
+              "meaningEn": "a movable machine that cleans indoor air",
+              "zhHint": "便携式空气净化器"
+            },
+            {
+              "term": "portable device",
+              "meaningEn": "a small piece of equipment that is easy to carry",
+              "zhHint": "便携设备"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "mobile",
+              "pos": "adj.",
+              "meaningEn": "able to move or be moved easily",
+              "zhHint": "可移动的"
+            },
+            {
+              "term": "handheld",
+              "pos": "adj.",
+              "meaningEn": "small enough to hold and use in the hand",
+              "zhHint": "手持的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "fuel",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈfjuːəl/",
+      "surfaceForms": ["fuel"],
+      "meaningInContext": "dry plants and other material that can burn in a wildfire",
+      "zhHint": "燃料；可燃物",
+      "collocation": "built-up fuel / fossil fuel",
+      "example": "Some planned fires can reduce built-up fuel and lower the chance of a much larger disaster, but any fire produces smoke.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "野火语境里 fuel 指“可燃物”（枯草、灌木、树枝），不只是汽油。built-up fuel 是长期堆积的可燃物。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "fuel",
+              "pos": "v.",
+              "meaningEn": "to supply something with material for burning or energy",
+              "zhHint": "给…提供燃料",
+              "note": "fuel growth 也可引申为“助长增长”。"
+            },
+            {
+              "term": "refuel",
+              "pos": "v.",
+              "meaningEn": "to fill a vehicle or machine with fuel again",
+              "zhHint": "补充燃料"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "built-up fuel",
+              "meaningEn": "dry plants and wood that have accumulated over time",
+              "zhHint": "堆积的可燃物"
+            },
+            {
+              "term": "fossil fuel",
+              "meaningEn": "coal, oil, or gas formed from ancient remains",
+              "zhHint": "化石燃料"
+            },
+            {
+              "term": "fuel load",
+              "meaningEn": "the amount of burnable material in an area",
+              "zhHint": "可燃物载量"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "forecast",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈfɔːkɑːst/",
+      "surfaceForms": ["forecast", "forecasts"],
+      "meaningInContext": "an official statement about what is likely to happen, such as weather or smoke conditions",
+      "zhHint": "预报；预测",
+      "collocation": "weather forecast / smoke forecast",
+      "example": "Communities need forecasts, public communication, safe indoor spaces, and plans for vulnerable residents.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "动词 forecast 的过去式和过去分词通常仍写 forecast（不规则变化）。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "forecast",
+              "pos": "v.",
+              "meaningEn": "to say what is likely to happen in the future",
+              "zhHint": "预报；预测"
+            },
+            {
+              "term": "forecaster",
+              "pos": "n.",
+              "meaningEn": "a person who predicts future conditions",
+              "zhHint": "预报员"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "prediction",
+              "pos": "n.",
+              "meaningEn": "a statement about what will happen in the future",
+              "zhHint": "预测"
+            },
+            {
+              "term": "projection",
+              "pos": "n.",
+              "meaningEn": "an estimate of a future amount based on current data",
+              "zhHint": "预测值；推算"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "weather forecast",
+              "meaningEn": "a report on expected weather conditions",
+              "zhHint": "天气预报"
+            },
+            {
+              "term": "smoke forecast",
+              "meaningEn": "a prediction of where wildfire smoke will go",
+              "zhHint": "烟雾预报"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "resident",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈrezɪdənt/",
+      "surfaceForms": ["resident", "residents"],
+      "meaningInContext": "a person who lives in a particular area or community",
+      "zhHint": "居民",
+      "collocation": "local residents / vulnerable residents",
+      "example": "Communities need forecasts, public communication, safe indoor spaces, and plans for vulnerable residents.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "resident 也可作形容词“居住的”：the resident population。注意与 residence（住所）区分。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reside",
+              "pos": "v.",
+              "meaningEn": "to live in a particular place",
+              "zhHint": "居住",
+              "note": "较正式，常见 reside in。"
+            },
+            {
+              "term": "residence",
+              "pos": "n.",
+              "meaningEn": "a house or the place where someone lives",
+              "zhHint": "住所；居住"
+            },
+            {
+              "term": "residential",
+              "pos": "adj.",
+              "meaningEn": "relating to areas where people live",
+              "zhHint": "住宅的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "local residents",
+              "meaningEn": "people who live in the area",
+              "zhHint": "当地居民"
+            },
+            {
+              "term": "vulnerable residents",
+              "meaningEn": "residents who need extra protection",
+              "zhHint": "脆弱居民"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "inhabitant",
+              "pos": "n.",
+              "meaningEn": "a person or animal that lives in a place",
+              "zhHint": "居民；栖居者",
+              "note": "比 resident 更中性，常用于描述地区人口。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "responsibility",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˌspɒnsəˈbɪləti/",
+      "surfaceForms": ["responsibility"],
+      "meaningInContext": "a duty to deal with a problem or take care of something",
+      "zhHint": "责任",
+      "collocation": "a public-health responsibility / take responsibility for",
+      "example": "Managing smoke is therefore both an environmental task and a public-health responsibility.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "responsible adj.；be responsible for 对…负责。responsibility 既可数（a responsibility）也可不可数（take responsibility）。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "responsible",
+              "pos": "adj.",
+              "meaningEn": "having the duty to deal with something",
+              "zhHint": "负责的"
+            },
+            {
+              "term": "responsibly",
+              "pos": "adv.",
+              "meaningEn": "in a careful and sensible way",
+              "zhHint": "负责任地"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "take responsibility for",
+              "meaningEn": "to accept the duty to deal with something",
+              "zhHint": "对…负责"
+            },
+            {
+              "term": "a sense of responsibility",
+              "meaningEn": "a feeling that you should do what is right",
+              "zhHint": "责任感"
+            },
+            {
+              "term": "public-health responsibility",
+              "meaningEn": "a duty related to protecting the health of the public",
+              "zhHint": "公共卫生责任"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "asthma",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈæsmə/",
+      "surfaceForms": ["asthma"],
+      "meaningInContext": "a medical condition that makes breathing difficult, especially during smoke events",
+      "zhHint": "哮喘",
+      "collocation": "asthma attack / people with asthma",
+      "example": "Children, older adults, pregnant people, outdoor workers, and people with asthma or heart conditions may be more vulnerable.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "发音时 th 不发音，读 /ˈæsmə/。常见搭配 asthma attack（哮喘发作）。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "respiratory disease",
+              "meaningEn": "an illness that affects breathing",
+              "zhHint": "呼吸系统疾病"
+            },
+            {
+              "term": "breathing difficulty",
+              "meaningEn": "the condition of finding it hard to breathe",
+              "zhHint": "呼吸困难"
+            },
+            {
+              "term": "allergy",
+              "pos": "n.",
+              "meaningEn": "a harmful reaction of the body to a substance",
+              "zhHint": "过敏"
+            }
+          ]
+        },
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "asthmatic",
+              "pos": "adj./n.",
+              "meaningEn": "relating to asthma; a person who has asthma",
+              "zhHint": "哮喘的；哮喘患者"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "indoor",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈɪndɔː/",
+      "surfaceForms": ["indoor"],
+      "meaningInContext": "located or happening inside a building",
+      "zhHint": "室内的",
+      "collocation": "indoor air / indoor spaces",
+      "example": "The amount of risk also depends on how smoky the air is, how long exposure lasts, and whether a person can reach cleaner indoor air.",
+      "sentenceId": "s9",
+      "isCore": true,
+      "note": "indoors 是副词“在室内”：stay indoors；indoor 是形容词：indoor air。反义 outdoor / outdoors。",
+      "expansionGroups": [
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "outdoor",
+              "pos": "adj.",
+              "meaningEn": "happening or located outside a building",
+              "zhHint": "室外的"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "indoor vs indoors",
+          "items": [
+            {
+              "term": "indoors",
+              "pos": "adv.",
+              "meaningEn": "inside a building",
+              "zhHint": "在室内",
+              "note": "stay indoors 待在室内；修饰名词要用 indoor：indoor air。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "indoor air quality",
+              "meaningEn": "how clean the air inside a building is",
+              "zhHint": "室内空气质量"
+            },
+            {
+              "term": "safe indoor spaces",
+              "meaningEn": "rooms where people can breathe cleaner air during a smoke event",
+              "zhHint": "安全的室内空间"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "policy",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈpɒləsi/",
+      "surfaceForms": ["policy"],
+      "meaningInContext": "a set of plans or principles officially adopted to guide decisions and actions",
+      "zhHint": "政策",
+      "collocation": "public policy / wildfire policy",
+      "example": "Wildfire policy involves a difficult balance.",
+      "sentenceId": "s13",
+      "isCore": true,
+      "note": "policy 可数：a policy / policies。注意与 politics（政治）、police（警察）拼写区分。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "policymaker",
+              "pos": "n.",
+              "meaningEn": "a person who makes official rules and plans",
+              "zhHint": "政策制定者"
+            },
+            {
+              "term": "policy-making",
+              "pos": "n.",
+              "meaningEn": "the process of deciding official rules and plans",
+              "zhHint": "政策制定"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "public policy",
+              "meaningEn": "the official plans of a government",
+              "zhHint": "公共政策"
+            },
+            {
+              "term": "policy decision",
+              "meaningEn": "a choice about what official rules should be",
+              "zhHint": "政策决定"
+            },
+            {
+              "term": "wildfire policy",
+              "meaningEn": "official plans for managing wildfires and their effects",
+              "zhHint": "野火政策"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "policy vs politics vs police",
+          "items": [
+            {
+              "term": "politics",
+              "pos": "n.",
+              "meaningEn": "the activities and ideas involved in governing a country",
+              "zhHint": "政治"
+            },
+            {
+              "term": "police",
+              "pos": "n.",
+              "meaningEn": "the official organization that protects people and enforces the law",
+              "zhHint": "警察"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Wildfire smoke can affect people hundreds or thousands of kilometers away from the fire itself.",
+        "answer": true,
+        "evidenceSentenceId": "s1",
+        "explanation": "s1 原句：its smoke affects people hundreds or even thousands of kilometers away；s2 还说明了风如何跨境输送气体和颗粒物。"
+      },
+      {
+        "id": "tf2",
+        "statement": "PM2.5 particles are too large to enter the deep lungs.",
+        "answer": false,
+        "evidenceSentenceId": "s5",
+        "explanation": "s5 明确说 These particles are small enough to travel deep into the lungs。too...to 表示“太…而不能”，与原文 small enough to 相反。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Every person faces exactly the same level of risk from wildfire smoke.",
+        "answer": false,
+        "evidenceSentenceId": "s7",
+        "explanation": "s7 用短句 Risk is not equal for everyone 直接否定。s8 还列出儿童、老年人、孕妇、户外工作者和哮喘患者等更脆弱的人群。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Planned fires may reduce the chance of a larger disaster, although they still produce smoke.",
+        "answer": true,
+        "evidenceSentenceId": "s14",
+        "explanation": "s14 先承认 planned fires 能 reduce built-up fuel and lower the chance of a much larger disaster，再用 but any fire produces smoke 指出代价，题干用 although 改写转折，意思一致。"
+      },
+      {
+        "id": "tf5",
+        "statement": "Personal choice is the only factor that shapes a person's exposure to smoke.",
+        "answer": false,
+        "evidenceSentenceId": "s20",
+        "explanation": "s20 结尾是 not only by personal choice，前面还列出 buildings、work rules、public information 和 access to cleaner air。only 与 not only 直接冲突。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "A clear sky can turn ______ long after the flames are out of sight.",
+        "answer": "hazy",
+        "acceptedAnswers": ["hazy"],
+        "wordId": "v01",
+        "evidenceSentenceId": "s3",
+        "explanation": "turn + 形容词表示“变得…”；hazy 指烟尘使天空变得雾蒙蒙。turn 后不能接副词 hazily。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "The ______ of greatest health concern is often fine particulate matter.",
+        "answer": "pollutant",
+        "acceptedAnswers": ["pollutant"],
+        "wordId": "v02",
+        "evidenceSentenceId": "s4",
+        "explanation": "pollutant = 污染物，作主语；pollution 是不可数名词，指“污染”这一状态，不能指具体某种物质。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Children, older adults, and people with asthma may be more ______ to smoke.",
+        "answer": "vulnerable",
+        "acceptedAnswers": ["vulnerable"],
+        "wordId": "v05",
+        "evidenceSentenceId": "s8",
+        "explanation": "be vulnerable to + 名词 = 易受…伤害；more 修饰形容词，构成比较级 more vulnerable。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "During a smoke event, people may be told to close windows or use effective ______.",
+        "answer": "filtration",
+        "acceptedAnswers": ["filtration"],
+        "wordId": "v07",
+        "evidenceSentenceId": "s11",
+        "explanation": "effective 后接名词，filtration 指“过滤”；filter 是具体的过滤器，语境强调“有效过滤”这一过程。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "Managing smoke is both an environmental task and a public-health ______.",
+        "answer": "responsibility",
+        "acceptedAnswers": ["responsibility"],
+        "wordId": "v12",
+        "evidenceSentenceId": "s16",
+        "explanation": "both A and B 结构，B 与 an environmental task 并列，需要名词 responsibility；public-health 作定语。"
+      }
+    ],
+    "wordBank": [
+      "hazy",
+      "pollutant",
+      "vulnerable",
+      "filtration",
+      "responsibility",
+      "exposure",
+      "portable",
+      "fuel",
+      "forecast",
+      "resident"
+    ]
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "id": "kp15-not-only-but-also",
+  "category": "并列与递进",
+  "title": "必考点 15｜「不仅……而且……」",
+  "pattern": "not only ... but also ...（前后结构平行）",
+  "image": "/translations/kp15-00.jpg",
+  "rule": "基本结构 not only A but also B，A 与 B 必须结构平行：都是名词短语、都是动词短语、或都是句子。连接两个谓语时共用主语和助动词：The green economy has not only contributed ... but also provided ...。若把 Not only 提到句首需部分倒装，六级翻译不强制，平铺更稳。",
+  "pitfalls": [
+    "A / B 必须平行：not only an exchange of objects but also an expression of feelings（都是名词短语）",
+    "共用主语时 but also 后不再重复主语和助动词：has not only contributed ... but also provided ...",
+    "「也」不要另写 also 或 too 叠加，but also 已含「而且」",
+    "主语单复数与谓语一致：Seals have not only practical value but also great artistic value",
+    "主动与被动并列时要各自完整：not only meet ... but are also exported ..."
+  ],
+  "examples": [
+    {
+      "id": "kp15-e01",
+      "title": null,
+      "sourceZh": "交换礼物不仅是物品的交换，也是情感的表达。",
+      "image": "/translations/kp15-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e01-s1",
+          "zh": "交换礼物不仅是物品的交换，也是情感的表达。",
+          "reference": "Exchanging gifts is not only an exchange of objects but also an expression of feelings.",
+          "focus": "动名词主语 + 两个并列名词短语",
+          "note": "课件高亮了 not only / but also；两处都是 an ... of ... 结构，完全平行。",
+          "wordCards": [
+            {
+              "term": "exchange",
+              "pos": "n./v.",
+              "meaningInContext": "the act of giving and receiving between two sides",
+              "zhHint": "交流；交换",
+              "collocation": "economic and cultural exchanges / exchange gifts",
+              "note": "可数名词，多种交流用复数 exchanges。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "exchanging",
+                "exchanges",
+                "exchanged",
+                "exchange"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "一词多义",
+                  "items": [
+                    {
+                      "term": "exchange (n.)",
+                      "pos": "n.",
+                      "meaningEn": "giving and receiving between sides",
+                      "zhHint": "交流 / 交换"
+                    },
+                    {
+                      "term": "exchange (v.)",
+                      "pos": "v.",
+                      "meaningEn": "to give something and receive something",
+                      "zhHint": "交换"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "object",
+              "pos": "n.",
+              "meaningInContext": "a physical thing that can be seen and touched",
+              "zhHint": "物品",
+              "collocation": "an exchange of objects / everyday objects",
+              "note": "与 expression 并列，都是名词短语。",
+              "surfaceForms": [
+                "objecting",
+                "objected",
+                "objects",
+                "object"
+              ]
+            },
+            {
+              "term": "expression",
+              "pos": "n.",
+              "meaningInContext": "the act of showing a feeling or idea",
+              "zhHint": "表达",
+              "collocation": "an expression of feelings",
+              "note": "与 an exchange of objects 结构平行。",
+              "surfaceForms": [
+                "expressioning",
+                "expressioned",
+                "expressions",
+                "expression"
+              ]
+            },
+            {
+              "term": "feeling",
+              "pos": "n.",
+              "meaningInContext": "an emotion such as joy or affection",
+              "zhHint": "情感",
+              "collocation": "an expression of feelings",
+              "note": "表多种情感用复数。",
+              "surfaceForms": [
+                "feelinging",
+                "feelinged",
+                "feelings",
+                "feeling"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [
+        {
+          "chunk": "交换礼物",
+          "en": "Exchanging gifts",
+          "note": "动名词作主语"
+        },
+        {
+          "chunk": "不仅是物品的交换",
+          "en": "is not only an exchange of objects",
+          "note": "第一个名词短语"
+        },
+        {
+          "chunk": "也是情感的表达",
+          "en": "but also an expression of feelings",
+          "note": "结构平行的第二个名词短语"
+        }
+      ],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e02",
+      "title": null,
+      "sourceZh": "绿色经济不仅为中国经济增长做出了贡献，也为其他国家提供了经验。",
+      "image": "/translations/kp15-00.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e02-s1",
+          "zh": "绿色经济不仅为中国经济增长做出了贡献，也为其他国家提供了经验。",
+          "reference": "The green economy has not only contributed to China's economic growth but also provided useful experience for other countries.",
+          "focus": "has not only contributed ... but also provided（共用助动词）",
+          "note": "两个过去分词共用一个 has；contribute to 后接名词短语。",
+          "wordCards": [
+            {
+              "term": "green",
+              "pos": "adj.",
+              "meaningInContext": "concerned with protecting the natural environment",
+              "zhHint": "绿色的；环保的",
+              "collocation": "the green economy / green development",
+              "note": "「绿色经济」固定译法。",
+              "surfaceForms": [
+                "greening",
+                "greened",
+                "greens",
+                "green"
+              ]
+            },
+            {
+              "term": "economy",
+              "pos": "n.",
+              "meaningInContext": "the system of production and trade in a country",
+              "zhHint": "经济",
+              "collocation": "China's economy / economic growth",
+              "note": "名词 economy → 形容词 economic。",
+              "surfaceForms": [
+                "economying",
+                "economies",
+                "economyed",
+                "economy"
+              ]
+            },
+            {
+              "term": "contribute",
+              "pos": "v.",
+              "meaningInContext": "to help bring about a result",
+              "zhHint": "贡献；促成",
+              "collocation": "contribute to / has contributed to",
+              "note": "has not only contributed ... but also provided 共用助动词。",
+              "surfaceForms": [
+                "contributing",
+                "contributed",
+                "contributes",
+                "contribute"
+              ]
+            },
+            {
+              "term": "economic",
+              "pos": "adj.",
+              "meaningInContext": "connected with the economy",
+              "zhHint": "经济的",
+              "collocation": "economic regions / economic growth",
+              "note": "易混：economical 是「节约的」，不是「经济的」。",
+              "tier": "confusable",
+              "surfaceForms": [
+                "economicing",
+                "economiced",
+                "economics",
+                "economic"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "confusable",
+                  "title": "易混辨析",
+                  "items": [
+                    {
+                      "term": "economic",
+                      "pos": "adj.",
+                      "meaningEn": "relating to the economy",
+                      "zhHint": "经济上的"
+                    },
+                    {
+                      "term": "economical",
+                      "pos": "adj.",
+                      "meaningEn": "not wasting money or resources",
+                      "zhHint": "节约的"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "growth",
+              "pos": "n.",
+              "meaningInContext": "the process of increasing in size or amount",
+              "zhHint": "增长",
+              "collocation": "economic growth / population growth",
+              "note": "「经济增长」economic growth。",
+              "surfaceForms": [
+                "growthing",
+                "growthed",
+                "growths",
+                "growth"
+              ]
+            },
+            {
+              "term": "provide",
+              "pos": "v.",
+              "meaningInContext": "to give or supply something",
+              "zhHint": "提供",
+              "collocation": "provide useful experience / provide support",
+              "note": "与 contributed 并列用过去分词 provided。",
+              "surfaceForms": [
+                "providing",
+                "provided",
+                "provides",
+                "provide"
+              ]
+            },
+            {
+              "term": "experience",
+              "pos": "n.",
+              "meaningInContext": "what someone feels or goes through",
+              "zhHint": "体验",
+              "collocation": "the visitor experience / work experience",
+              "note": "作「体验」不可数。",
+              "surfaceForms": [
+                "experiencing",
+                "experienced",
+                "experiences",
+                "experience"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e03",
+      "title": null,
+      "sourceZh": "乡村旅游不仅吸引了大量游客，也增加了当地居民的收入。",
+      "image": "/translations/kp15-00.jpg",
+      "tags": [
+        "课件原题",
+        "译文补全"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e03-s1",
+          "zh": "乡村旅游不仅吸引了大量游客，也增加了当地居民的收入。",
+          "reference": "Rural tourism has not only attracted large numbers of visitors but also increased the incomes of local residents.",
+          "focus": "has not only attracted ... but also increased",
+          "note": "截图右侧被裁（but also increased），补全 the incomes of local residents；「大量游客」large numbers of visitors。",
+          "wordCards": [
+            {
+              "term": "rural",
+              "pos": "adj.",
+              "meaningInContext": "relating to the countryside",
+              "zhHint": "乡村的",
+              "collocation": "rural tourism / rural areas",
+              "note": "「乡村旅游」rural tourism。",
+              "surfaceForms": [
+                "ruraling",
+                "ruraled",
+                "rurals",
+                "rural"
+              ]
+            },
+            {
+              "term": "tourism",
+              "pos": "n.",
+              "meaningInContext": "the business of providing services for travellers",
+              "zhHint": "旅游业",
+              "collocation": "China's tourism industry / red tourism",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "tourisming",
+                "tourismed",
+                "tourisms",
+                "tourism"
+              ]
+            },
+            {
+              "term": "attract",
+              "pos": "v.",
+              "meaningInContext": "to draw people or attention towards something",
+              "zhHint": "吸引",
+              "collocation": "attract large numbers of visitors",
+              "note": "现在完成时 has attracted。",
+              "surfaceForms": [
+                "attracting",
+                "attracted",
+                "attracts",
+                "attract"
+              ]
+            },
+            {
+              "term": "large numbers of",
+              "pos": "phr.",
+              "meaningInContext": "a great many people or things",
+              "zhHint": "大量的",
+              "collocation": "large numbers of visitors",
+              "note": "后接复数名词。",
+              "surfaceForms": [
+                "large numbers of"
+              ]
+            },
+            {
+              "term": "visitor",
+              "pos": "n.",
+              "meaningInContext": "a person who goes to see a place",
+              "zhHint": "参观者；游客",
+              "collocation": "the visitor experience / visitors to museums",
+              "note": "名词作定语用单数 visitor。",
+              "surfaceForms": [
+                "visitoring",
+                "visitored",
+                "visitors",
+                "visitor"
+              ]
+            },
+            {
+              "term": "increase",
+              "pos": "v./n.",
+              "meaningInContext": "to become larger in amount",
+              "zhHint": "增加",
+              "collocation": "the increasing number of / increase significantly",
+              "note": "已有词条，本知识点复用。",
+              "surfaceForms": [
+                "increasing",
+                "increased",
+                "increases",
+                "increase"
+              ]
+            },
+            {
+              "term": "income",
+              "pos": "n.",
+              "meaningInContext": "money received regularly for work or business",
+              "zhHint": "收入",
+              "collocation": "farmers' incomes / increase incomes",
+              "note": "泛指多人的收入可用复数 incomes。",
+              "surfaceForms": [
+                "incoming",
+                "incomes",
+                "incomed",
+                "income"
+              ]
+            },
+            {
+              "term": "local",
+              "pos": "adj.",
+              "meaningInContext": "belonging to a particular area",
+              "zhHint": "地方的；当地的",
+              "collocation": "local culture / local government",
+              "note": "地方文化 local culture。",
+              "surfaceForms": [
+                "localing",
+                "localed",
+                "locals",
+                "local"
+              ]
+            },
+            {
+              "term": "resident",
+              "pos": "n.",
+              "meaningInContext": "a person who lives in a particular place",
+              "zhHint": "居民",
+              "collocation": "enable residents to / local residents",
+              "note": "复数作 enable 的宾语。",
+              "surfaceForms": [
+                "residenting",
+                "residented",
+                "residents",
+                "resident"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e04",
+      "title": null,
+      "sourceZh": "中国新能源汽车不仅满足国内需求，也出口到许多国家。",
+      "image": "/translations/kp15-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e04-s1",
+          "zh": "中国新能源汽车不仅满足国内需求，也出口到许多国家。",
+          "reference": "China's new energy vehicles not only meet domestic demand but are also exported to many countries.",
+          "focus": "主动 + 被动并列（but are also exported）",
+          "note": "前半主动 meet，后半被动 are exported，两部分都要完整；不能写成 but also exported 省掉 are。",
+          "wordCards": [
+            {
+              "term": "energy",
+              "pos": "n.",
+              "meaningInContext": "power used to make things work",
+              "zhHint": "能源",
+              "collocation": "new energy vehicles / clean energy",
+              "note": "作定语用单数 energy。",
+              "surfaceForms": [
+                "energying",
+                "energies",
+                "energyed",
+                "energy"
+              ]
+            },
+            {
+              "term": "vehicle",
+              "pos": "n.",
+              "meaningInContext": "a machine used for transporting people or goods",
+              "zhHint": "车辆；汽车",
+              "collocation": "new energy vehicles",
+              "note": "新能源汽车固定译法，用复数。",
+              "surfaceForms": [
+                "vehicling",
+                "vehicled",
+                "vehicles",
+                "vehicle"
+              ]
+            },
+            {
+              "term": "meet",
+              "pos": "v.",
+              "meaningInContext": "to satisfy a need or requirement",
+              "zhHint": "满足",
+              "collocation": "meet their basic living needs",
+              "note": "「满足需求」meet needs。",
+              "surfaceForms": [
+                "meeting",
+                "meeted",
+                "meets",
+                "meet",
+                "met"
+              ]
+            },
+            {
+              "term": "domestic",
+              "pos": "adj.",
+              "meaningInContext": "relating to one's own country",
+              "zhHint": "国内的",
+              "collocation": "domestic demand / domestic market",
+              "note": "课件补充词：↔ international 国际的。",
+              "surfaceForms": [
+                "domesticing",
+                "domesticed",
+                "domestics",
+                "domestic"
+              ]
+            },
+            {
+              "term": "demand",
+              "pos": "n.",
+              "meaningInContext": "the desire or need for goods or services",
+              "zhHint": "需求",
+              "collocation": "meet domestic demand / growing demand",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "demanding",
+                "demanded",
+                "demands",
+                "demand"
+              ]
+            },
+            {
+              "term": "export",
+              "pos": "v.",
+              "meaningInContext": "to sell goods to another country",
+              "zhHint": "出口",
+              "collocation": "are exported to many countries",
+              "note": "被动 are also exported，与 meet 并列。",
+              "surfaceForms": [
+                "exporting",
+                "exported",
+                "exports",
+                "export"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e05",
+      "title": null,
+      "sourceZh": "印章不仅具有实用价值，也具有很高的艺术价值。",
+      "image": "/translations/kp15-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e05-s1",
+          "zh": "印章不仅具有实用价值，也具有很高的艺术价值。",
+          "reference": "Seals have not only practical value but also great artistic value.",
+          "focus": "复数主语 + 两个并列名词短语",
+          "note": "主语 Seals 是复数，谓语用 have；「实用价值 / 艺术价值」practical / artistic value。",
+          "wordCards": [
+            {
+              "term": "seal",
+              "pos": "n.",
+              "meaningInContext": "a stamped mark or object used to sign documents",
+              "zhHint": "印章",
+              "collocation": "Seals have ... / a personal seal",
+              "note": "复数主语 Seals 配 have。",
+              "surfaceForms": [
+                "sealing",
+                "sealed",
+                "seals",
+                "seal"
+              ]
+            },
+            {
+              "term": "practical",
+              "pos": "adj.",
+              "meaningInContext": "useful in real situations rather than in theory",
+              "zhHint": "实用的",
+              "collocation": "practical value / practical use",
+              "note": "与 artistic value 并列。",
+              "surfaceForms": [
+                "practicaling",
+                "practicaled",
+                "practicals",
+                "practical"
+              ]
+            },
+            {
+              "term": "artistic",
+              "pos": "adj.",
+              "meaningInContext": "relating to art or beauty",
+              "zhHint": "艺术的",
+              "collocation": "great artistic value",
+              "note": "修饰 value。",
+              "surfaceForms": [
+                "artisticing",
+                "artisticed",
+                "artistics",
+                "artistic"
+              ]
+            },
+            {
+              "term": "value",
+              "pos": "v./n.",
+              "meaningInContext": "to regard something as important; its worth",
+              "zhHint": "重视；价值",
+              "collocation": "were valued by / place value on",
+              "note": "「受到重视」用被动 were valued by。",
+              "surfaceForms": [
+                "valuing",
+                "values",
+                "valued",
+                "value"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "valuable",
+                      "pos": "adj.",
+                      "meaningEn": "worth a lot or very useful",
+                      "zhHint": "有价值的"
+                    },
+                    {
+                      "term": "values",
+                      "pos": "n.",
+                      "meaningEn": "principles about what is important",
+                      "zhHint": "价值观"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e06",
+      "title": null,
+      "sourceZh": "中央电视台总部大楼不仅造型独特，而且采用了许多节能技术。",
+      "image": "/translations/kp15-01.jpg",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e06-s1",
+          "zh": "中央电视台总部大楼不仅造型独特，而且采用了许多节能技术。",
+          "reference": "The CCTV Headquarters is not only unique in shape but also equipped with many energy-saving technologies.",
+          "focus": "is not only + 形容词短语 but also + 过去分词短语",
+          "note": "「造型独特」unique in shape；「采用了」用被动 is equipped with，与 is 共用。",
+          "wordCards": [
+            {
+              "term": "headquarters",
+              "pos": "n.",
+              "meaningInContext": "the main office of an organisation",
+              "zhHint": "总部",
+              "collocation": "the CCTV Headquarters",
+              "note": "形式带 s 但可接单数谓语 is。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "headquartersing",
+                "headquartersed",
+                "headquarterses",
+                "headquarters"
+              ]
+            },
+            {
+              "term": "unique",
+              "pos": "adj.",
+              "meaningInContext": "being the only one of its kind",
+              "zhHint": "独特的",
+              "collocation": "unique in shape / unique aesthetic value",
+              "note": "课件多处出现：独特造型、独特审美价值。",
+              "surfaceForms": [
+                "uniquing",
+                "uniques",
+                "uniqued",
+                "unique"
+              ]
+            },
+            {
+              "term": "shape",
+              "pos": "v./n.",
+              "meaningInContext": "to give a particular form; the form itself",
+              "zhHint": "形状；使成形",
+              "collocation": "uniquely shaped / in the shape of",
+              "note": "过去分词 shaped 作定语。",
+              "surfaceForms": [
+                "shaping",
+                "shapes",
+                "shaped",
+                "shape"
+              ]
+            },
+            {
+              "term": "equip",
+              "pos": "v.",
+              "meaningInContext": "to supply with the necessary tools or features",
+              "zhHint": "配备",
+              "collocation": "be equipped with / equipped with",
+              "note": "被动 is equipped with many ...；双写 p：equipped / equipping。",
+              "surfaceForms": [
+                "equip",
+                "equipped",
+                "equipping",
+                "equips"
+              ]
+            },
+            {
+              "term": "energy-saving",
+              "pos": "adj.",
+              "meaningInContext": "using less energy than usual",
+              "zhHint": "节能的",
+              "collocation": "energy-saving technologies",
+              "note": "复合形容词加连字符。",
+              "surfaceForms": [
+                "energy-saving"
+              ]
+            },
+            {
+              "term": "technology",
+              "pos": "n.",
+              "meaningInContext": "the use of scientific knowledge for practical purposes",
+              "zhHint": "技术",
+              "collocation": "energy-saving technologies / digital technology",
+              "note": "复数 technologies，别写成 technologys；形容词 technological。",
+              "surfaceForms": [
+                "technology",
+                "technologies",
+                "technological"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e07",
+      "title": null,
+      "sourceZh": "卢沟桥不仅具有独特的审美价值，也是中国桥梁建筑史上的重要作品。",
+      "image": "/translations/kp15-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e07-s1",
+          "zh": "卢沟桥不仅具有独特的审美价值，也是中国桥梁建筑史上的重要作品。",
+          "reference": "Lugou Bridge not only has unique aesthetic value but is also an important work in the history of Chinese bridge architecture.",
+          "focus": "not only has ... but is also ...（两个谓语分别补全）",
+          "note": "课件高亮了「具有独特的审美价值」；后半句换谓语 is，必须补出，不能只写 but also an important work。",
+          "wordCards": [
+            {
+              "term": "aesthetic",
+              "pos": "adj.",
+              "meaningInContext": "concerned with beauty and artistic appreciation",
+              "zhHint": "审美的",
+              "collocation": "unique aesthetic value",
+              "note": "「审美价值」aesthetic value。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "aestheticing",
+                "aestheticed",
+                "aesthetics",
+                "aesthetic"
+              ]
+            },
+            {
+              "term": "unique",
+              "pos": "adj.",
+              "meaningInContext": "being the only one of its kind",
+              "zhHint": "独特的",
+              "collocation": "unique in shape / unique aesthetic value",
+              "note": "课件多处出现：独特造型、独特审美价值。",
+              "surfaceForms": [
+                "uniquing",
+                "uniques",
+                "uniqued",
+                "unique"
+              ]
+            },
+            {
+              "term": "value",
+              "pos": "v./n.",
+              "meaningInContext": "to regard something as important; its worth",
+              "zhHint": "重视；价值",
+              "collocation": "were valued by / place value on",
+              "note": "「受到重视」用被动 were valued by。",
+              "surfaceForms": [
+                "valuing",
+                "values",
+                "valued",
+                "value"
+              ],
+              "expansionGroups": [
+                {
+                  "kind": "form",
+                  "title": "词形家族",
+                  "items": [
+                    {
+                      "term": "valuable",
+                      "pos": "adj.",
+                      "meaningEn": "worth a lot or very useful",
+                      "zhHint": "有价值的"
+                    },
+                    {
+                      "term": "values",
+                      "pos": "n.",
+                      "meaningEn": "principles about what is important",
+                      "zhHint": "价值观"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "term": "work",
+              "pos": "n.",
+              "meaningInContext": "a piece of art, writing or construction",
+              "zhHint": "作品",
+              "collocation": "an important work / works of art",
+              "note": "已有词条；此处是「作品」义，可数。",
+              "surfaceForms": [
+                "working",
+                "worked",
+                "works",
+                "work"
+              ]
+            },
+            {
+              "term": "architecture",
+              "pos": "n.",
+              "meaningInContext": "the art and style of designing buildings",
+              "zhHint": "建筑（学）",
+              "collocation": "Chinese bridge architecture / modern architecture",
+              "note": "「桥梁建筑史」the history of bridge architecture。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "architecturing",
+                "architectured",
+                "architectures",
+                "architecture"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    },
+    {
+      "id": "kp15-e08",
+      "title": null,
+      "sourceZh": "粤港澳大湾区不仅是世界级城市群，也是具有国际影响力的科技创新中心。",
+      "image": "/translations/kp15-02.png",
+      "tags": [
+        "课件原题"
+      ],
+      "sentences": [
+        {
+          "id": "kp15-e08-s1",
+          "zh": "粤港澳大湾区不仅是世界级城市群，也是具有国际影响力的科技创新中心。",
+          "reference": "The Guangdong-Hong Kong-Macao Greater Bay Area is not only a world-class city cluster but also an internationally influential center of scientific and technological innovation.",
+          "focus": "is not only A but also B（两个并列名词短语）",
+          "note": "「世界级城市群」a world-class city cluster；「科技创新中心」a center of scientific and technological innovation。",
+          "wordCards": [
+            {
+              "term": "bay",
+              "pos": "n.",
+              "meaningInContext": "a part of the sea partly enclosed by land",
+              "zhHint": "湾；海湾",
+              "collocation": "the Greater Bay Area",
+              "note": "粤港澳大湾区固定译名含 Greater Bay Area。",
+              "surfaceForms": [
+                "baying",
+                "bayed",
+                "bays",
+                "bay"
+              ]
+            },
+            {
+              "term": "world-class",
+              "pos": "adj.",
+              "meaningInContext": "among the best in the world",
+              "zhHint": "世界级的",
+              "collocation": "a world-class city cluster",
+              "note": "复合形容词加连字符。",
+              "surfaceForms": [
+                "world-class"
+              ]
+            },
+            {
+              "term": "cluster",
+              "pos": "n.",
+              "meaningInContext": "a group of similar things close together",
+              "zhHint": "群；集群",
+              "collocation": "a city cluster / a cluster of buildings",
+              "note": "「城市群」city cluster。",
+              "tier": "difficult",
+              "surfaceForms": [
+                "clustering",
+                "clustered",
+                "clusters",
+                "cluster"
+              ]
+            },
+            {
+              "term": "influential",
+              "pos": "adj.",
+              "meaningInContext": "having great power to affect others",
+              "zhHint": "有影响力的",
+              "collocation": "an internationally influential center",
+              "note": "副词 internationally 修饰形容词。",
+              "surfaceForms": [
+                "influentialing",
+                "influentialed",
+                "influentials",
+                "influential"
+              ]
+            },
+            {
+              "term": "international",
+              "pos": "adj.",
+              "meaningInContext": "involving two or more countries",
+              "zhHint": "国际的",
+              "collocation": "international influence / internationally influential",
+              "note": "副词 internationally 修饰形容词 influential。",
+              "surfaceForms": [
+                "international",
+                "internationally",
+                "internationals"
+              ]
+            },
+            {
+              "term": "scientific",
+              "pos": "adj.",
+              "meaningInContext": "relating to science",
+              "zhHint": "科学的",
+              "collocation": "scientific and technological innovation",
+              "note": "与 technological 并列。",
+              "surfaceForms": [
+                "scientificing",
+                "scientificed",
+                "scientifics",
+                "scientific"
+              ]
+            },
+            {
+              "term": "technological",
+              "pos": "adj.",
+              "meaningInContext": "relating to technology",
+              "zhHint": "技术的",
+              "collocation": "technological innovation",
+              "note": "「科技创新」scientific and technological innovation。",
+              "surfaceForms": [
+                "technologicaling",
+                "technologicaled",
+                "technologicals",
+                "technological"
+              ]
+            },
+            {
+              "term": "innovation",
+              "pos": "n.",
+              "meaningInContext": "a new idea, method or invention",
+              "zhHint": "创新",
+              "collocation": "a center of ... innovation / technological innovation",
+              "note": "不可数名词。",
+              "surfaceForms": [
+                "innovationing",
+                "innovationed",
+                "innovations",
+                "innovation"
+              ]
+            }
+          ]
+        }
+      ],
+      "breakdown": [],
+      "pitfalls": []
+    }
+  ]
+}
