@@ -202,14 +202,97 @@ export interface ReviewItem {
   zh_hint?: string | null
   article_id: string
   article_title: string
+  article_title_zh?: string | null
+  origin?: 'article' | 'translation'
+  sentence_id?: string | null
+  sentence_text?: string | null
+  sentence_zh?: string | null
+  topic_id?: string | null
+  example_id?: string | null
   starred: boolean
   last_seen_at: string | null
+}
+
+export interface UpgradeNote {
+  original: string
+  upgraded: string
+  note: string
+}
+
+export interface EssayOption {
+  id: string
+  label: string
+  connective: string
+  original: string
+  upgraded: string
+  upgrades: UpgradeNote[]
+  note?: string | null
+}
+
+export interface EssaySection {
+  id: string
+  name: string
+  role: string
+  hint: string
+  template: string
+  original?: string | null
+  upgrades: UpgradeNote[]
+  options: EssayOption[]
+  tips: string[]
+}
+
+export interface EssayPlaceholder {
+  token: string
+  meaning: string
+  examples: string[]
+}
+
+export interface EssayUpgradeEntry {
+  original: string
+  upgraded: string
+  note: string
+}
+
+export interface Essay {
+  schemaVersion: number
+  id: string
+  category: string
+  title: string
+  pattern: string
+  summary: string
+  source?: string | null
+  wordRange?: string | null
+  keyword: string
+  sections: EssaySection[]
+  placeholders: EssayPlaceholder[]
+  vocabUpgrades: EssayUpgradeEntry[]
+  patternUpgrades: EssayUpgradeEntry[]
+  sampleEssay: string
+  notes: string[]
+}
+
+export interface EssaySummary {
+  id: string
+  category: string
+  title: string
+  pattern: string
+  summary: string
+  wordRange?: string | null
+  keyword: string
+  sectionCount: number
+  optionCount: number
+  placeholderCount: number
+  addedAt?: string | null
 }
 
 export interface Health {
   ok: boolean
   articles: number
   content_errors: string[]
+  translations?: number
+  translation_errors?: string[]
+  essays?: number
+  essay_errors?: string[]
 }
 
 export interface ExportPayload {
@@ -239,6 +322,12 @@ function jsonInit(method: string, body?: unknown): RequestInit {
 
 export const api = {
   health: () => request<Health>('/api/health'),
+
+  listEssays: () =>
+    request<{ items: EssaySummary[]; errors: string[] }>('/api/essays'),
+
+  getEssay: (id: string) =>
+    request<Essay>(`/api/essays/${encodeURIComponent(id)}`),
 
   listTranslations: () =>
     request<{ items: TranslationTopicSummary[]; errors: string[] }>('/api/translations'),

@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "essay-cet6-three-part",
+  "category": "六级作文",
+  "title": "六级作文三段式模板 · 升级版",
+  "pattern": "第一段照抄题目句 + 引入  /  第二段五选三  /  第三段让步 + 升华",
+  "summary": "原模板意思不变，只升级句式和用词。整体走「稳妥盘 + 每段 1–2 个亮点词」：susceptible / indispensable / demonstrates 这类阅卷友好、搭配正确的六级词保留，omnipresent 这类生僻词换掉；结尾 not only 倒装句保留。",
+  "source": "网课截图（7 张）+ 新东方四六级官网 2026 评分解析",
+  "wordRange": "150–200 词；本模板成文约 180 词（含两条例证）",
+  "keyword": "六级 作文 三段式 模板 升级版 高分词汇 高分句式",
+  "sections": [
+    {
+      "id": "intro",
+      "name": "第一段 · 六级（第一句照抄题目给定句）",
+      "role": "intro",
+      "hint": "第一句照抄题目给定句，原样抄写不做改动；第二句才用模板。",
+      "template": "{Doing sth} is, therefore, of great necessity, and the following factors can well account for this phenomenon.",
+      "original": "{Doing sth} is, therefore, of great necessity. The following factors can account for this issue.",
+      "upgrades": [
+        {
+          "original": "The following factors can account for this issue.",
+          "upgraded": "and the following factors can well account for this phenomenon",
+          "note": "两句合并为并列复合句，句式更丰富；issue → phenomenon 更书面；account for 前加 well 加强节奏。"
+        }
+      ],
+      "tips": [
+        "备选强调句版本：There is no denying that {doing sth} is of great necessity...（想让开头更亮眼时可用）"
+      ]
+    },
+    {
+      "id": "body",
+      "name": "第二段 · 五选三",
+      "role": "body",
+      "hint": "从下面 5 条论据里挑 3 条，分别用 First and foremost, / Furthermore, / Last but not least, 引出。建议类型错开：宏观 / 痛点 / 情感 / 趋势 / 健康。",
+      "template": "First and foremost, ... Furthermore, ... Last but not least, ...",
+      "original": "Firstly, ... Moreover, ... At last, ...",
+      "upgrades": [
+        {
+          "original": "Firstly, / Moreover, / At last,",
+          "upgraded": "First and foremost, / Furthermore, / Last but not least,",
+          "note": "三个都是书面正式衔接词；At last 偏口语，建议换掉。"
+        }
+      ],
+      "options": [
+        {
+          "id": "opt1",
+          "label": "① 宏观经济",
+          "connective": "First and foremost,",
+          "original": "Owing to the prosperity of China's economy, the whole country is promoting the policy of {sth}. Therefore, {sth} is {adj}.",
+          "upgraded": "Owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of {sth}. Consequently, {sth} is becoming increasingly {adj}.",
+          "upgrades": [
+            {
+              "original": "is promoting the policy",
+              "upgraded": "is vigorously promoting the policy",
+              "note": "加 vigorously（有力地）强化论证力度。"
+            },
+            {
+              "original": "Therefore, {sth} is {adj}.",
+              "upgraded": "Consequently, {sth} is becoming increasingly {adj}.",
+              "note": "Therefore → Consequently 让衔接词多样化；becoming increasingly 让层次更丰富。"
+            }
+          ],
+          "note": "原图在此处被截断，按可见部分定稿；如还有后半句可补进 JSON。"
+        },
+        {
+          "id": "opt2",
+          "label": "② 减少压力",
+          "connective": "Furthermore,",
+          "original": "Due to the busy schedule of university life, college students — who are engaged in studying, club work and job hunting — are especially susceptible to omnipresent stress. Through {doing sth}, their long-standing pressure can be effectively reduced.",
+          "upgraded": "Due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress. Through {doing sth}, their long-standing pressure can be effectively alleviated.",
+          "upgrades": [
+            {
+              "original": "busy schedule",
+              "upgraded": "demanding schedule",
+              "note": "demanding 是六级高频词，比 busy 更书面。"
+            },
+            {
+              "original": "especially susceptible to omnipresent stress",
+              "upgraded": "particularly susceptible to pervasive stress",
+              "note": "保留 susceptible（六级词、搭配 be susceptible to 正确，属亮点词）；omnipresent 不在六级核心词里且拼写易错，换成 pervasive。"
+            },
+            {
+              "original": "can be effectively reduced",
+              "upgraded": "can be effectively alleviated",
+              "note": "alleviate 替代 reduce，是阅卷明确认可的六级动词；被动语态本身也是加分句式。"
+            }
+          ]
+        },
+        {
+          "id": "opt3",
+          "label": "③ 情感",
+          "connective": "Last but not least,",
+          "original": "Emotional factors do play an important role in {doing sth}. When {sb} {do sth}, the positive emotion of {achievement / satisfaction / relief} can be triggered.",
+          "upgraded": "Emotional factors do play an indispensable role in {doing sth}. When {sb} {do sth}, a sense of {achievement / satisfaction / relief} can be triggered.",
+          "upgrades": [
+            {
+              "original": "an important role",
+              "upgraded": "an indispensable role",
+              "note": "indispensable 是 14 分档标志词，阅卷印象强。"
+            },
+            {
+              "original": "the positive emotion of",
+              "upgraded": "a sense of",
+              "note": "a sense of achievement / satisfaction / relief 是固定地道搭配，避免中式英语。"
+            }
+          ],
+          "note": "do play 强调句保留，本身就是加分句式。"
+        },
+        {
+          "id": "opt4",
+          "label": "④ 环保",
+          "connective": "（备选，可与前三条替换）",
+          "original": "With the increasing awareness of environmental protection, more and more people start to realize that it is more environmentally friendly to {do sth}. As a result, {sth} is becoming {popular / a daily habit}.",
+          "upgraded": "With the increasing awareness of environmental protection, a growing number of individuals start to realize that it is more environmentally friendly to {do sth}. As a result, {sth} is becoming {increasingly popular / a daily habit}.",
+          "upgrades": [
+            {
+              "original": "more and more people",
+              "upgraded": "a growing number of individuals",
+              "note": "阅卷明确点名的中式英语扣分项；注意后接复数名词、谓语用复数。"
+            },
+            {
+              "original": "{popular / a daily habit}",
+              "upgraded": "{increasingly popular / a daily habit}",
+              "note": "槽位内升级，increasingly popular 比 popular 更地道。"
+            }
+          ]
+        },
+        {
+          "id": "opt5",
+          "label": "⑤ 身心健康",
+          "connective": "（备选，可与前三条替换）",
+          "original": "{Doing sth} protects our physical and mental health in the long run. A recent survey shows that students who keep this habit report lower stress and better sleep, because they are no longer pushed around by endless notifications.",
+          "upgraded": "{Doing sth} protects our physical and mental health in the long run. A recent survey demonstrates that students who keep this habit report lower stress and better sleep, as they are no longer overwhelmed by endless notifications.",
+          "upgrades": [
+            {
+              "original": "A recent survey shows",
+              "upgraded": "A recent survey demonstrates",
+              "note": "demonstrate 比 show / indicate 更正式，阅卷印象加分。"
+            },
+            {
+              "original": "because",
+              "upgraded": "as",
+              "note": "书面衔接词替换。"
+            },
+            {
+              "original": "pushed around",
+              "upgraded": "overwhelmed",
+              "note": "去掉口语感，overwhelmed 是六级词。"
+            }
+          ],
+          "note": "in the long run 是地道短语，保留。"
+        }
+      ],
+      "tips": [
+        "衔接词后的主句首字母要小写：First and foremost, owing to...",
+        "五选三尽量按题目话题挑最贴的 3 条，不要每篇都填一样的。",
+        "每条论据可按字数补一个 For instance... 例证句，加 1–2 分。"
+      ]
+    },
+    {
+      "id": "ending",
+      "name": "第三段 · 结尾（让步 + 升华）",
+      "role": "ending",
+      "hint": "先让步承认代价，再用 not only 倒装句升华。倒装句背熟再用，没把握可换保守版。",
+      "template": "Admittedly, {doing sth} may require time and effort, but its long-term benefits are well worth it. Once we spare no effort to {do sth}, not only will it benefit us, but it will also benefit {future generations / the whole campus / the people around us}.",
+      "original": "Admittedly, {doing sth} may take time and effort, but its long-term benefits are worth it. Once we spare no efforts to {do sth}, it can benefit not only us but also {future generations / the whole campus / the people around us}.",
+      "upgrades": [
+        {
+          "original": "may take time and effort",
+          "upgraded": "may require time and effort",
+          "note": "require 比 take 更书面。"
+        },
+        {
+          "original": "benefits are worth it",
+          "upgraded": "benefits are well worth it",
+          "note": "well worth 是地道搭配。"
+        },
+        {
+          "original": "spare no efforts",
+          "upgraded": "spare no effort",
+          "note": "习语的正确形式用单数 effort。"
+        },
+        {
+          "original": "it can benefit not only us but also {future generations / the whole campus / the people around us}",
+          "upgraded": "not only will it benefit us, but it will also benefit {future generations / the whole campus / the people around us}",
+          "note": "not only 放句首引发倒装，是 14 分档明确的加分句式；意思完全不变。"
+        }
+      ],
+      "tips": [
+        "保守版（不用倒装）：it can benefit not only us but also {future generations / the whole campus / the people around us}.",
+        "结尾别照抄开头，用不同语言重申观点并升华。"
+      ]
+    }
+  ],
+  "placeholders": [
+    {
+      "token": "{Doing sth}",
+      "meaning": "动名词短语，首字母大写，用在段首/句首（第一段、论据⑤）。",
+      "examples": [
+        "阅读：Reading books",
+        "社团：Joining clubs",
+        "运动：Taking regular exercise"
+      ]
+    },
+    {
+      "token": "{doing sth}",
+      "meaning": "动名词短语，小写，用在句中（论据②③、第三段）。",
+      "examples": [
+        "阅读：reading books",
+        "社团：joining clubs",
+        "运动：taking regular exercise"
+      ]
+    },
+    {
+      "token": "{do sth}",
+      "meaning": "动词原形短语，跟在 to 后面（论据④、第三段）。",
+      "examples": [
+        "阅读：read more books",
+        "社团：join a club",
+        "运动：exercise regularly"
+      ]
+    },
+    {
+      "token": "{sth}",
+      "meaning": "名词 / 动名词，做主语或宾语。",
+      "examples": [
+        "阅读：reading books",
+        "社团：club activities",
+        "运动：regular exercise"
+      ]
+    },
+    {
+      "token": "{adj}",
+      "meaning": "形容词，跟在 be 动词后（论据①）。",
+      "examples": [
+        "阅读：beneficial",
+        "社团：rewarding",
+        "运动：essential"
+      ]
+    },
+    {
+      "token": "{sb}",
+      "meaning": "表示人的名词或代词（论据③）。",
+      "examples": [
+        "阅读：students",
+        "社团：college students",
+        "运动：we"
+      ]
+    },
+    {
+      "token": "{achievement / satisfaction / relief}",
+      "meaning": "三选一，搭配 a sense of 使用（论据③）。",
+      "examples": [
+        "成就感：achievement",
+        "满足感：satisfaction",
+        "释然感：relief"
+      ]
+    },
+    {
+      "token": "{increasingly popular / a daily habit}",
+      "meaning": "二选一，描述事物变得流行或成为日常（论据④）。",
+      "examples": [
+        "阅读：increasingly popular",
+        "社团：a daily habit",
+        "运动：increasingly popular"
+      ]
+    },
+    {
+      "token": "{future generations / the whole campus / the people around us}",
+      "meaning": "三选一，结尾升华的对象。",
+      "examples": [
+        "长远：future generations",
+        "校园：the whole campus",
+        "身边：the people around us"
+      ]
+    }
+  ],
+  "vocabUpgrades": [
+    {
+      "original": "important",
+      "upgraded": "crucial / vital / indispensable",
+      "note": "indispensable 是 14 分档标志词。"
+    },
+    {
+      "original": "show",
+      "upgraded": "demonstrate / indicate / reveal",
+      "note": "demonstrate 更正式。"
+    },
+    {
+      "original": "reduce / help",
+      "upgraded": "alleviate / enhance / boost",
+      "note": "阅卷明确的六级动词替换，每处约加 0.5 分（印象层面）。"
+    },
+    {
+      "original": "many",
+      "upgraded": "a growing number of / a multitude of",
+      "note": "注意后面接复数名词 + 复数谓语。"
+    },
+    {
+      "original": "more and more people",
+      "upgraded": "a growing number of individuals",
+      "note": "避开中式英语扣分项。"
+    },
+    {
+      "original": "busy",
+      "upgraded": "demanding",
+      "note": "describe schedule 更书面。"
+    },
+    {
+      "original": "omnipresent",
+      "upgraded": "pervasive",
+      "note": "生僻词风险高，pervasive 是六级正式词。"
+    },
+    {
+      "original": "pushed around",
+      "upgraded": "overwhelmed",
+      "note": "去掉口语感。"
+    },
+    {
+      "original": "the positive emotion of",
+      "upgraded": "a sense of",
+      "note": "固定地道搭配。"
+    },
+    {
+      "original": "spare no efforts",
+      "upgraded": "spare no effort",
+      "note": "习语正确形式用单数 effort。"
+    }
+  ],
+  "patternUpgrades": [
+    {
+      "original": "两句简单句并列",
+      "upgraded": "合并为并列复合句（... necessity, and the following factors ...）",
+      "note": "第一段。"
+    },
+    {
+      "original": "do play an important role",
+      "upgraded": "do play an indispensable role",
+      "note": "强调句保留，换高级形容词。"
+    },
+    {
+      "original": "can be effectively reduced",
+      "upgraded": "can be effectively alleviated",
+      "note": "被动语态 + 六级动词，双重加分。"
+    },
+    {
+      "original": "it can benefit not only us but also ...",
+      "upgraded": "not only will it benefit us, but it will also benefit ...",
+      "note": "not only 句首倒装，14 分档加分句式。"
+    },
+    {
+      "original": "Therefore",
+      "upgraded": "Consequently",
+      "note": "衔接词多样化。"
+    }
+  ],
+  "sampleEssay": "Reading books is, therefore, of great necessity, and the following factors can well account for this phenomenon. First and foremost, owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of reading books. For instance, many communities have built public libraries to encourage people to read in their spare time. Consequently, reading books is becoming increasingly beneficial. Furthermore, due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress. Through reading books, their long-standing pressure can be effectively alleviated. A student who reads regularly often finds it easier to calm down after a busy day. Last but not least, emotional factors do play an indispensable role in reading books. When students read more books, a sense of achievement can be triggered. Admittedly, reading books may require time and effort, but its long-term benefits are well worth it. Once we spare no effort to read more books, not only will it benefit us, but it will also benefit future generations.",
+  "notes": [
+    "高级 ≠ 生僻：评分标准里没有「词越难分越高」，阅卷看的是六级核心词 + 地道搭配 + 零语法错误。",
+    "每段亮点词控制在 1–2 个：② susceptible / pervasive / alleviated，③ indispensable，⑤ demonstrates；满篇堆砌反而刻意、易翻车。",
+    "字数：六级作文 150–200 词，少于 150 扣 1–2 分，多于 220 扣 1 分；本模板纯套句约 150 词，加两条例证约 180 词，正好卡在上沿。",
+    "别全篇照套：阅卷老师对模板痕迹敏感，五选三要按题目挑最贴的 3 条，{adj} 和结尾对象也要跟着换。",
+    "倒装句 not only will it benefit us, but it will also benefit ... 结构固定，背熟再用；没把握用保守版。",
+    "衔接词后主句首字母小写：First and foremost, owing to...（模板槽位原样大写，实际写作时注意）。"
+  ]
+}

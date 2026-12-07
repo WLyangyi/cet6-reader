@@ -10,7 +10,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import content, db, translation_content
+from . import content, db, essay_content, translation_content
 
 
 @asynccontextmanager
@@ -18,6 +18,7 @@ async def lifespan(_: FastAPI):
     db.init_db()
     content.reload()
     translation_content.reload()
+    essay_content.reload()
     yield
 
 
@@ -90,6 +91,13 @@ def _require_topic(topic_id: str):
     return topic
 
 
+def _require_essay(essay_id: str):
+    essay = essay_content.get_essay(essay_id)
+    if essay is None:
+        raise HTTPException(status_code=404, detail=f"Essay '{essay_id}' not found")
+    return essay
+
+
 def _all_vocab() -> list[dict[str, Any]]:
     """文章词汇与翻译题词卡合并，共享同一套星标 / 掌握 / 复习状态。"""
     groups: dict[str, dict[str, Any]] = {}
@@ -112,6 +120,8 @@ def health() -> dict[str, Any]:
         "content_errors": content.errors(),
         "translations": len(translation_content.all_topics()),
         "translation_errors": translation_content.errors(),
+        "essays": len(essay_content.all_essays()),
+        "essay_errors": essay_content.errors(),
     }
 
 
@@ -134,12 +144,15 @@ def list_articles() -> dict[str, Any]:
 def reload_articles() -> dict[str, Any]:
     content.reload()
     translation_content.reload()
+    essay_content.reload()
     return {
         "ok": True,
         "errors": content.errors(),
         "translation_errors": translation_content.errors(),
+        "essay_errors": essay_content.errors(),
         "count": len(content.all_articles()),
         "translation_count": len(translation_content.all_topics()),
+        "essay_count": len(essay_content.all_essays()),
     }
 
 
@@ -165,6 +178,19 @@ def get_translation_topic(topic_id: str) -> dict[str, Any]:
         "topic": translation_content.topic_payload(topic),
         "vocabState": {key: states.get(key, _empty_vocab_state(key)) for key in keys},
     }
+
+
+@app.get("/api/essays")
+def list_essays() -> dict[str, Any]:
+    return {
+        "items": [essay_content.essay_summary(essay) for essay in essay_content.all_essays()],
+        "errors": essay_content.errors(),
+    }
+
+
+@app.get("/api/essays/{essay_id}")
+def get_essay(essay_id: str) -> dict[str, Any]:
+    return essay_content.essay_payload(_require_essay(essay_id))
 
 
 @app.get("/api/articles/{article_id}")
@@ -230,12 +256,30 @@ def put_vocab(body: VocabStateIn) -> dict[str, Any]:
 def get_review(limit: int = Query(default=15, ge=1, le=50)) -> dict[str, Any]:
     items = _all_vocab()
     states = db.get_vocab_states()
+    # 句子 id 在不同文章里会重复（s1、s2...），必须按 (article_id, sentence_id) 定位。
+    sentences: dict[tuple[str, str], dict[str, Any]] = {}
+    for article in content.all_articles():
+        for paragraph in article.paragraphs:
+            for sentence in paragraph.sentences:
+                sentences[(article.id, sentence.id)] = {
+                    "text": sentence.text,
+                    "translation": sentence.translation,
+                }
+        # 题目选项里的词卡用 question id 作为 sentenceId，这里也建一份上下文
+        for question in article.readingQuestions:
+            text = " ".join([question.stem, *(option.text for option in question.options)])
+            sentences[(article.id, question.id)] = {
+                "text": text,
+                "translation": question.stemZh or "",
+            }
     candidates = []
     for item in items:
         state = states.get(item["term_key"], _empty_vocab_state(item["term_key"]))
         if state["mastered"]:
             continue
         source = item["sources"][0]
+        origin = source.get("origin", "article")
+        sentence = sentences.get((source["article_id"], source.get("sentence_id", "")), {})
         candidates.append(
             {
                 "term_key": item["term_key"],
@@ -246,6 +290,13 @@ def get_review(limit: int = Query(default=15, ge=1, le=50)) -> dict[str, Any]:
                 "zh_hint": source["zh_hint"],
                 "article_id": source["article_id"],
                 "article_title": source["article_title"],
+                "article_title_zh": source.get("article_title_zh"),
+                "origin": origin,
+                "sentence_id": source.get("sentence_id"),
+                "sentence_text": source.get("reference") if origin == "translation" else sentence.get("text"),
+                "sentence_zh": source.get("source_zh") if origin == "translation" else sentence.get("translation"),
+                "topic_id": source.get("topic_id"),
+                "example_id": source.get("example_id"),
                 "starred": state["starred"],
                 "last_seen_at": state["last_seen_at"],
             }

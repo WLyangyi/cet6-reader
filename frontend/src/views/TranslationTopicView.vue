@@ -36,9 +36,14 @@ watch(topicId, () => void load())
 
 <template>
   <div class="tt-page">
-    <RouterLink to="/translation" class="back-link">
-      <ArrowLeft :size="14" /> 返回知识点目录
-    </RouterLink>
+    <div class="tt-back-row">
+      <RouterLink v-if="route.query.from === 'review'" to="/review" class="back-link">
+        <ArrowLeft :size="14" /> 返回今日复习
+      </RouterLink>
+      <RouterLink to="/translation" class="back-link">
+        <ArrowLeft :size="14" /> 返回知识点目录
+      </RouterLink>
+    </div>
 
     <div v-if="store.loading" class="tt-state">正在加载知识点…</div>
     <div v-else-if="store.error" class="error-box">{{ store.error }}</div>
@@ -102,6 +107,12 @@ watch(topicId, () => void load())
   display: flex;
   flex-direction: column;
   gap: 18px;
+}
+
+.tt-back-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 .back-link {

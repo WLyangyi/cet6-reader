@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
-import { ArrowRight, BookOpen, RefreshCw, Sparkles } from 'lucide-vue-next'
+import { ArrowRight, BookOpen, PenLine, RefreshCw, Sparkles } from 'lucide-vue-next'
 import { api, type ArticleSummary } from '../api'
 import RingProgress from '../components/RingProgress.vue'
 import { percent } from '../utils'
@@ -93,6 +93,9 @@ onMounted(load)
             class="btn btn-primary"
           >
             继续学习 <ArrowRight :size="15" />
+          </RouterLink>
+          <RouterLink to="/essay" class="btn">
+            <PenLine :size="15" /> 作文模板
           </RouterLink>
           <RouterLink to="/vocab" class="btn">
             <BookOpen :size="15" /> 打开词汇本

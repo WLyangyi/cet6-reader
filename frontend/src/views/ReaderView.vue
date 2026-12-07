@@ -242,6 +242,9 @@ function toggleMastered(key: string): void {
   <div v-else-if="article" class="reader-page">
     <header class="reader-head">
       <div class="title-block">
+        <RouterLink v-if="route.query.from === 'review'" to="/review" class="back-link review-back">
+          <ArrowLeft :size="14" /> 返回今日复习
+        </RouterLink>
         <RouterLink to="/" class="back-link">
           <ArrowLeft :size="14" /> 文章库
         </RouterLink>

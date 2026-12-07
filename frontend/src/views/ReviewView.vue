@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
-import { ArrowRight, RefreshCw, Sparkles } from 'lucide-vue-next'
+
+import { ArrowLeft, ArrowRight, RefreshCw, Sparkles } from 'lucide-vue-next'
 import { api, type AggregatedVocab, type ReviewItem } from '../api'
 import AudioButton from '../components/AudioButton.vue'
 import RingProgress from '../components/RingProgress.vue'
@@ -16,10 +17,99 @@ const answered = ref(false)
 const selected = ref<string | null>(null)
 const options = ref<string[]>([])
 const direction = ref<Direction>('meaning-to-term')
+// 每一题的作答快照，用于前后翻题时恢复当时的选项与判定
+interface StepState {
+  answered: boolean
+  selected: string | null
+  options: string[]
+  direction: Direction
+}
+const stepStates = ref<Array<StepState | null>>([])
 const loading = ref(true)
 const error = ref<string | null>(null)
 const finished = ref(false)
 const total = ref(0)
+
+// 复习进度保存在会话里：从「来自哪里」跳到文章/知识点后返回时接着做，不重头开始。
+interface ReviewSession {
+  queue: ReviewItem[]
+  index: number
+  correctCount: number
+  answered: boolean
+  selected: string | null
+  options: string[]
+  direction: Direction
+  finished: boolean
+  total: number
+  stepStates?: Array<StepState | null>
+}
+const SESSION_KEY = 'cet6-reader-review-session'
+
+function readSession(): ReviewSession | null {
+  try {
+    const raw = sessionStorage.getItem(SESSION_KEY)
+    if (!raw) return null
+    const saved = JSON.parse(raw) as ReviewSession
+    if (!Array.isArray(saved.queue) || !saved.queue.length) return null
+    if (!Number.isInteger(saved.index) || saved.index < 0 || saved.index >= saved.queue.length) return null
+    if (!Array.isArray(saved.options)) return null
+    return saved
+  } catch {
+    return null
+  }
+}
+
+function saveCurrentStep(): void {
+  if (!queue.value.length || stepStates.value.length !== queue.value.length) return
+  stepStates.value[index.value] = {
+    answered: answered.value,
+    selected: selected.value,
+    options: [...options.value],
+    direction: direction.value,
+  }
+}
+
+function restoreStep(at: number): void {
+  const step = stepStates.value[at]
+  if (!step) {
+    setupQuestion()
+    return
+  }
+  answered.value = step.answered
+  selected.value = step.selected
+  options.value = [...step.options]
+  direction.value = step.direction
+}
+
+function saveSession(): void {
+  if (loading.value || !queue.value.length) return
+  saveCurrentStep()
+  const session: ReviewSession = {
+    queue: queue.value,
+    index: index.value,
+    correctCount: correctCount.value,
+    answered: answered.value,
+    selected: selected.value,
+    options: options.value,
+    direction: direction.value,
+    finished: finished.value,
+    total: total.value,
+    stepStates: stepStates.value,
+  }
+  try {
+    sessionStorage.setItem(SESSION_KEY, JSON.stringify(session))
+  } catch {
+    // 隐私模式下 sessionStorage 可能不可写，忽略即可
+  }
+}
+
+function clearSession(): void {
+  try {
+    sessionStorage.removeItem(SESSION_KEY)
+  } catch {
+    // 同上
+  }
+}
 
 const current = computed(() => queue.value[index.value] ?? null)
 const progress = computed(() =>
@@ -35,6 +125,40 @@ const isCorrect = computed(() => answered.value && selected.value === correctOpt
 const promptHint = computed(() =>
   direction.value === 'meaning-to-term' ? current.value?.zh_hint ?? '' : '',
 )
+const sourceRoute = computed(() => {
+  const item = current.value
+  if (!item) return { name: 'home' }
+  if (item.origin === 'translation') {
+    return {
+      name: 'translation-topic',
+      params: { id: item.topic_id || item.article_id },
+      query: { ...(item.example_id ? { example: item.example_id } : {}), from: 'review' },
+    }
+  }
+  return {
+    name: 'reader',
+    params: { id: item.article_id },
+    query: { ...(item.sentence_id ? { sentence: item.sentence_id } : {}), from: 'review' },
+  }
+})
+const sourceLabel = computed(() => {
+  const item = current.value
+  if (!item) return ''
+  if (item.origin === 'translation') return `翻译 · ${item.article_title}`
+  return item.article_title_zh || item.article_title
+})
+const sentenceSegments = computed(() => {
+  const sentence = current.value?.sentence_text ?? ''
+  const term = current.value?.term ?? ''
+  if (!sentence || !term) return []
+  const at = sentence.toLowerCase().indexOf(term.toLowerCase())
+  if (at < 0) return [{ text: sentence, hit: false }]
+  return [
+    { text: sentence.slice(0, at), hit: false },
+    { text: sentence.slice(at, at + term.length), hit: true },
+    { text: sentence.slice(at + term.length), hit: false },
+  ].filter((part) => part.text.length > 0)
+})
 const summaryMessage = computed(() => {
   const value = percent(correctCount.value, queue.value.length || 1)
   if (value >= 90) return '这批词已经很稳，明天再来一组。'
@@ -68,7 +192,7 @@ function setupQuestion(): void {
   }
 }
 
-async function load(): Promise<void> {
+async function load(forceNew = false): Promise<void> {
   loading.value = true
   error.value = null
   finished.value = false
@@ -76,21 +200,42 @@ async function load(): Promise<void> {
   correctCount.value = 0
   answered.value = false
   selected.value = null
+  if (forceNew) clearSession()
+  const saved = forceNew ? null : readSession()
 
   try {
     const [review, vocab] = await Promise.all([api.getReview(15), api.listVocab()])
-    queue.value = review.items
     allItems.value = vocab.items
-    total.value = review.total
-    if (queue.value.length === 0) {
-      finished.value = true
-      return
+    if (saved) {
+      queue.value = saved.queue
+      stepStates.value =
+        Array.isArray(saved.stepStates) && saved.stepStates.length === saved.queue.length
+          ? saved.stepStates
+          : saved.queue.map(() => null)
+      index.value = saved.index
+      correctCount.value = saved.correctCount
+      const step = stepStates.value[index.value]
+      answered.value = step?.answered ?? saved.answered
+      selected.value = step?.selected ?? saved.selected
+      options.value = step?.options ?? saved.options
+      direction.value = step?.direction ?? saved.direction
+      finished.value = saved.finished
+      total.value = saved.total || review.total
+    } else {
+      queue.value = review.items
+      stepStates.value = queue.value.map(() => null)
+      total.value = review.total
+      if (queue.value.length === 0) {
+        finished.value = true
+        return
+      }
+      setupQuestion()
     }
-    setupQuestion()
   } catch (cause) {
     error.value = cause instanceof Error ? cause.message : String(cause)
   } finally {
     loading.value = false
+    saveSession()
   }
 }
 
@@ -103,15 +248,27 @@ function choose(option: string): void {
   void api
     .postReview({ term_key: current.value.term_key, result: right })
     .catch((cause) => console.error('review log failed', cause))
+  saveSession()
 }
 
 function next(): void {
+  saveCurrentStep()
   if (index.value + 1 >= queue.value.length) {
     finished.value = true
+    saveSession()
     return
   }
   index.value += 1
-  setupQuestion()
+  restoreStep(index.value)
+  saveSession()
+}
+
+function prev(): void {
+  if (index.value <= 0) return
+  saveCurrentStep()
+  index.value -= 1
+  restoreStep(index.value)
+  saveSession()
 }
 
 function optionClass(option: string): string {
@@ -122,7 +279,7 @@ function optionClass(option: string): string {
 }
 
 function restart(): void {
-  void load()
+  void load(true)
 }
 
 onMounted(load)
@@ -226,20 +383,32 @@ onMounted(load)
           </button>
         </div>
 
+        <div v-if="answered && current?.sentence_text" class="context-sentence">
+          <p class="context-label">原句中的用法</p>
+          <p class="context-en">
+            <template v-for="(part, partIndex) in sentenceSegments" :key="partIndex">
+              <mark v-if="part.hit" class="context-hit">{{ part.text }}</mark>
+              <span v-else>{{ part.text }}</span>
+            </template>
+          </p>
+          <p v-if="current.sentence_zh" class="context-zh">{{ current.sentence_zh }}</p>
+        </div>
+
         <div v-if="answered" class="quiz-feedback">
           <p class="verdict" :class="isCorrect ? 'ok' : 'bad'">
             {{ isCorrect ? '正确' : `正确答案：${correctOption}` }}
           </p>
-          <RouterLink
-            v-if="current"
-            :to="{ name: 'reader', params: { id: current.article_id } }"
-            class="source-link"
-          >
-            来自 {{ current.article_title }}
+          <RouterLink v-if="current" :to="sourceRoute" class="source-link">
+            来自 {{ sourceLabel }}
           </RouterLink>
-          <button type="button" class="btn btn-primary next-btn" @click="next">
-            {{ index + 1 >= queue.length ? '看结果' : '下一个' }} <ArrowRight :size="14" />
-          </button>
+          <div class="quiz-nav">
+            <button type="button" class="btn" :disabled="index === 0" @click="prev">
+              <ArrowLeft :size="14" /> 上一个
+            </button>
+            <button type="button" class="btn btn-primary" @click="next">
+              {{ index + 1 >= queue.length ? '看结果' : '下一个' }} <ArrowRight :size="14" />
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -390,6 +559,42 @@ onMounted(load)
   cursor: default;
 }
 
+.context-sentence {
+  margin-top: 20px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(148, 180, 216, 0.05);
+}
+
+.context-label {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+}
+
+.context-en {
+  margin: 0;
+  color: var(--text);
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.context-hit {
+  padding: 1px 3px;
+  border-radius: 4px;
+  background: rgba(62, 224, 198, 0.16);
+  color: var(--accent);
+}
+
+.context-zh {
+  margin: 7px 0 0;
+  color: var(--text-2);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
 .quiz-feedback {
   display: flex;
   align-items: center;
@@ -424,7 +629,10 @@ onMounted(load)
   color: var(--accent);
 }
 
-.next-btn {
+.quiz-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   margin-left: auto;
 }
 
@@ -535,7 +743,7 @@ onMounted(load)
     align-items: flex-start;
   }
 
-  .next-btn {
+  .quiz-nav {
     margin-left: 0;
   }
 }

@@ -187,6 +187,7 @@ npm run dev
 
 - 文章：`content/articles/*.json`
 - 翻译知识点：`content/translations/*.json`（`_template.json.example` 是模板，不会被加载）
+- 作文模板：`content/essays/*.json`（每套模板一个文件，参考 `essay-cet6-three-part.json`）
 - 高频词表：`content/cet6_highfreq.json`
 
 新增或修改内容后，重启服务，或调用热重载接口：
@@ -195,7 +196,7 @@ npm run dev
 curl -X POST http://127.0.0.1:18766/api/articles/reload
 ```
 
-加载是否有错误，可查看 <http://127.0.0.1:18766/api/health>。
+加载是否有错误，可查看 <http://127.0.0.1:18766/api/health>，其中 `essay_errors` 对应作文模板。
 
 ### 3. 课件截图
 

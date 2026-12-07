@@ -17,6 +17,7 @@ import { RouterLink, RouterView } from 'vue-router'
       <nav class="nav">
         <RouterLink to="/" class="nav-link" exact-active-class="is-exact">文章</RouterLink>
         <RouterLink to="/translation" class="nav-link">翻译知识点</RouterLink>
+        <RouterLink to="/essay" class="nav-link">作文模板</RouterLink>
         <RouterLink to="/vocab" class="nav-link">词汇本</RouterLink>
         <RouterLink to="/review" class="nav-link">今日复习</RouterLink>
         <RouterLink to="/settings" class="nav-link">设置</RouterLink>

@@ -224,7 +224,7 @@
       "example": "There's a psychological aspect to our fears as well.",
       "sentenceId": "s2",
       "isCore": true,
-      "note": "副词形式为 psychologically。阅读中常与 financial / material 对举，提示“表层原因之外的深层原因”。",
+      "note": "速记：看第二个字母——psychological 是 s，想 soul（心理，读 /saɪk/）；physiological 是 h，想 health（身体，读 /fɪz/）。psych- 还比 phys- 多一个 c（想 cognitive 认知），所以心理词更长。考试紧张是心理，手心出汗是生理。副词 psychologically；阅读中常与 financial / material 对举，提示“表层原因之外的深层原因”。",
       "expansionGroups": [
         {
           "kind": "form",
@@ -257,6 +257,19 @@
               "term": "psychological impact",
               "meaningEn": "an effect on a person's mind or emotions",
               "zhHint": "心理影响"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "别和 physiological 混",
+          "items": [
+            {
+              "term": "physiological",
+              "pos": "adj.",
+              "meaningEn": "relating to the body and its physical functions",
+              "zhHint": "生理的；身体机能的",
+              "note": "第二个字母 h → health（身体），读 /fɪz/；对照 psychological 的 s → soul（心理），读 /saɪk/。例：physiological response 生理反应。"
             }
           ]
         }

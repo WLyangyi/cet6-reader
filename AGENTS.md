@@ -57,6 +57,15 @@ Vue 3 + TypeScript + Vite + Pinia + Vue Router（hash 路由）。页面：首�
 
 新增翻译题的正确方式：复制 `_template.json.example` 为 `xxx.json`，填入知识点规则、`examples[].sentences[]`（单句或段落逐句）、`breakdown`、易错点和 `wordCards`，重启或调 reload 接口即可，无需改代码。
 
+### 作文模板板块 `content/essays/`
+
+- `backend/essay_content.py` — 独立内容层，扫描 `content/essays/*.json`（一套模板一个文件），Pydantic 模型 `Essay` 校验。数据模型：`Essay` → `sections[]`（intro/body/ending，含 `template`、`original`、`upgrades[]`、body 段另有 `options[]`）、`placeholders[]`（槽位 + 填法示例）、`vocabUpgrades[]` / `patternUpgrades[]`（升级速查表）、`sampleEssay`、`notes[]`。
+- 接口：`GET /api/essays`（目录摘要）、`GET /api/essays/{id}`（模板详情）；`POST /api/articles/reload` 同时重载文章、翻译与作文内容；`/api/health` 暴露 `essays` / `essay_errors`。
+- 前端：路由 `/essay`、`/essay/:id`；视图 `EssayView.vue` / `EssayDetailView.vue`；无独立 store，页面直接调 `api.listEssays` / `api.getEssay`。默认展示升级后的成句，点「显示原句对照」逐处展开 `原表达 → 升级表达 → 理由`；占位符用正则高亮，论据卡片和范文可一键复制。
+- 已录入「六级作文三段式模板 · 升级版」：原意不变，只升级语言；走「稳妥盘 + 每段 1–2 个亮点词」路线（保留 susceptible / indispensable / demonstrates，换掉 omnipresent 等生僻词），结尾 not only 倒装句保留。
+
+新增作文模板的正确方式：复制 `content/essays/essay-cet6-three-part.json` 改 id 与内容，按 `Essay` 模型填 `sections` / `placeholders` / 升级表 / 范文，重启或调 reload 接口即可，无需改代码。
+
 已录入课件「必考点 01-18」：第一批 `kp01-...json` ~ `kp09-...json`，第二批 `kp10-...json` ~ `kp18-...json`，共 18 个知识点、109 道例题、569 张知识卡片实例（词卡字典 373 个词条）。原题截图共 61 张，放在 `frontend/public/translations/kpNN-MM.ext`，知识点详情页可折叠查看课件页原图，每道例题也能展开自己的题目截图。截图被裁掉或只给中文的译文由 AI 补全，`example.tags` 中标了 `译文补全`，便于人工核对。第二批新增分类：伴随与条件、态度与评价、措施与实施、作用与贡献、因果与使能、并列与递进、方式与目的、文化意象、数量与占比。
 
 ### 数据流
