@@ -4,9 +4,9 @@
 
 - GitHub 仓库：`https://github.com/WLyangyi/cet6-reader`（公开，主分支 `main`）
 - 仓库级提交身份：`WLyangyi` / `168429253+WLyangyi@users.noreply.github.com`
-- 推送注意：本机代理端口会变（曾为 57665，2026-12-08 为 49711）。直连 GitHub 会被重置，必须用环境变量里的代理端口且**强制 HTTP/1.1**，否则报 `Error in the HTTP2 framing layer`：
-  `git -C "D:/英语" -c http.version=HTTP/1.1 -c http.proxy=http://127.0.0.1:49711 -c https.proxy=http://127.0.0.1:49711 push origin main`
-  （端口从 `env | grep -i proxy` 里的 `http_proxy` 读取；push 前可用 `curl -x http://127.0.0.1:端口 https://github.com` 验证代理是否通。）
+- 推送注意：依赖本机代理软件，端口会变（曾为 57665 → 49711 → 52416）。**先验证代理是否真通**：`curl -x http://127.0.0.1:端口 https://github.com` 返回 200 才能推。环境变量里的端口可能是沙箱进程（如 52416 是 sandbox-cli.exe），并非代理软件，会报 502 或超时——此时要让用户打开代理软件。代理通时强制 HTTP/1.1：
+  `git -C "D:/英语" -c http.version=HTTP/1.1 -c http.proxy=http://127.0.0.1:端口 -c https.proxy=http://127.0.0.1:端口 push origin main`
+  SSH 通道可连（已把 github.com host key 加入 known_hosts），但本机 `~/.ssh/id_ed25519` 未被 GitHub 仓库授权，报 `Permission denied (publickey)`，不能作为推送备选。
 - 仓库附带 `.venv`、`node_modules`、`dist`、`data/cet6.db`（用户选择全部提交）。
 
 ## 作文模板 / 范文写作准则（2026-12-08 用户纠正）
