@@ -594,7 +594,11 @@ onMounted(() => {
   }
 
   .vocab-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vocab-card {
+    min-width: 0;
   }
 }
 

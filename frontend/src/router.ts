@@ -9,6 +9,8 @@ import TranslationView from './views/TranslationView.vue'
 import TranslationTopicView from './views/TranslationTopicView.vue'
 import EssayView from './views/EssayView.vue'
 import EssayDetailView from './views/EssayDetailView.vue'
+import WritingView from './views/WritingView.vue'
+import WritingDetailView from './views/WritingDetailView.vue'
 
 export const router = createRouter({
   history: createWebHashHistory(),
@@ -20,6 +22,8 @@ export const router = createRouter({
     { path: '/translation/:id', name: 'translation-topic', component: TranslationTopicView },
     { path: '/essay', name: 'essay', component: EssayView },
     { path: '/essay/:id', name: 'essay-detail', component: EssayDetailView },
+    { path: '/writing', name: 'writing', component: WritingView },
+    { path: '/writing/:id', name: 'writing-detail', component: WritingDetailView },
     { path: '/vocab', name: 'vocab', component: VocabBookView },
     { path: '/review', name: 'review', component: ReviewView },
     { path: '/settings', name: 'settings', component: SettingsView },

@@ -66,6 +66,15 @@ Vue 3 + TypeScript + Vite + Pinia + Vue Router（hash 路由）。页面：首�
 
 新增作文模板的正确方式：复制 `content/essays/essay-cet6-three-part.json` 改 id 与内容，按 `Essay` 模型填 `sections` / `placeholders` / 升级表 / 范文，重启或调 reload 接口即可，无需改代码。
 
+### 范文库板块 `content/essay-samples/`
+
+- `backend/essay_sample_content.py` — 独立内容层，扫描 `content/essay-samples/*.json`（一篇范文一个文件），Pydantic 模型 `EssaySample` 校验。数据模型：`EssaySample` → `paragraphs[]`（intro/body/ending）→ `sentences[]`，每句含 `en` / `zh` / `source`（模板出处）/ `note`；顶层还有 `directions` / `directionsZh` / `givenSentence` / `givenSentenceZh` / `optionsUsed` / `fullText` / `templateId`（关联套用的模板 id）。
+- 接口：`GET /api/essay-samples`（目录摘要）、`GET /api/essay-samples/{id}`（范文详情）；`POST /api/articles/reload` 同时重载；`/api/health` 暴露 `essaySamples` / `essay_sample_errors`。
+- 前端：路由 `/writing`、`/writing/:id`；视图 `WritingView.vue` / `WritingDetailView.vue`；无独立 store，页面直接调 `api.listEssaySamples` / `api.getEssaySample`。详情页顶部题目卡（英文 Directions + 中文、给定首句 + 中文），下面按三段分区、逐句点开看译文与模板出处，底部「复制全文」。
+- 已录入「六级预测 01 · 人工智能的明智使用」：给定首句照抄，第二段五选三挑 ②③⑤，全文 198 词，10 句逐句配中文译文和模板出处。
+
+新增范文的正确方式：复制 `content/essay-samples/essay-sample-ai-wise-use.json` 改 id 与内容，按 `EssaySample` 模型填题目、逐句译文与出处、`fullText`、`templateId`，重启或调 reload 接口即可，无需改代码。
+
 已录入课件「必考点 01-18」：第一批 `kp01-...json` ~ `kp09-...json`，第二批 `kp10-...json` ~ `kp18-...json`，共 18 个知识点、109 道例题、569 张知识卡片实例（词卡字典 373 个词条）。原题截图共 61 张，放在 `frontend/public/translations/kpNN-MM.ext`，知识点详情页可折叠查看课件页原图，每道例题也能展开自己的题目截图。截图被裁掉或只给中文的译文由 AI 补全，`example.tags` 中标了 `译文补全`，便于人工核对。第二批新增分类：伴随与条件、态度与评价、措施与实施、作用与贡献、因果与使能、并列与递进、方式与目的、文化意象、数量与占比。
 
 ### 数据流

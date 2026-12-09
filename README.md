@@ -10,6 +10,7 @@
 - **复习**：按未掌握优先排序的复习队列，记录复习结果
 - **翻译知识点**：18 个必考点、109 道例题、569 张知识卡片，课件原图可折叠查看
 - **作文模板**：六级三段式模板升级版，逐句对照原句与升级句，五选三论据、占位符填法示例、词汇句式升级速查表
+- **范文库**：用模板写成的真题范文，逐句点开看中文译文与模板出处，可一键复制全文
 - **数据迁移**：设置页支持学习数据整体导出 / 导入
 
 ## 技术栈
@@ -18,7 +19,7 @@
 | --- | --- |
 | 后端 | Python 3.10+、FastAPI、Uvicorn、Pydantic 2、SQLite |
 | 前端 | Vue 3、TypeScript、Vite 8、Pinia、Vue Router |
-| 内容 | JSON 文件（`content/articles/`、`content/translations/`、`content/essays/`） |
+| 内容 | JSON 文件（`content/articles/`、`content/translations/`、`content/essays/`、`content/essay-samples/`） |
 
 ## 快速开始
 
@@ -60,12 +61,14 @@ npm run dev
 │   ├── content.py           文章内容加载与词汇聚合
 │   ├── translation_content.py  翻译知识点内容加载
 │   ├── essay_content.py     作文模板内容加载
+│   ├── essay_sample_content.py 范文内容加载
 │   ├── db.py                SQLite 数据层
 │   └── run.py               开发服务器启动脚本
 ├── content/
 │   ├── articles/            文章 JSON（每篇一个文件）
 │   ├── translations/        翻译知识点 JSON（每个知识点一个文件）
 │   ├── essays/              作文模板 JSON（每套模板一个文件）
+│   ├── essay-samples/       范文 JSON（每篇范文一个文件）
 │   └── cet6_highfreq.json   六级高频词表（用于词卡打标）
 ├── data/
 │   └── cet6.db              学习数据库，首次启动自动创建
@@ -89,10 +92,12 @@ npm run dev
 | `GET /api/translations/{id}` | 知识点详情 |
 | `GET /api/essays` | 作文模板目录 |
 | `GET /api/essays/{id}` | 作文模板详情 |
+| `GET /api/essay-samples` | 范文目录 |
+| `GET /api/essay-samples/{id}` | 范文详情（逐句译文与出处） |
 | `GET /api/progress` / `/api/scores` / `/api/vocab` | 学习数据 |
 | `GET /api/review` | 复习队列 |
 | `GET /api/export` / `POST /api/import` | 学习数据导出 / 导入 |
-| `POST /api/articles/reload` | 热重载文章、翻译与作文内容 |
+| `POST /api/articles/reload` | 热重载文章、翻译、作文模板与范文内容 |
 
 完整接口定义见 `backend/main.py`。
 
@@ -103,5 +108,7 @@ npm run dev
 新增翻译知识点：复制 `content/translations/_template.json.example` 为 `xxx.json`，填入规则与例题后重启或调 reload 接口。
 
 新增作文模板：在 `content/essays/` 放一个符合 `backend/essay_content.py` 中 `Essay` 模型的 JSON 文件（参考现有 `essay-cet6-three-part.json`），重启或调 reload 接口即可。模板可包含多个段落、每段多条备选论据、占位符填法示例、词汇 / 句式升级表和范文。
+
+新增范文：在 `content/essay-samples/` 放一个符合 `backend/essay_sample_content.py` 中 `EssaySample` 模型的 JSON 文件（参考现有 `essay-sample-ai-wise-use.json`），填入题目 Directions、给定首句、逐句英文 + 中文译文 + 模板出处、`fullText` 和 `templateId`，重启或调 reload 接口即可。
 
 前端 `frontend/src/api.ts` 的 TS 接口与后端 Pydantic 模型一一对应，改动文章 schema 时两端需同步更新。

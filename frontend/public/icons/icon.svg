@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2033"/>
+      <stop offset="1" stop-color="#070d17"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3ee0c6"/>
+      <stop offset="1" stop-color="#7aa2ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#3ee0c6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#3ee0c6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="230" r="200" fill="url(#glow)"/>
+  <circle cx="256" cy="256" r="150" fill="none" stroke="url(#accent)" stroke-width="26" stroke-linecap="round" stroke-dasharray="700 244" transform="rotate(-90 256 256)"/>
+  <path d="M256 168 V256 L312 288" fill="none" stroke="url(#accent)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256" cy="256" r="14" fill="#3ee0c6"/>
+  <text x="256" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="10" fill="#cfe6ff">CET-6</text>
+</svg>

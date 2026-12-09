@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "essay-sample-ai-wise-use",
+  "category": "六级预测 01",
+  "title": "人工智能的明智使用",
+  "topic": "AI 与校园生活",
+  "directions": "For this part, you are allowed 30 minutes to write an essay. Begin your essay with the following sentence: \"As AI becomes part of school life, students need to learn how to use it wisely instead of depending on it too much.\" Copy this sentence exactly at the beginning of your essay. You should write at least 150 words but no more than 200 words.",
+  "directionsZh": "本部分你有 30 分钟写一篇作文。请以这句话开头：\"随着人工智能成为校园生活的一部分，学生需要学会如何明智地使用它，而不是过度依赖它。\"必须把这句话原样抄在作文开头。字数至少 150 词，不超过 200 词。",
+  "givenSentence": "As AI becomes part of school life, students need to learn how to use it wisely instead of depending on it too much.",
+  "givenSentenceZh": "随着人工智能成为校园生活的一部分，学生需要学会如何明智地使用它，而不是过度依赖它。",
+  "source": "六级预测 01 · 人工智能明智使用",
+  "templateId": "essay-cet6-three-part",
+  "wordCount": 198,
+  "wordRange": "150–200 词",
+  "optionsUsed": ["② 减少压力", "③ 情感", "⑤ 身心健康"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "name": "第一段 · 引入",
+      "role": "intro",
+      "sentences": [
+        {
+          "id": "p1s1",
+          "en": "As AI becomes part of school life, students need to learn how to use it wisely instead of depending on it too much.",
+          "zh": "随着人工智能成为校园生活的一部分，学生需要学会如何明智地使用它，而不是过度依赖它。",
+          "source": "题目给定首句 · 照抄",
+          "note": "Directions 要求原样照抄，标点用词都不能改。"
+        },
+        {
+          "id": "p1s2",
+          "en": "Learning to use AI wisely is, therefore, of great necessity, and the following factors can well account for this phenomenon.",
+          "zh": "因此，学会明智地使用人工智能十分必要，以下因素可以很好地解释这一现象。",
+          "source": "第一段 · 引入句（模板 {Doing sth} 槽位）",
+          "note": "照抄句 + 模板引入句，两句合并为并列复合句。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "第二段 · 论证（②③⑤）",
+      "role": "body",
+      "sentences": [
+        {
+          "id": "p2s1",
+          "en": "First and foremost, due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress.",
+          "zh": "首先，由于大学生活的日程安排紧张，忙于学习、社团工作和求职的大学生尤其容易受到无处不在的压力影响。",
+          "source": "第二段 · 论据②减少压力",
+          "note": "连接词 First and foremost；保留 susceptible to pervasive 亮点搭配。"
+        },
+        {
+          "id": "p2s2",
+          "en": "Through handing routine tasks to AI, their long-standing pressure can be effectively alleviated.",
+          "zh": "通过把常规任务交给人工智能，他们长期以来的压力可以得到有效缓解。",
+          "source": "第二段 · 论据②减少压力（扣题句）",
+          "note": "占位符填具体动作 handing routine tasks to AI（照网课填法），减压因果链闭环；被动语态 + alleviated 保留。"
+        },
+        {
+          "id": "p2s3",
+          "en": "Furthermore, emotional factors do play an indispensable role in learning with AI.",
+          "zh": "此外，情感因素在借助人工智能学习方面确实起着不可或缺的作用。",
+          "source": "第二段 · 论据③情感",
+          "note": "连接词 Furthermore；占位符填具体动作 learning with AI；do play 强调句 + indispensable 保留。"
+        },
+        {
+          "id": "p2s4",
+          "en": "When students work out the key steps by themselves, a sense of achievement can be triggered.",
+          "zh": "当学生自己推导出关键步骤时，成就感就会被激发出来。",
+          "source": "第二段 · 论据③情感（扣题句）",
+          "note": "占位符填具体动作 work out the key steps by themselves（照网课填法）：AI 帮忙但关键步骤自己做，才触发成就感，因果闭环。"
+        },
+        {
+          "id": "p2s5",
+          "en": "Last but not least, setting clear boundaries with AI tools protects our physical and mental health in the long run.",
+          "zh": "最后但同样重要的是，给人工智能工具设定清晰的边界，从长远来看能保护我们的身心健康。",
+          "source": "第二段 · 论据⑤身心健康",
+          "note": "连接词 Last but not least；占位符填具体动作 setting clear boundaries with AI tools，与后文「不再被无休止通知困扰」形成因果；避开原模板抽象的 using AI wisely。"
+        },
+        {
+          "id": "p2s6",
+          "en": "A recent survey demonstrates that students who keep this habit report lower stress and better sleep, as they are no longer overwhelmed by endless notifications.",
+          "zh": "最近一项调查显示，保持这一习惯的学生压力更小、睡眠更好，因为他们不再被无休止的通知所困扰。",
+          "source": "第二段 · 论据⑤身心健康（证据句）",
+          "note": "demonstrates / as / overwhelmed 三处升级词保留。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "第三段 · 结尾",
+      "role": "ending",
+      "sentences": [
+        {
+          "id": "p3s1",
+          "en": "Admittedly, using AI wisely may require time and effort, but its long-term benefits are well worth it.",
+          "zh": "诚然，明智地使用人工智能可能需要时间和精力，但它的长期收益非常值得。",
+          "source": "第三段 · 让步句",
+          "note": "Admittedly 让步；require / well worth it 保留。"
+        },
+        {
+          "id": "p3s2",
+          "en": "Once we spare no effort to use AI wisely, not only will it benefit us, but it will also benefit the whole campus.",
+          "zh": "一旦我们不遗余力地明智使用人工智能，它不仅会让我们受益，也将使整个校园受益。",
+          "source": "第三段 · 倒装升华句",
+          "note": "not only 句首倒装；结尾对象选 the whole campus，贴合校园话题。"
+        }
+      ]
+    }
+  ],
+  "fullText": "As AI becomes part of school life, students need to learn how to use it wisely instead of depending on it too much. Learning to use AI wisely is, therefore, of great necessity, and the following factors can well account for this phenomenon.\n\nFirst and foremost, due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress. Through handing routine tasks to AI, their long-standing pressure can be effectively alleviated. Furthermore, emotional factors do play an indispensable role in learning with AI. When students work out the key steps by themselves, a sense of achievement can be triggered. Last but not least, setting clear boundaries with AI tools protects our physical and mental health in the long run. A recent survey demonstrates that students who keep this habit report lower stress and better sleep, as they are no longer overwhelmed by endless notifications.\n\nAdmittedly, using AI wisely may require time and effort, but its long-term benefits are well worth it. Once we spare no effort to use AI wisely, not only will it benefit us, but it will also benefit the whole campus.",
+  "notes": [
+    "全文 198 词，卡在 150–200 词上限内，故未加例证句。",
+    "给定首句原样照抄，标点用词未改，满足 Directions 的硬性要求。",
+    "②③⑤ 的占位符按网课老师的填法改成具体动作（handing routine tasks to AI / learning with AI + work out the key steps by themselves / setting clear boundaries with AI tools），让「动作 → 结果」的因果链闭合，不再反复写抽象的 using AI wisely。",
+    "第二段五选三挑了 ②③⑤（减少压力 / 情感 / 身心健康），紧扣「学生个人」视角。",
+    "每句点开可看中文译文和模板出处，方便对照模板看占位符怎么填成具体话题。",
+    "本范文严格套用定稿模板的句式和升级词，未额外引入新句型。"
+  ]
+}

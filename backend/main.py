@@ -10,7 +10,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from . import content, db, essay_content, translation_content
+from . import content, db, essay_content, essay_sample_content, translation_content
 
 
 @asynccontextmanager
@@ -19,13 +19,15 @@ async def lifespan(_: FastAPI):
     content.reload()
     translation_content.reload()
     essay_content.reload()
+    essay_sample_content.reload()
     yield
 
 
 app = FastAPI(title="CET-6 Reader", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],
+    # 手机通过局域网 IP 访问时放开来源；仅本地使用时也无副作用。
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -98,6 +100,13 @@ def _require_essay(essay_id: str):
     return essay
 
 
+def _require_essay_sample(sample_id: str):
+    sample = essay_sample_content.get_sample(sample_id)
+    if sample is None:
+        raise HTTPException(status_code=404, detail=f"Essay sample '{sample_id}' not found")
+    return sample
+
+
 def _all_vocab() -> list[dict[str, Any]]:
     """文章词汇与翻译题词卡合并，共享同一套星标 / 掌握 / 复习状态。"""
     groups: dict[str, dict[str, Any]] = {}
@@ -122,6 +131,8 @@ def health() -> dict[str, Any]:
         "translation_errors": translation_content.errors(),
         "essays": len(essay_content.all_essays()),
         "essay_errors": essay_content.errors(),
+        "essaySamples": len(essay_sample_content.all_samples()),
+        "essay_sample_errors": essay_sample_content.errors(),
     }
 
 
@@ -145,14 +156,17 @@ def reload_articles() -> dict[str, Any]:
     content.reload()
     translation_content.reload()
     essay_content.reload()
+    essay_sample_content.reload()
     return {
         "ok": True,
         "errors": content.errors(),
         "translation_errors": translation_content.errors(),
         "essay_errors": essay_content.errors(),
+        "essay_sample_errors": essay_sample_content.errors(),
         "count": len(content.all_articles()),
         "translation_count": len(translation_content.all_topics()),
         "essay_count": len(essay_content.all_essays()),
+        "essay_sample_count": len(essay_sample_content.all_samples()),
     }
 
 
@@ -191,6 +205,22 @@ def list_essays() -> dict[str, Any]:
 @app.get("/api/essays/{essay_id}")
 def get_essay(essay_id: str) -> dict[str, Any]:
     return essay_content.essay_payload(_require_essay(essay_id))
+
+
+@app.get("/api/essay-samples")
+def list_essay_samples() -> dict[str, Any]:
+    return {
+        "items": [
+            essay_sample_content.sample_summary(sample)
+            for sample in essay_sample_content.all_samples()
+        ],
+        "errors": essay_sample_content.errors(),
+    }
+
+
+@app.get("/api/essay-samples/{sample_id}")
+def get_essay_sample(sample_id: str) -> dict[str, Any]:
+    return essay_sample_content.sample_payload(_require_essay_sample(sample_id))
 
 
 @app.get("/api/articles/{article_id}")

@@ -285,6 +285,56 @@ export interface EssaySummary {
   addedAt?: string | null
 }
 
+export interface SampleSentence {
+  id: string
+  en: string
+  zh: string
+  source: string
+  note?: string | null
+}
+
+export interface SampleParagraph {
+  id: string
+  name: string
+  role: string
+  sentences: SampleSentence[]
+}
+
+export interface EssaySample {
+  schemaVersion: number
+  id: string
+  category: string
+  title: string
+  topic: string
+  directions: string
+  directionsZh: string
+  givenSentence: string
+  givenSentenceZh: string
+  source?: string | null
+  templateId?: string | null
+  wordCount: number
+  wordRange: string
+  optionsUsed: string[]
+  paragraphs: SampleParagraph[]
+  fullText: string
+  notes: string[]
+}
+
+export interface EssaySampleSummary {
+  id: string
+  category: string
+  title: string
+  topic: string
+  source?: string | null
+  templateId?: string | null
+  wordCount: number
+  wordRange: string
+  optionsUsed: string[]
+  paragraphCount: number
+  sentenceCount: number
+  addedAt?: string | null
+}
+
 export interface Health {
   ok: boolean
   articles: number
@@ -293,6 +343,8 @@ export interface Health {
   translation_errors?: string[]
   essays?: number
   essay_errors?: string[]
+  essaySamples?: number
+  essay_sample_errors?: string[]
 }
 
 export interface ExportPayload {
@@ -328,6 +380,12 @@ export const api = {
 
   getEssay: (id: string) =>
     request<Essay>(`/api/essays/${encodeURIComponent(id)}`),
+
+  listEssaySamples: () =>
+    request<{ items: EssaySampleSummary[]; errors: string[] }>('/api/essay-samples'),
+
+  getEssaySample: (id: string) =>
+    request<EssaySample>(`/api/essay-samples/${encodeURIComponent(id)}`),
 
   listTranslations: () =>
     request<{ items: TranslationTopicSummary[]; errors: string[] }>('/api/translations'),

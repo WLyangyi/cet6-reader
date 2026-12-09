@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "essay-sample-comfort-zone",
+  "category": "六级预测 05",
+  "title": "走出舒适区",
+  "topic": "个人成长 · 挑战自我",
+  "directions": "For this part, you are allowed 30 minutes to write an essay. Begin your essay with the following sentence: \"Stepping out of our comfort zone often feels uncomfortable before it feels rewarding.\" Copy this sentence exactly at the beginning of your essay. You should write at least 150 words but no more than 200 words. Write your answer on Answer Sheet 1.",
+  "directionsZh": "本部分你有 30 分钟写一篇作文。请以这句话开头：\"走出我们的舒适区，起初往往让人感到不适，之后才会带来回报。\"必须把这句话原样抄在作文开头。字数至少 150 词，不超过 200 词。把答案写在答题卡 1 上。",
+  "givenSentence": "Stepping out of our comfort zone often feels uncomfortable before it feels rewarding.",
+  "givenSentenceZh": "走出我们的舒适区，起初往往让人感到不适，之后才会带来回报。",
+  "source": "六级预测 05 · 走出舒适区",
+  "templateId": "essay-cet6-three-part",
+  "wordCount": 183,
+  "wordRange": "150–200 词",
+  "optionsUsed": ["① 宏观经济", "③ 情感", "⑤ 身心健康"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "name": "第一段 · 引入",
+      "role": "intro",
+      "sentences": [
+        {
+          "id": "p1s1",
+          "en": "Stepping out of our comfort zone often feels uncomfortable before it feels rewarding.",
+          "zh": "走出我们的舒适区，起初往往让人感到不适，之后才会带来回报。",
+          "source": "题目给定首句 · 照抄",
+          "note": "Directions 要求原样照抄；注意 original 里是 feels，别写成 feel。"
+        },
+        {
+          "id": "p1s2",
+          "en": "Stepping out of our comfort zone is, therefore, of great necessity, and the following factors can well account for this phenomenon.",
+          "zh": "因此，走出舒适区十分必要，以下因素可以很好地解释这一现象。",
+          "source": "第一段 · 引入句（模板 {Doing sth} 槽位）",
+          "note": "照抄句 + 模板引入句，两句合并为并列复合句。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "第二段 · 论证（①③⑤）",
+      "role": "body",
+      "sentences": [
+        {
+          "id": "p2s1",
+          "en": "First and foremost, owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of embracing new challenges.",
+          "zh": "首先，得益于中国经济的繁荣，国家正在大力推行鼓励迎接新挑战的政策。",
+          "source": "第二段 · 论据①宏观经济",
+          "note": "连接词 First and foremost；{sth} 填具体动作 embracing new challenges（注意这个槽位在模板里出现两次，两处必须填同一个词）。"
+        },
+        {
+          "id": "p2s2",
+          "en": "Consequently, embracing new challenges is becoming increasingly essential.",
+          "zh": "因此，迎接新挑战正变得越来越重要。",
+          "source": "第二段 · 论据①宏观经济（结论句）",
+          "note": "Consequently + becoming increasingly 是定稿升级点，保留。"
+        },
+        {
+          "id": "p2s3",
+          "en": "Furthermore, emotional factors do play an indispensable role in stepping out of our comfort zone.",
+          "zh": "此外，情感因素在走出舒适区方面确实起着不可或缺的作用。",
+          "source": "第二段 · 论据③情感",
+          "note": "连接词 Furthermore；do play 强调句 + indispensable 保留；{doing sth} 填题目主题的具体动作。"
+        },
+        {
+          "id": "p2s4",
+          "en": "When we tackle tasks once beyond our reach, a sense of achievement can be triggered.",
+          "zh": "当我们处理超出当前能力范围的任务时，成就感就会被激发出来。",
+          "source": "第二段 · 论据③情感（扣题句）",
+          "note": "占位符填具体动作 tackle tasks once beyond our reach：做原本够不着的事 → 成就感，和①的动作不同，因果闭环。"
+        },
+        {
+          "id": "p2s5",
+          "en": "Last but not least, stepping out of our comfort zone protects our physical and mental health in the long run.",
+          "zh": "最后但同样重要的是，走出舒适区从长远来看能保护我们的身心健康。",
+          "source": "第二段 · 论据⑤身心健康",
+          "note": "连接词 Last but not least；{Doing sth} 填题目主题的具体动作；in the long run 地道短语保留。"
+        },
+        {
+          "id": "p2s6",
+          "en": "A recent survey demonstrates that students who regularly challenge themselves report greater confidence and better sleep, as they are no longer overwhelmed by the fear of failure.",
+          "zh": "最近一项调查显示，经常挑战自我的学生更自信、睡眠更好，因为他们不再被对失败的恐惧所困扰。",
+          "source": "第二段 · 论据⑤身心健康（证据句）",
+          "note": "占位符填具体动作 regularly challenge themselves；模板原句的 endless notifications 换成 the fear of failure——「走出舒适区」和「通知」没有因果关系，照搬会生硬。demonstrates / as / overwhelmed 升级词保留。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "第三段 · 结尾",
+      "role": "ending",
+      "sentences": [
+        {
+          "id": "p3s1",
+          "en": "Admittedly, stepping out of our comfort zone may require time and effort, but its long-term benefits are well worth it.",
+          "zh": "诚然，走出舒适区可能需要时间和精力，但它的长期收益非常值得。",
+          "source": "第三段 · 让步句",
+          "note": "Admittedly 让步；require / well worth it 保留。"
+        },
+        {
+          "id": "p3s2",
+          "en": "Once we spare no effort to challenge ourselves, not only will it benefit us, but it will also benefit the whole campus.",
+          "zh": "一旦我们不遗余力地挑战自我，这不仅会让我们受益，也将使整个校园受益。",
+          "source": "第三段 · 倒装升华句",
+          "note": "not only 句首倒装保留；{do sth} 填 challenge ourselves，与前面的动作同义但不重复原句。"
+        }
+      ]
+    }
+  ],
+  "fullText": "Stepping out of our comfort zone often feels uncomfortable before it feels rewarding. Stepping out of our comfort zone is, therefore, of great necessity, and the following factors can well account for this phenomenon.\n\nFirst and foremost, owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of embracing new challenges. Consequently, embracing new challenges is becoming increasingly essential. Furthermore, emotional factors do play an indispensable role in stepping out of our comfort zone. When we tackle tasks once beyond our reach, a sense of achievement can be triggered. Last but not least, stepping out of our comfort zone protects our physical and mental health in the long run. A recent survey demonstrates that students who regularly challenge themselves report greater confidence and better sleep, as they are no longer overwhelmed by the fear of failure.\n\nAdmittedly, stepping out of our comfort zone may require time and effort, but its long-term benefits are well worth it. Once we spare no effort to challenge ourselves, not only will it benefit us, but it will also benefit the whole campus.",
+  "notes": [
+    "全文 183 词，在 150–200 词范围内，故未加例证句。",
+    "给定首句原样照抄：注意 feels uncomfortable before it feels rewarding，两个 feels 不能改。",
+    "五选三挑了 ①③⑤（宏观经济 / 情感 / 身心健康），宏观 → 情感 → 健康，角度错开。",
+    "占位符按网课填法全部填具体动作，三条论据互不相同：① embracing new challenges、③ tackle tasks once beyond our reach、⑤ regularly challenge themselves，每条都直接推出本条结果，不反复填抽象态度词。",
+    "⑤ 的证据句把模板里的 endless notifications 换成 the fear of failure：「走出舒适区」和「通知」没有因果关系，照搬会生硬；其余升级词 demonstrates / as / overwhelmed 保留。",
+    "每句点开可看中文译文和模板出处，方便对照模板看占位符怎么填成具体话题。",
+    "本范文套用定稿模板的句式和升级词，除⑤证据句的扣题替换外未引入新句型。"
+  ]
+}
