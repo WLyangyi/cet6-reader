@@ -1,0 +1,1436 @@
+{
+  "schemaVersion": 1,
+  "id": "green-hydrogen",
+  "title": "Green Hydrogen: Promise and Obstacles",
+  "titleZh": "绿色氢能：前景与障碍",
+  "source": "大学英语六级预测卷 · Section C Passage Two",
+  "difficulty": "CET-6",
+  "wordCount": 405,
+  "tags": ["energy", "hydrogen", "climate", "technology"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Green hydrogen is produced by using renewable electricity to split water into hydrogen and oxygen.",
+          "translation": "绿色氢能是通过用可再生电力把水分解成氢和氧而生产出来的。"
+        },
+        {
+          "id": "s2",
+          "text": "Because the process can avoid direct carbon emissions, many governments see it as a possible fuel for industries that are hard to electrify, such as steelmaking, shipping and long-distance trucking.",
+          "translation": "由于这一过程可以避免直接的碳排放，许多政府把它视为一种可能的燃料，用于钢铁制造、航运和长途货运等难以电气化的行业。"
+        },
+        {
+          "id": "s3",
+          "text": "In these sectors, batteries may be too heavy, or high-temperature heat may be difficult to provide directly with electricity.",
+          "translation": "在这些行业中，电池可能太重，或者高温热量可能难以直接用电提供。"
+        },
+        {
+          "id": "s4",
+          "text": "Hydrogen can also be used to store renewable power when wind or solar production is higher than immediate demand.",
+          "translation": "当风电或光伏发电量高于即时需求时，氢还可以用来储存可再生电力。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "text": "The promise is significant, but the obstacles are equally real.",
+          "translation": "前景十分可观，但障碍同样真实存在。"
+        },
+        {
+          "id": "s6",
+          "text": "Producing green hydrogen is still expensive, and it requires large amounts of renewable electricity.",
+          "translation": "生产绿色氢能仍然昂贵，而且需要大量可再生电力。"
+        },
+        {
+          "id": "s7",
+          "text": "If that electricity is scarce, using it to produce hydrogen may be less efficient than using it directly in homes, factories or electric vehicles.",
+          "translation": "如果这类电力稀缺，用它来生产氢，可能不如直接用于家庭、工厂或电动汽车更有效率。"
+        },
+        {
+          "id": "s8",
+          "text": "Hydrogen is also difficult to store and transport because it has low energy density by volume and can leak from some containers.",
+          "translation": "氢也难以储存和运输，因为它的体积能量密度低，并且可能从某些容器中泄漏。"
+        },
+        {
+          "id": "s9",
+          "text": "New pipelines, storage tanks and safety rules may be needed before it can be used widely.",
+          "translation": "在它能被广泛使用之前，可能需要新的管道、储罐和安全规则。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s10",
+          "text": "These challenges mean that green hydrogen should not be treated as a universal solution for every energy problem.",
+          "translation": "这些挑战意味着，绿色氢能不应被当作解决所有能源问题的万能方案。"
+        },
+        {
+          "id": "s11",
+          "text": "Experts argue that it should be used where direct electrification is impractical.",
+          "translation": "专家认为，它应当被用在直接电气化不切实际的地方。"
+        },
+        {
+          "id": "s12",
+          "text": "For home heating or short car trips, electric technologies may be cheaper and more efficient.",
+          "translation": "对于家庭供暖或短途驾车出行，电动技术可能更便宜、也更高效。"
+        },
+        {
+          "id": "s13",
+          "text": "For heavy industry, however, hydrogen may offer one of the few workable paths to lower emissions.",
+          "translation": "然而对于重工业，氢可能提供了少数几条可行的减排路径之一。"
+        },
+        {
+          "id": "s14",
+          "text": "Policymakers must therefore avoid both excessive optimism and unnecessary delay.",
+          "translation": "因此，政策制定者必须同时避免过度乐观和不必要的拖延。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s15",
+          "text": "The future of green hydrogen will depend on technology, infrastructure and careful choices about where it is truly needed.",
+          "translation": "绿色氢能的未来将取决于技术、基础设施，以及在哪些地方真正需要它的审慎选择。"
+        },
+        {
+          "id": "s16",
+          "text": "Demonstration projects can help reveal real costs, while public investment can support early networks that private companies may be reluctant to build alone.",
+          "translation": "示范项目可以帮助揭示真实成本，而公共投资可以支持那些私营公司可能不愿单独建设的早期网络。"
+        },
+        {
+          "id": "s17",
+          "text": "International cooperation will matter as well, because countries with abundant renewable resources may produce hydrogen for regions with heavy industrial demand.",
+          "translation": "国际合作同样重要，因为可再生资源丰富的国家可能会为工业需求旺盛的地区生产氢。"
+        },
+        {
+          "id": "s18",
+          "text": "At the same time, communities near new facilities may need clear safety information and a voice in planning decisions.",
+          "translation": "与此同时，新设施附近的社区可能需要明确的安全信息，并在规划决策中拥有发言权。"
+        },
+        {
+          "id": "s19",
+          "text": "If the technology is targeted wisely, it may become an important part of a low-carbon energy system rather than a fashionable answer to every problem.",
+          "translation": "如果这项技术被明智地定位，它可能会成为低碳能源体系的重要组成部分，而不是应对所有问题的时髦答案。"
+        },
+        {
+          "id": "s20",
+          "text": "The timing of investment will be important.",
+          "translation": "投资的时机将会很重要。"
+        },
+        {
+          "id": "s21",
+          "text": "Building too slowly may leave heavy industries without a realistic path to cut emissions, but building too quickly in the wrong places may waste renewable electricity and public money.",
+          "translation": "建设太慢可能使重工业缺少一条现实的减排路径，但在错误的地方建得太快又可能浪费可再生电力和公共资金。"
+        },
+        {
+          "id": "s22",
+          "text": "A practical strategy should begin with the hardest sectors, measure results honestly and adjust as costs, safety experience and energy demand change.",
+          "translation": "一个切实可行的策略应当从最难的行业入手，如实衡量结果，并随着成本、安全经验和能源需求的变化而调整。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s1",
+      "kind": "grammar",
+      "title": "by using... 方式状语 + split A into B",
+      "body": "is produced by using renewable electricity to split water... 中，by using... 是方式状语，说明“通过什么方式生产”；to split water into hydrogen and oxygen 是目的状语。split A into B 是固定搭配“把 A 分解成 B”，51 题正是对这句的同义改写。",
+      "example": "Green hydrogen is made by using clean power to split water into two gases."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s2",
+      "kind": "exam-tip",
+      "title": "hard to electrify 后置定语 + such as 举例",
+      "body": "industries that are hard to electrify 中，that are hard to electrify 是定语从句修饰 industries，意为“难以电气化的行业”。such as steelmaking, shipping and long-distance trucking 举例说明具体是哪些行业。52 题的正确选项 sectors where direct use of electricity is difficult 正是这一句的改写。",
+      "example": "Hydrogen may serve sectors that are hard to electrify, such as steel and shipping."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s5",
+      "kind": "cohesion",
+      "title": "The promise is..., but... equally real 的对仗",
+      "body": "这句是全文的转折枢纽：promise（前景）与 obstacles（障碍）相对，significant 与 equally real 相对。equally 是关键——作者不说“障碍更大”，而说“同样真实”，语气克制但立场清晰。写作中可用这种“承认一方、再指出另一方”的对仗句。",
+      "example": "The potential is large, but the difficulties are equally real."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s7",
+      "kind": "grammar",
+      "title": "less efficient than 的比较结构",
+      "body": "using it to produce hydrogen may be less efficient than using it directly in... 是比较结构，比较的对象是两个动名词短语：using it to produce hydrogen 与 using it directly。less efficient than 表示“不如…高效”。53 题的“成本高”来自 s6，而这句补充了“效率也可能更低”。",
+      "example": "Storing power in batteries may be less efficient than using it directly."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s8",
+      "kind": "exam-tip",
+      "title": "low energy density by volume 与 leak from",
+      "body": "energy density by volume 指“单位体积的能量密度”，by volume 表示“按体积计算”。can leak from some containers 表示“可能从某些容器中泄漏”。54 题正确选项 It takes up a lot of space for its energy and may escape from containers 正是对这两个特征的改写。",
+      "example": "Hydrogen takes up a lot of space for its energy and may leak from containers."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s10",
+      "kind": "writing",
+      "title": "should not be treated as a universal solution",
+      "body": "a universal solution for every energy problem 是“万能方案”的地道表达。treat A as B 表示“把 A 当作 B”。这句是全文的立场句：作者不否定氢能，但反对把它当万能药。55 题的 D 项正是这一立场的改写。",
+      "example": "Technology should not be treated as a universal solution for every social problem."
+    },
+    {
+      "id": "n7",
+      "sentenceId": "s14",
+      "kind": "writing",
+      "title": "avoid both A and B 的双项否定",
+      "body": "avoid both excessive optimism and unnecessary delay 用 both...and... 把两个极端并列，表示“要同时避免这两种倾向”。这是议论文中提出“中道路线”的高分句式，比只说“既不要…也不要…”更紧凑。",
+      "example": "Policymakers should avoid both blind optimism and unnecessary delay."
+    },
+    {
+      "id": "n8",
+      "sentenceId": "s19",
+      "kind": "writing",
+      "title": "rather than 的取舍结构",
+      "body": "it may become an important part of... rather than a fashionable answer to every problem。rather than 表示“而不是”，把“重要组成部分”与“时髦的万能答案”对立起来，fashionable 一词带贬义，暗含“只追潮流、不讲实效”。这句很适合用作结尾的价值判断。",
+      "example": "A good policy should be a practical tool rather than a fashionable slogan."
+    },
+    {
+      "id": "n9",
+      "sentenceId": "s21",
+      "kind": "cohesion",
+      "title": "too slowly... but too quickly 的双向警示",
+      "body": "Building too slowly may..., but building too quickly in the wrong places may... 用两个 too 副词构成对称结构，分别指出“太慢”和“太快”的代价，最后引出 s22 的中道策略。这种“先列两种极端、再给折中方案”的写法，是六级议论文的标准骨架。",
+      "example": "Acting too slowly risks falling behind, but acting too fast may waste resources."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "renewable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/rɪˈnjuːəbl/",
+      "surfaceForms": ["renewable", "renewables"],
+      "meaningInContext": "able to be produced again naturally and not used up, such as wind or solar power",
+      "zhHint": "可再生的",
+      "collocation": "renewable electricity / renewable resources",
+      "example": "Green hydrogen is produced by using renewable electricity to split water into hydrogen and oxygen.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "renewable 可作名词（常复数 renewables）指“可再生能源”。反义 non-renewable（不可再生的）。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "renew",
+              "pos": "v.",
+              "meaningEn": "to make something new again or replace it",
+              "zhHint": "更新；续期"
+            },
+            {
+              "term": "renewal",
+              "pos": "n.",
+              "meaningEn": "the process of making something new again",
+              "zhHint": "更新；续期"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "renewable energy",
+              "meaningEn": "energy from sources that are not used up, such as wind and sun",
+              "zhHint": "可再生能源"
+            },
+            {
+              "term": "renewable electricity",
+              "meaningEn": "electricity generated from renewable sources",
+              "zhHint": "可再生电力"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "non-renewable",
+              "pos": "adj.",
+              "meaningEn": "existing in limited amounts and not replaceable",
+              "zhHint": "不可再生的"
+            },
+            {
+              "term": "fossil fuel",
+              "pos": "n.",
+              "meaningEn": "coal, oil or gas formed from ancient remains",
+              "zhHint": "化石燃料"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "split",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/splɪt/",
+      "surfaceForms": ["split", "splitting"],
+      "meaningInContext": "to divide something into two or more parts",
+      "zhHint": "分解；分裂",
+      "collocation": "split water into hydrogen and oxygen",
+      "example": "Green hydrogen is produced by using renewable electricity to split water into hydrogen and oxygen.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "split 的过去式和过去分词都是 split（不规则变化）。split A into B 是固定搭配。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "split water into hydrogen and oxygen",
+              "meaningEn": "to separate water into two gases using electricity",
+              "zhHint": "把水分解成氢和氧"
+            },
+            {
+              "term": "split into two groups",
+              "meaningEn": "to divide into two groups",
+              "zhHint": "分成两组"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "separate",
+              "pos": "v.",
+              "meaningEn": "to move things apart or divide them",
+              "zhHint": "分离；分开",
+              "note": "51 题正确选项用的就是 separate its elements。"
+            },
+            {
+              "term": "break down",
+              "meaningEn": "to divide something into smaller parts",
+              "zhHint": "分解；拆解"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "electrify",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ɪˈlektrɪfaɪ/",
+      "surfaceForms": ["electrify", "electrification", "electrified"],
+      "meaningInContext": "to change an industry or system so that it uses electricity instead of fuel",
+      "zhHint": "使电气化",
+      "collocation": "hard to electrify / direct electrification",
+      "example": "Many governments see it as a possible fuel for industries that are hard to electrify.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "electrify 原指“使带电”，现常指“使…电气化”。electrification 是名词“电气化”，本篇出现两次（s11）。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "electrification",
+              "pos": "n.",
+              "meaningEn": "the process of changing to electric power",
+              "zhHint": "电气化"
+            },
+            {
+              "term": "electric",
+              "pos": "adj.",
+              "meaningEn": "using electricity to work",
+              "zhHint": "电动的；电的"
+            },
+            {
+              "term": "electricity",
+              "pos": "n.",
+              "meaningEn": "a form of energy used for power and light",
+              "zhHint": "电；电力"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "direct electrification",
+              "meaningEn": "using electricity directly instead of making hydrogen first",
+              "zhHint": "直接电气化"
+            },
+            {
+              "term": "hard to electrify",
+              "meaningEn": "difficult to switch to electric power",
+              "zhHint": "难以电气化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "emission",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ɪˈmɪʃn/",
+      "surfaceForms": ["emission", "emissions", "emit"],
+      "meaningInContext": "gas or other substance sent out into the air",
+      "zhHint": "排放；排放物",
+      "collocation": "carbon emissions / cut emissions",
+      "example": "Because the process can avoid direct carbon emissions, many governments see it as a possible fuel for industries that are hard to electrify.",
+      "sentenceId": "s2",
+      "isCore": true,
+      "note": "emit 是动词“排放”，emission 是名词，常用复数 emissions 表示“排放物、排放量”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "emit",
+              "pos": "v.",
+              "meaningEn": "to send out gas, light or sound",
+              "zhHint": "排放；发出"
+            },
+            {
+              "term": "emitter",
+              "pos": "n.",
+              "meaningEn": "a device or source that sends out something",
+              "zhHint": "排放源；发射器"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "carbon emissions",
+              "meaningEn": "the amount of carbon dioxide released into the air",
+              "zhHint": "碳排放"
+            },
+            {
+              "term": "cut emissions",
+              "meaningEn": "to reduce the amount of gas released",
+              "zhHint": "减少排放"
+            },
+            {
+              "term": "lower emissions",
+              "meaningEn": "to reduce the amount of gas released",
+              "zhHint": "降低排放"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "obstacle",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈɒbstəkl/",
+      "surfaceForms": ["obstacle", "obstacles"],
+      "meaningInContext": "a difficulty that prevents progress or success",
+      "zhHint": "障碍；阻碍",
+      "collocation": "the obstacles are equally real / overcome obstacles",
+      "example": "The promise is significant, but the obstacles are equally real.",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "obstacle to + 名词（对…的障碍）。与 barrier、difficulty 近义，但 obstacle 更强调“挡在前进路上”。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "barrier",
+              "pos": "n.",
+              "meaningEn": "something that blocks or limits progress",
+              "zhHint": "障碍；壁垒"
+            },
+            {
+              "term": "challenge",
+              "pos": "n.",
+              "meaningEn": "a difficult task or problem that needs effort",
+              "zhHint": "挑战"
+            },
+            {
+              "term": "hurdle",
+              "pos": "n.",
+              "meaningEn": "a small difficulty that must be dealt with",
+              "zhHint": "难关；障碍"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "overcome obstacles",
+              "meaningEn": "to successfully deal with difficulties",
+              "zhHint": "克服障碍"
+            },
+            {
+              "term": "a major obstacle to",
+              "meaningEn": "a serious difficulty that blocks something",
+              "zhHint": "对…的重大障碍"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "scarce",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/skeəs/",
+      "surfaceForms": ["scarce", "scarcity"],
+      "meaningInContext": "not enough of something to meet the need",
+      "zhHint": "稀缺的；不足的",
+      "collocation": "electricity is scarce / scarce resources",
+      "example": "If that electricity is scarce, using it to produce hydrogen may be less efficient than using it directly in homes, factories or electric vehicles.",
+      "sentenceId": "s7",
+      "isCore": true,
+      "note": "scarce 是形容词“稀缺的”，scarcity 是名词“稀缺、匮乏”。反义 abundant（丰富的），本篇 s17 也出现。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "scarcity",
+              "pos": "n.",
+              "meaningEn": "the state of being in short supply",
+              "zhHint": "稀缺；匮乏"
+            },
+            {
+              "term": "scarcely",
+              "pos": "adv.",
+              "meaningEn": "almost not at all",
+              "zhHint": "几乎不"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "abundant",
+              "pos": "adj.",
+              "meaningEn": "existing in large quantities",
+              "zhHint": "丰富的；充裕的",
+              "note": "本篇 s17 用 abundant renewable resources（丰富的可再生资源）。"
+            },
+            {
+              "term": "plentiful",
+              "pos": "adj.",
+              "meaningEn": "available in large amounts",
+              "zhHint": "充足的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "scarce resources",
+              "meaningEn": "resources that are in short supply",
+              "zhHint": "稀缺资源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "energy density",
+      "type": "collocation",
+      "pos": "n.",
+      "surfaceForms": ["energy density", "density"],
+      "meaningInContext": "the amount of energy stored in a given volume or weight",
+      "zhHint": "能量密度",
+      "collocation": "low energy density by volume",
+      "example": "Hydrogen is also difficult to store and transport because it has low energy density by volume and can leak from some containers.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "by volume 表示“按体积计算”，也可说 by weight（按重量）。density 是名词“密度”。",
+      "expansionGroups": [
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "storage tank",
+              "pos": "n.",
+              "meaningEn": "a large container used to hold gas or liquid",
+              "zhHint": "储罐"
+            },
+            {
+              "term": "pipeline",
+              "pos": "n.",
+              "meaningEn": "a long pipe that carries gas or oil",
+              "zhHint": "管道"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "low energy density",
+              "meaningEn": "storing little energy in a given space",
+              "zhHint": "低能量密度"
+            },
+            {
+              "term": "leak from a container",
+              "meaningEn": "to escape from a container through a small hole",
+              "zhHint": "从容器中泄漏"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "leak",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/liːk/",
+      "surfaceForms": ["leak", "leaks", "leaked"],
+      "meaningInContext": "to escape from a container through a small hole or crack",
+      "zhHint": "泄漏；渗漏",
+      "collocation": "leak from containers / a data leak",
+      "example": "It has low energy density by volume and can leak from some containers.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "leak 既可作动词也可作名词。a data leak 是“数据泄露”，在科技语境中很常见。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形与多义",
+          "items": [
+            {
+              "term": "leak",
+              "pos": "n.",
+              "meaningEn": "a hole through which gas or liquid escapes, or the escape itself",
+              "zhHint": "漏洞；泄漏"
+            },
+            {
+              "term": "leaky",
+              "pos": "adj.",
+              "meaningEn": "having holes that let liquid or gas escape",
+              "zhHint": "漏的；渗漏的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "leak from a container",
+              "meaningEn": "to escape from a container",
+              "zhHint": "从容器中泄漏"
+            },
+            {
+              "term": "a data leak",
+              "meaningEn": "an incident in which private data is exposed",
+              "zhHint": "数据泄露"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "escape",
+              "pos": "v.",
+              "meaningEn": "to get out of a place or container",
+              "zhHint": "逸出；逃脱",
+              "note": "54 题正确选项用的就是 may escape from containers。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "universal",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˌjuːnɪˈvɜːsl/",
+      "surfaceForms": ["universal"],
+      "meaningInContext": "applying to everything or every situation",
+      "zhHint": "普遍的；万能的",
+      "collocation": "a universal solution",
+      "example": "These challenges mean that green hydrogen should not be treated as a universal solution for every energy problem.",
+      "sentenceId": "s10",
+      "isCore": true,
+      "note": "universal solution 是“万能方案”的地道表达，常用于否定句：not a universal solution。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a universal solution",
+              "meaningEn": "a single answer that works for every problem",
+              "zhHint": "万能方案"
+            },
+            {
+              "term": "universal access",
+              "meaningEn": "the state of being available to everyone",
+              "zhHint": "普遍可及"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "one-size-fits-all",
+              "pos": "adj.",
+              "meaningEn": "designed to suit everyone or every case in the same way",
+              "zhHint": "一刀切的；通用的",
+              "note": "常带贬义，指“不顾差异的单一做法”。"
+            },
+            {
+              "term": "all-purpose",
+              "pos": "adj.",
+              "meaningEn": "suitable for many different uses",
+              "zhHint": "多用途的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "impractical",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpræktɪkl/",
+      "surfaceForms": ["impractical", "practical"],
+      "meaningInContext": "not suitable or possible to do in practice",
+      "zhHint": "不切实际的",
+      "collocation": "direct electrification is impractical",
+      "example": "Experts argue that it should be used where direct electrification is impractical.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "im- 是否定前缀。practical 是“切实可行的”，本篇 s22 的 A practical strategy 也用到。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "practical",
+              "pos": "adj.",
+              "meaningEn": "able to be done in reality, not only in theory",
+              "zhHint": "切实可行的；实际的"
+            },
+            {
+              "term": "practice",
+              "pos": "n.",
+              "meaningEn": "the actual doing of something rather than theory",
+              "zhHint": "实践"
+            },
+            {
+              "term": "practically",
+              "pos": "adv.",
+              "meaningEn": "in a way that works in reality; almost",
+              "zhHint": "实际上；几乎"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "impractical in practice",
+              "meaningEn": "not workable in real conditions",
+              "zhHint": "实际中不可行"
+            },
+            {
+              "term": "a practical strategy",
+              "meaningEn": "a plan that can actually be carried out",
+              "zhHint": "切实可行的策略"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "workable",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ˈwɜːkəbl/",
+      "surfaceForms": ["workable", "work"],
+      "meaningInContext": "able to be put into practice successfully",
+      "zhHint": "可行的；行得通的",
+      "collocation": "a workable path / a workable solution",
+      "example": "For heavy industry, however, hydrogen may offer one of the few workable paths to lower emissions.",
+      "sentenceId": "s13",
+      "isCore": true,
+      "note": "workable 由 work + -able 构成，表示“能实行的”。与 feasible、viable 近义。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "feasible",
+              "pos": "adj.",
+              "meaningEn": "possible to do or achieve",
+              "zhHint": "可行的"
+            },
+            {
+              "term": "viable",
+              "pos": "adj.",
+              "meaningEn": "able to work successfully and continue",
+              "zhHint": "切实可行的；能存续的"
+            },
+            {
+              "term": "realistic",
+              "pos": "adj.",
+              "meaningEn": "practical and sensible in real conditions",
+              "zhHint": "现实的；切合实际的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "a workable path",
+              "meaningEn": "a route that can actually be followed",
+              "zhHint": "可行路径"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "excessive",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/ɪkˈsesɪv/",
+      "surfaceForms": ["excessive", "excess"],
+      "meaningInContext": "too much, more than is acceptable or necessary",
+      "zhHint": "过度的；过分的",
+      "collocation": "excessive optimism",
+      "example": "Policymakers must therefore avoid both excessive optimism and unnecessary delay.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "excess 是名词“过量”，excessive 是形容词“过度的”。六级写作中常用于批评极端做法。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "excess",
+              "pos": "n.",
+              "meaningEn": "an amount that is more than needed",
+              "zhHint": "过量；超额"
+            },
+            {
+              "term": "exceed",
+              "pos": "v.",
+              "meaningEn": "to be greater than a limit or amount",
+              "zhHint": "超过；超出"
+            },
+            {
+              "term": "excessively",
+              "pos": "adv.",
+              "meaningEn": "to a degree that is too much",
+              "zhHint": "过度地"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "excessive optimism",
+              "meaningEn": "being too hopeful about results",
+              "zhHint": "过度乐观"
+            },
+            {
+              "term": "excessive use of",
+              "meaningEn": "using far more of something than needed",
+              "zhHint": "过度使用…"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "infrastructure",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈɪnfrəstrʌktʃə/",
+      "surfaceForms": ["infrastructure"],
+      "meaningInContext": "the basic systems a country needs, such as roads, pipes and power networks",
+      "zhHint": "基础设施",
+      "collocation": "energy infrastructure / build infrastructure",
+      "example": "The future of green hydrogen will depend on technology, infrastructure and careful choices about where it is truly needed.",
+      "sentenceId": "s15",
+      "isCore": true,
+      "note": "infrastructure 通常作不可数名词，不加 s。指交通、能源、通信等基础系统。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "energy infrastructure",
+              "meaningEn": "the systems that produce and deliver energy",
+              "zhHint": "能源基础设施"
+            },
+            {
+              "term": "invest in infrastructure",
+              "meaningEn": "to spend money on basic public systems",
+              "zhHint": "投资基础设施"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "storage tank",
+              "pos": "n.",
+              "meaningEn": "a large container for holding gas or liquid",
+              "zhHint": "储罐"
+            },
+            {
+              "term": "pipeline",
+              "pos": "n.",
+              "meaningEn": "a long pipe that carries gas or oil over distance",
+              "zhHint": "管道"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "reluctant",
+      "type": "word",
+      "pos": "adj.",
+      "ipa": "/rɪˈlʌktənt/",
+      "surfaceForms": ["reluctant", "reluctantly", "reluctance"],
+      "meaningInContext": "unwilling and slow to do something",
+      "zhHint": "不情愿的；勉强的",
+      "collocation": "be reluctant to do",
+      "example": "Public investment can support early networks that private companies may be reluctant to build alone.",
+      "sentenceId": "s16",
+      "isCore": true,
+      "note": "be reluctant to do sth 是固定搭配。reluctance 是名词“勉强、不情愿”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reluctance",
+              "pos": "n.",
+              "meaningEn": "unwillingness to do something",
+              "zhHint": "不情愿；勉强"
+            },
+            {
+              "term": "reluctantly",
+              "pos": "adv.",
+              "meaningEn": "in a way that shows unwillingness",
+              "zhHint": "不情愿地"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "unwilling",
+              "pos": "adj.",
+              "meaningEn": "not wanting to do something",
+              "zhHint": "不愿意的"
+            },
+            {
+              "term": "hesitant",
+              "pos": "adj.",
+              "meaningEn": "pausing because of doubt or uncertainty",
+              "zhHint": "犹豫的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be reluctant to invest",
+              "meaningEn": "to be unwilling to put money into something",
+              "zhHint": "不愿投资"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "target",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈtɑːɡɪt/",
+      "surfaceForms": ["target", "targeted", "targets"],
+      "meaningInContext": "to direct something at a particular purpose or group",
+      "zhHint": "把…定位在；针对",
+      "collocation": "target wisely / be targeted at",
+      "example": "If the technology is targeted wisely, it may become an important part of a low-carbon energy system.",
+      "sentenceId": "s19",
+      "isCore": true,
+      "note": "target 作名词是“目标”，作动词是“把…对准、定位”。targeted 是过去分词形式，be targeted at 表示“针对…”。55 题 D 项的 targeted at applications 就是这个用法。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形与多义",
+          "items": [
+            {
+              "term": "target",
+              "pos": "n.",
+              "meaningEn": "a result or level that you aim to achieve",
+              "zhHint": "目标；指标"
+            },
+            {
+              "term": "targeted",
+              "pos": "adj.",
+              "meaningEn": "aimed at a particular group or purpose",
+              "zhHint": "有针对性的；定向的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "be targeted at",
+              "meaningEn": "to be directed towards a particular use or group",
+              "zhHint": "针对；定位于"
+            },
+            {
+              "term": "set a target",
+              "meaningEn": "to decide what level you want to reach",
+              "zhHint": "设定目标"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "readingQuestions": [
+    {
+      "id": "q51",
+      "number": 51,
+      "stem": "How is green hydrogen produced?",
+      "stemZh": "绿色氢能是如何生产的？",
+      "options": [
+        {
+          "label": "A",
+          "text": "By running clean electricity through water to separate its elements.",
+          "textZh": "通过让清洁电力通过水，把水的元素分离开来。"
+        },
+        {
+          "label": "B",
+          "text": "By burning coal underground.",
+          "textZh": "通过在地下燃烧煤炭。"
+        },
+        {
+          "label": "C",
+          "text": "By collecting rain directly.",
+          "textZh": "通过直接收集雨水。"
+        },
+        {
+          "label": "D",
+          "text": "By cooling steel products.",
+          "textZh": "通过冷却钢铁产品。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "首句 using renewable electricity to split water into hydrogen and oxygen，对应 A「用清洁电力电解水」。renewable electricity 与 clean electricity 同义，split water into 与 separate its elements 同义。B、C、D 都是原文没有提到的无关联想。",
+      "sourceSentenceIds": ["s1"],
+      "wordCards": [
+        {
+          "term": "renewable electricity",
+          "surfaceForms": ["renewable", "electricity"],
+          "pos": "n.",
+          "meaningInContext": "electricity generated from sources such as wind or solar power",
+          "zhHint": "可再生电力",
+          "collocation": "use renewable electricity to split water",
+          "example": "Green hydrogen is produced by using renewable electricity to split water into hydrogen and oxygen.",
+          "note": "选项把 renewable 换成 clean，属于标准的同义改写。"
+        },
+        {
+          "term": "split water into",
+          "surfaceForms": ["split"],
+          "pos": "v.",
+          "meaningInContext": "to separate water into hydrogen and oxygen",
+          "zhHint": "把水分解成",
+          "collocation": "split water into hydrogen and oxygen",
+          "example": "Renewable electricity is used to split water into hydrogen and oxygen.",
+          "note": "split A into B 是固定搭配；选项用 separate its elements 改写。"
+        }
+      ]
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "stem": "Where may green hydrogen be especially useful?",
+      "stemZh": "绿色氢能在哪些地方可能特别有用？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Small classroom computers.",
+          "textZh": "小型教室电脑。"
+        },
+        {
+          "label": "B",
+          "text": "All home heating systems immediately.",
+          "textZh": "立刻用于所有家庭供暖系统。"
+        },
+        {
+          "label": "C",
+          "text": "Every short car trip.",
+          "textZh": "每一次短途驾车出行。"
+        },
+        {
+          "label": "D",
+          "text": "Sectors where direct use of electricity is difficult.",
+          "textZh": "直接用电有困难的行业。"
+        }
+      ],
+      "answer": "D",
+      "explanation": "原文指出氢能适合 hard to electrify 的行业（钢铁、航运、长途货运），第 3 段又强调 should be used where direct electrification is impractical，对应 D「直接用电困难的行业」。B、C 恰恰是原文说应优先用电动技术的场景（s12 明确说 home heating、short car trips 用电动技术更便宜高效）。",
+      "sourceSentenceIds": ["s2", "s3", "s11"],
+      "wordCards": [
+        {
+          "term": "hard to electrify",
+          "surfaceForms": ["electrify", "electrification"],
+          "pos": "v.",
+          "meaningInContext": "difficult to switch to electric power",
+          "zhHint": "难以电气化",
+          "collocation": "industries that are hard to electrify",
+          "example": "Many governments see it as a possible fuel for industries that are hard to electrify.",
+          "note": "electrify 的名词是 electrification（电气化），第 3 段的 impractical 是“不可行”。"
+        },
+        {
+          "term": "impractical",
+          "surfaceForms": ["impractical", "practical"],
+          "pos": "adj.",
+          "meaningInContext": "not possible or sensible to do in practice",
+          "zhHint": "不切实际的；不可行的",
+          "collocation": "where direct electrification is impractical",
+          "example": "Experts argue that it should be used where direct electrification is impractical.",
+          "note": "im- 否定前缀；反义 practical（切实可行的）。"
+        }
+      ]
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "stem": "What is one obstacle to green hydrogen?",
+      "stemZh": "绿色氢能面临的一个障碍是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "It cannot be made from water.",
+          "textZh": "它无法用水制成。"
+        },
+        {
+          "label": "B",
+          "text": "It emits more smoke than coal by definition.",
+          "textZh": "按定义它比煤排放更多烟尘。"
+        },
+        {
+          "label": "C",
+          "text": "Current production costs remain high.",
+          "textZh": "当前生产成本仍然很高。"
+        },
+        {
+          "label": "D",
+          "text": "It requires no electricity.",
+          "textZh": "它不需要电力。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "第 2 段明确 Producing green hydrogen is still expensive, and it requires large amounts of renewable electricity，对应 C「当前生产成本仍然很高」。A 与 s1 的 split water 矛盾；B 与 s2 的 avoid direct carbon emissions 矛盾；D 与 requires large amounts of renewable electricity 直接相反。",
+      "sourceSentenceIds": ["s6", "s7"],
+      "wordCards": [
+        {
+          "term": "expensive",
+          "surfaceForms": ["expensive", "cost", "costs"],
+          "pos": "adj.",
+          "meaningInContext": "costing a lot of money",
+          "zhHint": "昂贵的",
+          "collocation": "producing green hydrogen is still expensive",
+          "example": "Producing green hydrogen is still expensive.",
+          "note": "选项用 production costs remain high 改写 expensive，是标准的同义转换。"
+        },
+        {
+          "term": "less efficient than",
+          "surfaceForms": ["efficient", "efficiency"],
+          "pos": "adj.",
+          "meaningInContext": "not producing as much useful result for the same input",
+          "zhHint": "不如…高效",
+          "collocation": "less efficient than using it directly",
+          "example": "Using it to produce hydrogen may be less efficient than using it directly in homes.",
+          "note": "efficient 的名词是 efficiency（效率）；s7 还指出电力稀缺时直接用电更划算。"
+        }
+      ]
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "stem": "Why is storage and transport difficult?",
+      "stemZh": "为什么储存和运输很困难？",
+      "options": [
+        {
+          "label": "A",
+          "text": "It is always solid at room temperature.",
+          "textZh": "它在室温下总是固态。"
+        },
+        {
+          "label": "B",
+          "text": "It takes up a lot of space for its energy and may escape from containers.",
+          "textZh": "它储存同样能量要占很大空间，而且可能从容器中逸出。"
+        },
+        {
+          "label": "C",
+          "text": "It becomes paper after transport.",
+          "textZh": "它运输后会变成纸。"
+        },
+        {
+          "label": "D",
+          "text": "It cannot move through any pipe.",
+          "textZh": "它无法通过任何管道。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "原文 it has low energy density by volume and can leak from some containers，对应 B「单位体积能量低、可能从容器泄漏」。low energy density by volume 就是“同样能量占很大空间”，leak 与 escape 同义。A、C 是无稽之谈；D 说得过绝，原文只是说需要 new pipelines（新管道），并没说完全不能通过管道。",
+      "sourceSentenceIds": ["s8", "s9"],
+      "wordCards": [
+        {
+          "term": "energy density by volume",
+          "surfaceForms": ["density", "volume"],
+          "pos": "n.",
+          "meaningInContext": "the amount of energy stored in a given space",
+          "zhHint": "体积能量密度",
+          "collocation": "low energy density by volume",
+          "example": "It has low energy density by volume and can leak from some containers.",
+          "note": "by volume 是“按体积算”；密度低意味着同样能量要占更大空间。"
+        },
+        {
+          "term": "leak from containers",
+          "surfaceForms": ["leak", "container"],
+          "pos": "v.",
+          "meaningInContext": "to escape from a container through a small opening",
+          "zhHint": "从容器中泄漏",
+          "collocation": "can leak from some containers",
+          "example": "Hydrogen can leak from some containers.",
+          "note": "选项用 escape from containers 改写 leak from containers。"
+        }
+      ]
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "stem": "What is the author's main point?",
+      "stemZh": "作者的主要观点是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Electric technologies are never efficient.",
+          "textZh": "电动技术从来都不高效。"
+        },
+        {
+          "label": "B",
+          "text": "Green hydrogen has no useful role.",
+          "textZh": "绿色氢能没有任何用处。"
+        },
+        {
+          "label": "C",
+          "text": "It should replace every energy technology.",
+          "textZh": "它应当取代所有能源技术。"
+        },
+        {
+          "label": "D",
+          "text": "It should be targeted at applications where cleaner alternatives are limited.",
+          "textZh": "它应当被定位在清洁替代方案有限的应用场景。"
+        }
+      ],
+      "answer": "D",
+      "explanation": "末段说 targeted wisely、not a universal solution、should be used where direct electrification is impractical，对应 D「应定位在清洁替代方案有限的场景」。A、B、C 都是原文明确否定的极端说法：B 与 s13 的 workable paths to lower emissions 矛盾，C 与 s10 的 not a universal solution 直接冲突。",
+      "sourceSentenceIds": ["s10", "s11", "s19"],
+      "wordCards": [
+        {
+          "term": "a universal solution",
+          "surfaceForms": ["universal", "solution"],
+          "pos": "n.",
+          "meaningInContext": "a single answer that works for every problem",
+          "zhHint": "万能方案",
+          "collocation": "not a universal solution for every energy problem",
+          "example": "Green hydrogen should not be treated as a universal solution for every energy problem.",
+          "note": "这句是排除 C 项的直接依据——作者反对把它当万能药。"
+        },
+        {
+          "term": "targeted wisely",
+          "surfaceForms": ["target", "targeted", "wisely"],
+          "pos": "v.",
+          "meaningInContext": "directed at the right uses after careful thought",
+          "zhHint": "明智地定位；用在刀刃上",
+          "collocation": "if the technology is targeted wisely",
+          "example": "If the technology is targeted wisely, it may become an important part of a low-carbon energy system.",
+          "note": "target 作动词是“把…对准、定位”；D 项的 targeted at applications 正是这一用法。"
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Green hydrogen is made by using renewable electricity to separate water into hydrogen and oxygen.",
+        "answer": true,
+        "evidenceSentenceId": "s1",
+        "explanation": "s1 原句完全对应：produced by using renewable electricity to split water into hydrogen and oxygen。题干用 separate 替换 split，意思不变。"
+      },
+      {
+        "id": "tf2",
+        "statement": "Green hydrogen should be used for home heating and short car trips because it is cheaper than electric technology.",
+        "answer": false,
+        "evidenceSentenceId": "s12",
+        "explanation": "s12 说 For home heating or short car trips, electric technologies may be cheaper and more efficient，即这些场景应优先用电动技术，与题干相反。"
+      },
+      {
+        "id": "tf3",
+        "statement": "Producing green hydrogen needs a large amount of renewable electricity.",
+        "answer": true,
+        "evidenceSentenceId": "s6",
+        "explanation": "s6 原句：Producing green hydrogen is still expensive, and it requires large amounts of renewable electricity。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Green hydrogen is a universal answer to every energy problem.",
+        "answer": false,
+        "evidenceSentenceId": "s10",
+        "explanation": "s10 明确否定：should not be treated as a universal solution for every energy problem。s19 也说它不该是 a fashionable answer to every problem。"
+      },
+      {
+        "id": "tf5",
+        "statement": "A practical strategy should start with the hardest sectors and adjust as costs and safety experience change.",
+        "answer": true,
+        "evidenceSentenceId": "s22",
+        "explanation": "s22 原句：A practical strategy should begin with the hardest sectors, measure results honestly and adjust as costs, safety experience and energy demand change。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "Renewable electricity is used to ______ water into hydrogen and oxygen.",
+        "answer": "split",
+        "acceptedAnswers": ["split"],
+        "wordId": "v02",
+        "evidenceSentenceId": "s1",
+        "explanation": "split A into B 是固定搭配“把 A 分解成 B”。split 的过去式和过去分词都是 split，这里用原形与 to 构成不定式。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "The process can avoid direct carbon ______.",
+        "answer": "emissions",
+        "acceptedAnswers": ["emissions", "emission"],
+        "wordId": "v04",
+        "evidenceSentenceId": "s2",
+        "explanation": "carbon emissions 是固定搭配“碳排放”，通常用复数；emit 是动词，不能直接跟在 carbon 后作宾语。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "Hydrogen should not be treated as a ______ solution for every energy problem.",
+        "answer": "universal",
+        "acceptedAnswers": ["universal"],
+        "wordId": "v09",
+        "evidenceSentenceId": "s10",
+        "explanation": "a universal solution 是“万能方案”的地道表达；此处需要形容词修饰 solution。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "Hydrogen should be used where direct electrification is ______.",
+        "answer": "impractical",
+        "acceptedAnswers": ["impractical"],
+        "wordId": "v10",
+        "evidenceSentenceId": "s11",
+        "explanation": "此处需要形容词作表语；impractical 表示“不切实际的、不可行的”，与 practical 相反。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "Private companies may be ______ to build early networks alone.",
+        "answer": "reluctant",
+        "acceptedAnswers": ["reluctant"],
+        "wordId": "v14",
+        "evidenceSentenceId": "s16",
+        "explanation": "be reluctant to do sth 是固定搭配，表示“不情愿做某事”。reluctance 是名词，不能作表语。"
+      }
+    ],
+    "wordBank": [
+      "split",
+      "emissions",
+      "universal",
+      "impractical",
+      "reluctant",
+      "renewable",
+      "obstacle",
+      "scarce",
+      "workable",
+      "target"
+    ]
+  }
+}

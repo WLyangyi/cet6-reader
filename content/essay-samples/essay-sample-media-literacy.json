@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "essay-sample-media-literacy",
+  "category": "六级预测",
+  "title": "是否应要求大学生修读媒体素养课程",
+  "topic": "媒介素养 · 信息辨别",
+  "directions": "For this part, you are allowed 30 minutes to write an essay on whether college students should be required to take courses in media literacy. You should write at least 150 words but no more than 200 words.",
+  "directionsZh": "本部分你有 30 分钟，就「是否应该要求大学生修读媒体素养课程」写一篇作文。字数至少 150 词，不超过 200 词。",
+  "givenSentence": "",
+  "givenSentenceZh": "（本题没有给定首句，第一段需自己引出话题，再接模板句。）",
+  "source": "大学英语六级预测卷 · Part I 写作",
+  "templateId": "essay-cet6-three-part",
+  "wordCount": 195,
+  "wordRange": "150–200 词",
+  "optionsUsed": ["① 宏观经济", "② 减少压力", "⑤ 身心健康"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "name": "第一段 · 引入",
+      "role": "intro",
+      "sentences": [
+        {
+          "id": "p1s1",
+          "en": "With the explosion of online information, whether college students should be required to take media literacy courses has aroused wide concern.",
+          "zh": "随着网络信息的爆炸式增长，是否应该要求大学生修读媒体素养课程已经引起了广泛关注。",
+          "source": "第一段 · 引出话题（自拟句）",
+          "note": "本题 Directions 没有给定首句，需自己引出话题。With the explosion of... 是六级写作引出背景的高频句式，has aroused wide concern 是提出争议的常用表达。"
+        },
+        {
+          "id": "p1s2",
+          "en": "Taking such courses is, therefore, of great necessity, and the following factors can well account for this phenomenon.",
+          "zh": "因此，修读这类课程十分必要，以下因素可以很好地解释这一现象。",
+          "source": "第一段 · 引入（模板句）",
+          "note": "{Doing sth} 填 Taking such courses；用 such courses 回指前句的 media literacy courses，避免重复。is of great necessity 与 account for this phenomenon 是模板升级句。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "第二段 · 论证（①②⑤）",
+      "role": "body",
+      "sentences": [
+        {
+          "id": "p2s1",
+          "en": "First and foremost, owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of media literacy education.",
+          "zh": "首先，由于中国经济的繁荣，全国正在大力推进媒介素养教育这一政策。",
+          "source": "第二段 · 论据①宏观经济",
+          "note": "连接词 First and foremost；vigorously 保留为升级词。{sth} 填 media literacy education，与题目话题直接对应。"
+        },
+        {
+          "id": "p2s2",
+          "en": "Consequently, media literacy education is becoming increasingly essential.",
+          "zh": "因此，媒介素养教育正变得越来越重要。",
+          "source": "第二段 · 论据①宏观经济（结果句）",
+          "note": "Consequently 与 increasingly 是模板升级点；{adj} 填 essential（必要的），比 beneficial 更贴「是否应要求修读」这一争议。"
+        },
+        {
+          "id": "p2s3",
+          "en": "Furthermore, due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress.",
+          "zh": "此外，由于大学生活日程繁忙，投身于学习、社团工作和求职的大学生，尤其容易受到无处不在的压力的影响。",
+          "source": "第二段 · 论据②减少压力",
+          "note": "连接词 Furthermore；susceptible to pervasive 是定稿保留的亮点词；非限制性定语从句 who are engaged in... 是模板里的加分结构。"
+        },
+        {
+          "id": "p2s4",
+          "en": "Through learning to judge online information, their long-standing pressure can be effectively alleviated.",
+          "zh": "通过学会辨别网络信息，他们长期以来的压力可以得到有效缓解。",
+          "source": "第二段 · 论据②减少压力（扣题句）",
+          "note": "{doing sth} 填具体动作 learning to judge online information，让「学会辨别信息 → 缓解压力」的因果链闭合；被动语态 + alleviated 保留。"
+        },
+        {
+          "id": "p2s5",
+          "en": "Last but not least, verifying information before sharing it protects our physical and mental health in the long run.",
+          "zh": "最后但同样重要的是，在转发信息前先加以核实，从长远来看能保护我们的身心健康。",
+          "source": "第二段 · 论据⑤身心健康",
+          "note": "连接词 Last but not least；{Doing sth} 填具体动作 verifying information before sharing it，与⑤证据句的 endless notifications 呼应。"
+        },
+        {
+          "id": "p2s6",
+          "en": "A recent survey demonstrates that students who keep this habit report lower stress and better sleep, as they are no longer overwhelmed by endless notifications.",
+          "zh": "最近一项调查表明，保持这一习惯的学生压力更低、睡眠更好，因为他们不再被无休止的推送通知所淹没。",
+          "source": "第二段 · 论据⑤身心健康（证据句）",
+          "note": "demonstrates / as / overwhelmed 是升级词；endless notifications 在本题中承接媒介素养主题（信息过载），比照搬模板更扣题。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "name": "第三段 · 结尾",
+      "role": "ending",
+      "sentences": [
+        {
+          "id": "p3s1",
+          "en": "Admittedly, taking media literacy courses may require time and effort, but its long-term benefits are well worth it.",
+          "zh": "诚然，修读媒介素养课程可能需要时间和精力，但其长期收益是值得的。",
+          "source": "第三段 · 让步句",
+          "note": "Admittedly 让步；require 与 well worth it 是模板升级点。"
+        },
+        {
+          "id": "p3s2",
+          "en": "Once we spare no effort to improve our media literacy, not only will it benefit us, but it will also benefit the whole campus.",
+          "zh": "一旦我们不遗余力地提升自身的媒介素养，它不仅会让我们受益，也会让整个校园受益。",
+          "source": "第三段 · 升华（倒装句）",
+          "note": "spare no effort 是习语正确形式；not only will it... 倒装句按定稿保留，是六级 14 分档的加分句式。"
+        }
+      ]
+    }
+  ],
+  "fullText": "With the explosion of online information, whether college students should be required to take media literacy courses has aroused wide concern. Taking such courses is, therefore, of great necessity, and the following factors can well account for this phenomenon.\n\nFirst and foremost, owing to the prosperity of China's economy, the whole country is vigorously promoting the policy of media literacy education. Consequently, media literacy education is becoming increasingly essential. Furthermore, due to the demanding schedule of university life, college students — who are engaged in studying, club work and job hunting — are particularly susceptible to pervasive stress. Through learning to judge online information, their long-standing pressure can be effectively alleviated. Last but not least, verifying information before sharing it protects our physical and mental health in the long run. A recent survey demonstrates that students who keep this habit report lower stress and better sleep, as they are no longer overwhelmed by endless notifications.\n\nAdmittedly, taking media literacy courses may require time and effort, but its long-term benefits are well worth it. Once we spare no effort to improve our media literacy, not only will it benefit us, but it will also benefit the whole campus.",
+  "notes": [
+    "全文 195 词，卡在 150–200 词上限内；本题占位符较长且需重复回指，故未加例证句。",
+    "本题 Directions 没有给定首句，与范文库另两篇不同——第一段第一句需自己引出话题（With the explosion of online information... has aroused wide concern），第二句再接模板引入句。",
+    "五选三挑了 ①②⑤（宏观经济 / 减少压力 / 身心健康），角度错开：①写国家推进媒介素养教育的大背景，②写学生面对海量信息的压力，⑤写长期身心收益。③情感与本题关联较弱，④环保完全无关，均未用。",
+    "占位符按网课填法全部填具体动作，三条论据互不相同：① media literacy education、② learning to judge online information、⑤ verifying information before sharing it，每条都能直接推出本条结果，不反复填同一个抽象态度词。",
+    "⑤ 的证据句沿用模板的 endless notifications（无休止的推送通知）：在媒介素养主题下它指信息过载带来的干扰，与前句「转发前先核实」构成因果，比换成别的说法更自然。",
+    "立场选「应该修读」，因为①②⑤三条论据都更容易展开；若选「不应该」，需要论证课程挤占专业时间，反而不易用这套模板。",
+    "每句点开可看中文译文和模板出处，方便对照模板看占位符怎么填成具体话题。",
+    "本范文套用定稿模板的句式和升级词（susceptible to pervasive / alleviated / demonstrates / 结尾倒装），未引入新句型。"
+  ]
+}

@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": 1,
+  "id": "algorithmic-hiring",
+  "title": "Algorithmic Hiring and the Risk of Hidden Bias",
+  "titleZh": "算法招聘与隐性偏见",
+  "source": "大学英语六级预测卷 · Section C Passage One",
+  "difficulty": "CET-6",
+  "wordCount": 442,
+  "tags": ["algorithms", "hiring", "bias", "workplace"],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Many companies now use algorithmic tools to help screen job applicants.",
+          "translation": "如今许多公司使用算法工具来帮助筛选求职者。"
+        },
+        {
+          "id": "s2",
+          "text": "These tools can sort resumes, score interviews or predict whether a candidate is likely to stay in a position.",
+          "translation": "这些工具可以整理简历、给面试打分，或预测求职者是否可能在某个岗位上长期任职。"
+        },
+        {
+          "id": "s3",
+          "text": "Supporters argue that automation can take over routine work for recruiters and make hiring faster.",
+          "translation": "支持者认为，自动化可以接管招聘人员的常规工作，让招聘更快。"
+        },
+        {
+          "id": "s4",
+          "text": "In large organizations, speed can matter because a single opening may attract hundreds of applications.",
+          "translation": "在大型机构中，速度可能很重要，因为一个岗位空缺就可能吸引数百份申请。"
+        },
+        {
+          "id": "s5",
+          "text": "A system that identifies basic qualifications quickly may give human recruiters more time to speak with promising candidates and discuss the real demands of a job.",
+          "translation": "一个能快速识别基本资历的系统，可以让人类招聘人员有更多时间与有潜力的候选人交谈，并讨论岗位的真实要求。"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s6",
+          "text": "The risk is that an algorithm may reproduce hidden bias.",
+          "translation": "风险在于算法可能复制隐性偏见。"
+        },
+        {
+          "id": "s7",
+          "text": "If a system is trained on records from a company that historically hired mostly one type of worker, it may learn to prefer similar profiles.",
+          "translation": "如果一个系统是用某家公司的历史记录训练的，而这家公司过去主要录用某一类员工，它就可能学会偏好相似的履历。"
+        },
+        {
+          "id": "s8",
+          "text": "Even when sensitive information such as gender or race is removed, other details may serve as indirect signals.",
+          "translation": "即使去掉了性别、种族这类敏感信息，其他细节仍可能充当间接信号。"
+        },
+        {
+          "id": "s9",
+          "text": "A postcode, school name, employment gap or pattern of part-time work can carry social meaning.",
+          "translation": "邮编、学校名称、失业空档或兼职工作的模式，都可能带有社会含义。"
+        },
+        {
+          "id": "s10",
+          "text": "The problem becomes more serious when applicants never know why they have been rejected.",
+          "translation": "当求职者无从知道自己为何被拒时，这个问题会变得更严重。"
+        },
+        {
+          "id": "s11",
+          "text": "A score that looks objective may simply repeat old assumptions in a new form.",
+          "translation": "一个看似客观的分数，可能只是以新的形式重复了旧的假设。"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s12",
+          "text": "There is also a danger in treating prediction as explanation.",
+          "translation": "把预测当作解释，同样存在危险。"
+        },
+        {
+          "id": "s13",
+          "text": "A tool may estimate that an applicant is unlikely to stay long, but it may not explain whether the reason is pay, working conditions, family responsibilities or a previous lack of promotion.",
+          "translation": "一个工具可能估算出某位求职者不会待太久，但它可能并不说明原因是薪酬、工作条件、家庭责任，还是此前缺少晋升机会。"
+        },
+        {
+          "id": "s14",
+          "text": "If employers use such scores without reflection, they may avoid the very candidates who could succeed with reasonable support.",
+          "translation": "如果雇主不加思考地使用这类分数，就可能错过那些只要给予合理支持就能成功的候选人。"
+        },
+        {
+          "id": "s15",
+          "text": "Moreover, video-analysis tools that claim to measure personality from facial expressions have been criticized because expression, culture and nervousness are easily misunderstood.",
+          "translation": "此外，那些声称能从面部表情测出性格的视频分析工具也受到批评，因为表情、文化和紧张情绪都很容易被误读。"
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s16",
+          "text": "Responsible use requires more than buying a tool from a vendor.",
+          "translation": "负责任的使用，远不只是从供应商那里买一个工具。"
+        },
+        {
+          "id": "s17",
+          "text": "Employers need to test outcomes, explain how scores are used and keep human review in the process.",
+          "translation": "雇主需要检验结果、说明分数是如何使用的，并在流程中保留人工审核。"
+        },
+        {
+          "id": "s18",
+          "text": "Applicants should have a way to correct errors or request reconsideration.",
+          "translation": "求职者应当有途径更正错误或申请重新考虑。"
+        },
+        {
+          "id": "s19",
+          "text": "Independent audits can also compare how different groups of applicants are treated and whether the tool continues to perform well after the labor market changes.",
+          "translation": "独立审计还可以比较不同求职者群体受到的对待，以及在劳动力市场变化之后该工具是否仍然表现良好。"
+        },
+        {
+          "id": "s20",
+          "text": "Recruiters should be trained to question automated recommendations rather than accept them as final truth.",
+          "translation": "应当培训招聘人员去质疑自动化建议，而不是把它们当作最终真理来接受。"
+        },
+        {
+          "id": "s21",
+          "text": "Efficiency is valuable, but hiring decisions affect people's lives and therefore require accountability.",
+          "translation": "效率是有价值的，但招聘决定影响人们的生活，因此需要问责。"
+        },
+        {
+          "id": "s22",
+          "text": "The central question is not whether a tool is advanced, but whether it helps employers make fairer and better-informed decisions.",
+          "translation": "核心问题不在于工具是否先进，而在于它是否帮助雇主做出更公平、更充分知情的决定。"
+        },
+        {
+          "id": "s23",
+          "text": "For applicants, fairness also means being treated as more than a data profile.",
+          "translation": "对求职者而言，公平也意味着被当作不止是一份数据画像来对待。"
+        },
+        {
+          "id": "s24",
+          "text": "A person may have changed careers, returned from illness or built skills outside a traditional path.",
+          "translation": "一个人可能换过行业、从疾病中康复，或在传统路径之外积累了技能。"
+        },
+        {
+          "id": "s25",
+          "text": "Human review is needed to notice such context and to ask whether an unusual record is a weakness or a sign of resilience.",
+          "translation": "需要人工审核来注意到这类背景，并追问一份不寻常的履历究竟是弱点，还是坚韧的证明。"
+        },
+        {
+          "id": "s26",
+          "text": "Without that step, automated hiring may narrow opportunity while appearing modern and efficient.",
+          "translation": "缺少这一步，自动化招聘就可能在显得现代高效的同时缩小机会。"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "id": "n1",
+      "sentenceId": "s5",
+      "kind": "grammar",
+      "title": "that 引导定语从句 + give sb more time to do",
+      "body": "A system that identifies basic qualifications quickly 中，that identifies... 是定语从句修饰 system，意为“能快速识别基本资历的系统”。后半句 give human recruiters more time to speak with... 是 give sb time to do sth 结构，to speak 和 to discuss 并列，作目的状语。",
+      "example": "A tool that handles routine tasks may give teachers more time to talk with students."
+    },
+    {
+      "id": "n2",
+      "sentenceId": "s7",
+      "kind": "grammar",
+      "title": "If 条件句中的 trained on 与 learn to do",
+      "body": "If a system is trained on records from a company that historically hired mostly one type of worker 是一个条件句，其中 trained on 表示“以…为训练数据”。that historically hired... 又是修饰 company 的定语从句。historically 强调“历来如此”，是本题 47 题的解题关键词。",
+      "example": "If a model is trained on biased data, it may learn to repeat the same bias."
+    },
+    {
+      "id": "n3",
+      "sentenceId": "s8",
+      "kind": "exam-tip",
+      "title": "Even when 让步 + serve as 间接信号",
+      "body": "Even when sensitive information... is removed 是让步状语从句，even when 比 when 更强调“即便如此”。serve as 表示“充当、作为”，other details may serve as indirect signals 是 48 题的直接依据：去掉敏感信息不等于去掉偏见。",
+      "example": "Even when names are removed, other details may serve as signals of social background."
+    },
+    {
+      "id": "n4",
+      "sentenceId": "s11",
+      "kind": "writing",
+      "title": "A score that looks objective may simply repeat...",
+      "body": "这句是全文最锋利的判断句：that looks objective（定语从句）与 may simply repeat old assumptions（谓语）形成强烈反差，looks 与 simply 两个词把“表面客观、实则重复偏见”点透。in a new form 补充说明“换了一种形式”。议论文中可用这种“表象 vs 实质”的对比句收尾。",
+      "example": "A policy that looks neutral may simply preserve old inequalities in a new form."
+    },
+    {
+      "id": "n5",
+      "sentenceId": "s14",
+      "kind": "vocabulary",
+      "title": "the very candidates who... 的强调用法",
+      "body": "the very candidates who could succeed... 中的 very 是强调用法，意为“正是那些…的候选人”，不是“非常”。without reflection 意为“不加思考地”。avoid 在这里是“避开、错过”，不是“避免做某事”。",
+      "example": "Strict filters may reject the very applicants who would have done well."
+    },
+    {
+      "id": "n6",
+      "sentenceId": "s21",
+      "kind": "writing",
+      "title": "Efficiency is valuable, but... require accountability",
+      "body": "这句是典型的让步转折句式：先承认 efficiency is valuable，再用 but 指出 hiring decisions affect people's lives，最后用 therefore require accountability 得出结论。50 题正是对这句话的同义改写。写作中可用于“效率 vs 责任”类话题。",
+      "example": "Speed is useful, but decisions about people's lives therefore require accountability."
+    },
+    {
+      "id": "n7",
+      "sentenceId": "s22",
+      "kind": "writing",
+      "title": "not whether..., but whether... 的对比结构",
+      "body": "The central question is not whether a tool is advanced, but whether it helps employers make fairer and better-informed decisions。用两个 whether 从句作并列表语，not... but... 把“技术是否先进”与“是否真正有用”对立起来，是六级写作中提论点的高分句式。",
+      "example": "The key question is not whether a tool is powerful, but whether it serves real needs."
+    },
+    {
+      "id": "n8",
+      "sentenceId": "s26",
+      "kind": "cohesion",
+      "title": "Without that step 承接 + while 让步",
+      "body": "Without that step 指代前句的 Human review（人工审核），是段内衔接的常用手法。while appearing modern and efficient 中 while 表示让步对比，意为“尽管显得现代高效”，与前半句 narrow opportunity 形成反差。",
+      "example": "Without careful testing, a system may create risk while appearing reliable."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v01",
+      "term": "screen",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/skriːn/",
+      "surfaceForms": ["screen", "screening"],
+      "meaningInContext": "to check job applicants and decide which ones are suitable",
+      "zhHint": "筛选；审查",
+      "collocation": "screen job applicants / screen resumes",
+      "example": "Many companies now use algorithmic tools to help screen job applicants.",
+      "sentenceId": "s1",
+      "isCore": true,
+      "note": "screen 作名词是“屏幕”，作动词是“筛查、筛选”。screening 是名词，常见于 security screening（安检）。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "filter",
+              "pos": "v.",
+              "meaningEn": "to remove unsuitable items from a group",
+              "zhHint": "过滤；筛选",
+              "note": "filter 更强调“按标准剔除”。"
+            },
+            {
+              "term": "shortlist",
+              "pos": "v.",
+              "meaningEn": "to choose a small group of the best candidates",
+              "zhHint": "把…列入候选名单",
+              "note": "shortlist 作名词是“入围名单”。"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "screen job applicants",
+              "meaningEn": "to examine people who apply for a job",
+              "zhHint": "筛选求职者"
+            },
+            {
+              "term": "initial screening",
+              "meaningEn": "the first stage of checking applications",
+              "zhHint": "初筛"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "screen 的多义",
+          "items": [
+            {
+              "term": "screen",
+              "pos": "n.",
+              "meaningEn": "the flat surface on which images are shown",
+              "zhHint": "屏幕",
+              "note": "本篇作动词“筛选”，不要译成“屏幕”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v02",
+      "term": "automation",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌɔːtəˈmeɪʃn/",
+      "surfaceForms": ["automation", "automated", "automate"],
+      "meaningInContext": "the use of machines or software to do work that people used to do",
+      "zhHint": "自动化",
+      "collocation": "automation can take over routine work",
+      "example": "Supporters argue that automation can take over routine work for recruiters and make hiring faster.",
+      "sentenceId": "s3",
+      "isCore": true,
+      "note": "automate 是动词，automated 是形容词（automated recommendations 自动化建议），automation 是不可数名词。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "automate",
+              "pos": "v.",
+              "meaningEn": "to make a process work by machines or software",
+              "zhHint": "使自动化"
+            },
+            {
+              "term": "automated",
+              "pos": "adj.",
+              "meaningEn": "done by machines or software rather than by people",
+              "zhHint": "自动化的"
+            },
+            {
+              "term": "automatic",
+              "pos": "adj.",
+              "meaningEn": "happening without human control",
+              "zhHint": "自动的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "take over routine work",
+              "meaningEn": "to do the ordinary repetitive tasks instead of people",
+              "zhHint": "接管常规工作"
+            },
+            {
+              "term": "automation in hiring",
+              "meaningEn": "the use of software to select job candidates",
+              "zhHint": "招聘自动化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v03",
+      "term": "reproduce",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˌriːprəˈdjuːs/",
+      "surfaceForms": ["reproduce", "reproduce"],
+      "meaningInContext": "to copy or bring back a pattern that already existed",
+      "zhHint": "复制；重现",
+      "collocation": "reproduce hidden bias / reproduce a pattern",
+      "example": "The risk is that an algorithm may reproduce hidden bias.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "reproduce 在本篇是“复制、重现（偏见、模式）”，不是“繁殖”。作“繁殖”讲时也常见，需看语境。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reproduction",
+              "pos": "n.",
+              "meaningEn": "the process of copying or producing something again",
+              "zhHint": "复制；繁殖"
+            },
+            {
+              "term": "reproducible",
+              "pos": "adj.",
+              "meaningEn": "able to be repeated with the same result",
+              "zhHint": "可复现的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "carry forward",
+              "meaningEn": "to keep an existing pattern going into the future",
+              "zhHint": "把…延续下去",
+              "note": "47 题正确选项用的就是 carry forward unfair patterns。"
+            },
+            {
+              "term": "perpetuate",
+              "pos": "v.",
+              "meaningEn": "to make an undesirable situation continue for a long time",
+              "zhHint": "使长期存在；延续"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "reproduce hidden bias",
+              "meaningEn": "to copy an unfair preference that is not obvious",
+              "zhHint": "复制隐性偏见"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v04",
+      "term": "bias",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈbaɪəs/",
+      "surfaceForms": ["bias", "biased"],
+      "meaningInContext": "an unfair preference for or against a particular group",
+      "zhHint": "偏见；偏差",
+      "collocation": "hidden bias / racial bias",
+      "example": "The risk is that an algorithm may reproduce hidden bias.",
+      "sentenceId": "s6",
+      "isCore": true,
+      "note": "bias 作名词常与 against / towards 连用；biased 是形容词“带偏见的”，反义 unbiased。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "biased",
+              "pos": "adj.",
+              "meaningEn": "unfairly preferring one group over another",
+              "zhHint": "有偏见的"
+            },
+            {
+              "term": "unbiased",
+              "pos": "adj.",
+              "meaningEn": "fair and not influenced by personal opinion",
+              "zhHint": "无偏见的；公正的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "prejudice",
+              "pos": "n.",
+              "meaningEn": "an unfair opinion formed before knowing the facts",
+              "zhHint": "成见；偏见"
+            },
+            {
+              "term": "discrimination",
+              "pos": "n.",
+              "meaningEn": "unfair treatment of people because of their group",
+              "zhHint": "歧视"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "hidden bias",
+              "meaningEn": "an unfair preference that is not easy to notice",
+              "zhHint": "隐性偏见"
+            },
+            {
+              "term": "bias against women",
+              "meaningEn": "unfair treatment of women",
+              "zhHint": "对女性的偏见"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v05",
+      "term": "sensitive information",
+      "type": "collocation",
+      "pos": "n.",
+      "surfaceForms": ["sensitive information", "sensitive"],
+      "meaningInContext": "personal details such as gender or race that may be used unfairly",
+      "zhHint": "敏感信息",
+      "collocation": "remove sensitive information / sensitive personal data",
+      "example": "Even when sensitive information such as gender or race is removed, other details may serve as indirect signals.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "sensitive 在这里是“敏感的、涉及隐私的”，不是“情绪敏感的”。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "sensitive personal data",
+              "meaningEn": "private information about a person",
+              "zhHint": "敏感个人数据"
+            },
+            {
+              "term": "remove sensitive information",
+              "meaningEn": "to delete private details from a record",
+              "zhHint": "去掉敏感信息"
+            }
+          ]
+        },
+        {
+          "kind": "theme",
+          "title": "同主题术语",
+          "items": [
+            {
+              "term": "privacy",
+              "pos": "n.",
+              "meaningEn": "the state of keeping personal information private",
+              "zhHint": "隐私"
+            },
+            {
+              "term": "personal data",
+              "meaningEn": "information about an individual person",
+              "zhHint": "个人数据"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v06",
+      "term": "serve as",
+      "type": "collocation",
+      "pos": "v.",
+      "surfaceForms": ["serve as"],
+      "meaningInContext": "to have a particular function or act as something",
+      "zhHint": "充当；作为",
+      "collocation": "serve as indirect signals / serve as a warning",
+      "example": "Even when sensitive information such as gender or race is removed, other details may serve as indirect signals.",
+      "sentenceId": "s8",
+      "isCore": true,
+      "note": "serve as + 名词 = 充当、起…作用，是六级常考的正式表达，比 act as 更书面。",
+      "expansionGroups": [
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "act as",
+              "meaningEn": "to have the function of something",
+              "zhHint": "充当；担任"
+            },
+            {
+              "term": "function as",
+              "meaningEn": "to work in the same way as something else",
+              "zhHint": "起…作用"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "serve as a signal",
+              "meaningEn": "to work as a sign that points to something",
+              "zhHint": "充当信号"
+            },
+            {
+              "term": "serve as a reminder",
+              "meaningEn": "to remind people of something",
+              "zhHint": "起到提醒作用"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v07",
+      "term": "assumption",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/əˈsʌmpʃn/",
+      "surfaceForms": ["assumption", "assumptions", "assume"],
+      "meaningInContext": "something accepted as true without proof",
+      "zhHint": "假设；固有看法",
+      "collocation": "old assumptions / make an assumption",
+      "example": "A score that looks objective may simply repeat old assumptions in a new form.",
+      "sentenceId": "s11",
+      "isCore": true,
+      "note": "assume 是动词“假定”，assumption 是名词。old assumptions 指“沿袭已久的旧看法”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "assume",
+              "pos": "v.",
+              "meaningEn": "to accept something as true without proof",
+              "zhHint": "假定；认为"
+            },
+            {
+              "term": "assumed",
+              "pos": "adj.",
+              "meaningEn": "accepted as true but not proven",
+              "zhHint": "假定的"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "presupposition",
+              "pos": "n.",
+              "meaningEn": "something believed to be true before any evidence",
+              "zhHint": "预设；先入之见"
+            },
+            {
+              "term": "stereotype",
+              "pos": "n.",
+              "meaningEn": "a fixed oversimplified image of a group of people",
+              "zhHint": "刻板印象"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "make an assumption",
+              "meaningEn": "to accept something as true without checking",
+              "zhHint": "作出假设"
+            },
+            {
+              "term": "challenge old assumptions",
+              "meaningEn": "to question beliefs that have been accepted for a long time",
+              "zhHint": "质疑旧有观念"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v08",
+      "term": "reflection",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˈflekʃn/",
+      "surfaceForms": ["reflection", "reflect"],
+      "meaningInContext": "careful thought about something before acting",
+      "zhHint": "思考；反思",
+      "collocation": "without reflection / on reflection",
+      "example": "If employers use such scores without reflection, they may avoid the very candidates who could succeed with reasonable support.",
+      "sentenceId": "s14",
+      "isCore": true,
+      "note": "without reflection 意为“不加思考地”。reflect 作动词有“反映、反射、反思”三义，本篇 s14 是“反思”，s10 的 reflect 则是“反映”。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reflect",
+              "pos": "v.",
+              "meaningEn": "to think carefully, or to show something",
+              "zhHint": "反思；反映"
+            },
+            {
+              "term": "reflective",
+              "pos": "adj.",
+              "meaningEn": "thinking deeply about things",
+              "zhHint": "善于反思的"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "without reflection",
+              "meaningEn": "without thinking carefully about the consequences",
+              "zhHint": "不加思考地"
+            },
+            {
+              "term": "on reflection",
+              "meaningEn": "after thinking about something more carefully",
+              "zhHint": "经再三考虑"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "reflect 的多义",
+          "items": [
+            {
+              "term": "reflect a trend",
+              "pos": "v.",
+              "meaningEn": "to show that a trend exists",
+              "zhHint": "反映趋势",
+              "note": "表示“反映”时主语常是数据、结果。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v09",
+      "term": "accountability",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/əˌkaʊntəˈbɪləti/",
+      "surfaceForms": ["accountability", "accountable"],
+      "meaningInContext": "the duty to explain your decisions and accept responsibility for them",
+      "zhHint": "问责；可问责性",
+      "collocation": "require accountability / public accountability",
+      "example": "Efficiency is valuable, but hiring decisions affect people's lives and therefore require accountability.",
+      "sentenceId": "s21",
+      "isCore": true,
+      "note": "accountable 是形容词，常见 hold sb accountable for sth（要求某人为某事负责）。accountability 是六级写作的高分词。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "accountable",
+              "pos": "adj.",
+              "meaningEn": "required to explain your actions and accept responsibility",
+              "zhHint": "应负责的；可问责的"
+            },
+            {
+              "term": "account",
+              "pos": "n./v.",
+              "meaningEn": "a report of money; to explain the cause of something",
+              "zhHint": "账目；解释（account for）"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "hold sb accountable",
+              "meaningEn": "to make someone answer for their decisions",
+              "zhHint": "要求某人负责"
+            },
+            {
+              "term": "public accountability",
+              "meaningEn": "the duty of officials to explain decisions to the public",
+              "zhHint": "公共问责"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "responsibility",
+              "pos": "n.",
+              "meaningEn": "a duty to deal with something properly",
+              "zhHint": "责任",
+              "note": "responsibility 侧重“责任”，accountability 侧重“必须给出解释、被追究”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "term": "audit",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈɔːdɪt/",
+      "surfaceForms": ["audit", "audits", "auditing"],
+      "meaningInContext": "an official examination of a system to check that it works fairly and correctly",
+      "zhHint": "审计；审查",
+      "collocation": "independent audits / conduct an audit",
+      "example": "Independent audits can also compare how different groups of applicants are treated.",
+      "sentenceId": "s19",
+      "isCore": true,
+      "note": "audit 原指财务审计，现也指对算法、流程的独立检查。auditor 是审计员。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "auditor",
+              "pos": "n.",
+              "meaningEn": "a person who examines accounts or systems officially",
+              "zhHint": "审计员"
+            },
+            {
+              "term": "auditing",
+              "pos": "n.",
+              "meaningEn": "the process of officially examining accounts or systems",
+              "zhHint": "审计工作"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "independent audit",
+              "meaningEn": "a check carried out by people outside the organization",
+              "zhHint": "独立审计"
+            },
+            {
+              "term": "conduct an audit",
+              "meaningEn": "to carry out an official examination",
+              "zhHint": "进行审计"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "term": "reconsideration",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˌriːkənˌsɪdəˈreɪʃn/",
+      "surfaceForms": ["reconsideration", "reconsider"],
+      "meaningInContext": "a request to have a decision looked at again",
+      "zhHint": "重新考虑；复议",
+      "collocation": "request reconsideration",
+      "example": "Applicants should have a way to correct errors or request reconsideration.",
+      "sentenceId": "s18",
+      "isCore": true,
+      "note": "reconsider 是动词“重新考虑”，-ation 构成名词。request reconsideration 是正式表达。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "reconsider",
+              "pos": "v.",
+              "meaningEn": "to think about a decision again",
+              "zhHint": "重新考虑"
+            },
+            {
+              "term": "consideration",
+              "pos": "n.",
+              "meaningEn": "careful thought about something",
+              "zhHint": "考虑；体谅"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "request reconsideration",
+              "meaningEn": "to formally ask for a decision to be reviewed",
+              "zhHint": "申请重新考虑"
+            },
+            {
+              "term": "take sth into consideration",
+              "meaningEn": "to think about something carefully when deciding",
+              "zhHint": "把…考虑在内"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v12",
+      "term": "resilience",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/rɪˈzɪliəns/",
+      "surfaceForms": ["resilience", "resilient"],
+      "meaningInContext": "the ability to recover from difficulties and keep going",
+      "zhHint": "韧性；恢复力",
+      "collocation": "a sign of resilience / build resilience",
+      "example": "Human review is needed to notice such context and to ask whether an unusual record is a weakness or a sign of resilience.",
+      "sentenceId": "s25",
+      "isCore": true,
+      "note": "resilient 是形容词“坚韧的、有恢复力的”。六级写作中常用于形容个人或社会面对逆境的能力。",
+      "expansionGroups": [
+        {
+          "kind": "form",
+          "title": "词形家族",
+          "items": [
+            {
+              "term": "resilient",
+              "pos": "adj.",
+              "meaningEn": "able to recover quickly after difficulties",
+              "zhHint": "有韧性的；能复原的"
+            },
+            {
+              "term": "resiliency",
+              "pos": "n.",
+              "meaningEn": "the quality of being able to recover from difficulty",
+              "zhHint": "韧性（较少用）"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "toughness",
+              "pos": "n.",
+              "meaningEn": "the quality of being strong enough to endure hardship",
+              "zhHint": "坚强；耐受力"
+            },
+            {
+              "term": "adaptability",
+              "pos": "n.",
+              "meaningEn": "the ability to change and deal with new conditions",
+              "zhHint": "适应力"
+            }
+          ]
+        },
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "build resilience",
+              "meaningEn": "to develop the ability to recover from setbacks",
+              "zhHint": "培养韧性"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v13",
+      "term": "profile",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈprəʊfaɪl/",
+      "surfaceForms": ["profile", "profiles"],
+      "meaningInContext": "a set of data describing what a person is like",
+      "zhHint": "画像；档案",
+      "collocation": "a data profile / similar profiles",
+      "example": "For applicants, fairness also means being treated as more than a data profile.",
+      "sentenceId": "s23",
+      "isCore": true,
+      "note": "本篇 profile 指“数据画像、人物档案”，不是“侧面轮廓”。data profile 是数字化时代的高频词。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "data profile",
+              "meaningEn": "a collection of data that describes a person",
+              "zhHint": "数据画像"
+            },
+            {
+              "term": "candidate profile",
+              "meaningEn": "a summary of a job applicant's background",
+              "zhHint": "候选人档案"
+            }
+          ]
+        },
+        {
+          "kind": "confusable",
+          "title": "profile 的多义",
+          "items": [
+            {
+              "term": "high profile",
+              "pos": "n.",
+              "meaningEn": "a position that attracts public attention",
+              "zhHint": "高知名度；高调",
+              "note": "a high-profile case 指“备受关注的案件”。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v14",
+      "term": "narrow",
+      "type": "word",
+      "pos": "v.",
+      "ipa": "/ˈnærəʊ/",
+      "surfaceForms": ["narrow"],
+      "meaningInContext": "to make something smaller or more limited",
+      "zhHint": "缩小；使变窄",
+      "collocation": "narrow opportunity / narrow the gap",
+      "example": "Without that step, automated hiring may narrow opportunity while appearing modern and efficient.",
+      "sentenceId": "s26",
+      "isCore": true,
+      "note": "narrow 作动词是“缩小、限制”，六级常考。narrow the gap（缩小差距）是写作高频搭配。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "narrow the gap",
+              "meaningEn": "to reduce the difference between two groups",
+              "zhHint": "缩小差距"
+            },
+            {
+              "term": "narrow opportunity",
+              "meaningEn": "to make opportunities more limited",
+              "zhHint": "缩小机会"
+            }
+          ]
+        },
+        {
+          "kind": "antonym",
+          "title": "反义对照",
+          "items": [
+            {
+              "term": "broaden",
+              "pos": "v.",
+              "meaningEn": "to make something wider or more varied",
+              "zhHint": "拓宽；扩大"
+            },
+            {
+              "term": "expand",
+              "pos": "v.",
+              "meaningEn": "to become larger in size or scope",
+              "zhHint": "扩展；扩大"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v15",
+      "term": "candidate",
+      "type": "word",
+      "pos": "n.",
+      "ipa": "/ˈkændɪdət/",
+      "surfaceForms": ["candidate", "candidates"],
+      "meaningInContext": "a person who applies for a job or is considered for it",
+      "zhHint": "候选人；求职者",
+      "collocation": "promising candidates / job candidates",
+      "example": "A system that identifies basic qualifications quickly may give human recruiters more time to speak with promising candidates.",
+      "sentenceId": "s5",
+      "isCore": true,
+      "note": "candidate for + 职位。promising candidates 指“有潜力的候选人”，是本篇褒义表达。",
+      "expansionGroups": [
+        {
+          "kind": "collocation",
+          "title": "高频搭配",
+          "items": [
+            {
+              "term": "promising candidate",
+              "meaningEn": "a person who seems likely to do well",
+              "zhHint": "有潜力的候选人"
+            },
+            {
+              "term": "shortlisted candidate",
+              "meaningEn": "an applicant who has been selected for final consideration",
+              "zhHint": "入围候选人"
+            }
+          ]
+        },
+        {
+          "kind": "synonym",
+          "title": "近义替换",
+          "items": [
+            {
+              "term": "applicant",
+              "pos": "n.",
+              "meaningEn": "a person who formally applies for a job",
+              "zhHint": "申请人；求职者",
+              "note": "applicant 强调“提出申请”，candidate 强调“被考虑录用”。"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "readingQuestions": [
+    {
+      "id": "q46",
+      "number": 46,
+      "stem": "Why do supporters favor algorithmic hiring tools?",
+      "stemZh": "支持者为什么看好算法招聘工具？",
+      "options": [
+        {
+          "label": "A",
+          "text": "They eliminate the need for all interviews.",
+          "textZh": "它们免除了所有面试的需要。"
+        },
+        {
+          "label": "B",
+          "text": "They can handle repetitive screening and make recruitment faster.",
+          "textZh": "它们能处理重复性的筛选工作，并让招聘更快。"
+        },
+        {
+          "label": "C",
+          "text": "They guarantee perfect fairness.",
+          "textZh": "它们保证绝对公平。"
+        },
+        {
+          "label": "D",
+          "text": "They replace every employee.",
+          "textZh": "它们取代所有员工。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "第 1 段支持者理由是 automation can take over routine work for recruiters and make hiring faster，对应 B「处理重复筛选、加快招聘」。A「免除所有面试」、C「保证完全公平」、D「取代所有员工」都是原文没有的绝对化表述——原文反而说工具只是让人有时间与候选人交谈。",
+      "sourceSentenceIds": ["s3", "s5"],
+      "wordCards": [
+        {
+          "term": "take over routine work",
+          "surfaceForms": ["take over", "routine"],
+          "pos": "v.",
+          "meaningInContext": "to do the ordinary repetitive tasks in place of people",
+          "zhHint": "接管常规工作",
+          "collocation": "automation can take over routine work",
+          "example": "Supporters argue that automation can take over routine work for recruiters and make hiring faster.",
+          "note": "take over 是“接管、接手”；routine 作名词是“常规事务”，作形容词是“日常的、重复的”。"
+        },
+        {
+          "term": "promising",
+          "surfaceForms": ["promising"],
+          "pos": "adj.",
+          "meaningInContext": "likely to be successful in the future",
+          "zhHint": "有潜力的；有希望的",
+          "collocation": "promising candidates",
+          "example": "Human recruiters may have more time to speak with promising candidates.",
+          "note": "promise 作动词是“承诺”，作名词是“承诺、潜力”；promising 来自“显示出潜力”。"
+        }
+      ]
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "stem": "What risk does the author emphasize?",
+      "stemZh": "作者强调的风险是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Companies will receive no applications.",
+          "textZh": "公司将收不到任何申请。"
+        },
+        {
+          "label": "B",
+          "text": "Algorithms cannot sort resumes.",
+          "textZh": "算法无法整理简历。"
+        },
+        {
+          "label": "C",
+          "text": "Automated systems can carry forward unfair patterns in past data.",
+          "textZh": "自动化系统会把过去数据中的不公平模式延续下来。"
+        },
+        {
+          "label": "D",
+          "text": "Recruiters will stop using computers.",
+          "textZh": "招聘人员将不再使用电脑。"
+        }
+      ],
+      "answer": "C",
+      "explanation": "第 2 段核心是 an algorithm may reproduce hidden bias：如果系统用历史上偏好某类员工的公司记录训练，就会学会偏好相似履历，对应 C「把过去数据中的不公平模式延续下来」。reproduce hidden bias 与 carry forward unfair patterns 是标准的同义改写。A、B、D 都是原文未提的无关项，B 还与第 1 段 sort resumes 直接矛盾。",
+      "sourceSentenceIds": ["s6", "s7"],
+      "wordCards": [
+        {
+          "term": "carry forward",
+          "surfaceForms": ["carry forward"],
+          "pos": "v.",
+          "meaningInContext": "to keep an existing pattern or problem going into the future",
+          "zhHint": "把…延续下去",
+          "collocation": "carry forward unfair patterns",
+          "example": "Automated systems can carry forward unfair patterns in past data.",
+          "note": "carry forward 原指会计上的“结转”，这里是引申义“延续、传递”，与原文 reproduce 同义。"
+        },
+        {
+          "term": "historically",
+          "surfaceForms": ["historically", "historical"],
+          "pos": "adv.",
+          "meaningInContext": "in the past, over a long period of history",
+          "zhHint": "历来；历史上",
+          "collocation": "a company that historically hired mostly one type of worker",
+          "example": "If a system is trained on records from a company that historically hired mostly one type of worker, it may learn to prefer similar profiles.",
+          "note": "historically 强调“长期以来的做法”，是判断 47 题的关键副词。"
+        }
+      ]
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "stem": "Why may removing gender or race be insufficient?",
+      "stemZh": "为什么去掉性别或种族信息还不够？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Apparently neutral information can still point to social background.",
+          "textZh": "看似中立的信息仍可能指向社会背景。"
+        },
+        {
+          "label": "B",
+          "text": "Candidates never provide school names.",
+          "textZh": "候选人从不提供学校名称。"
+        },
+        {
+          "label": "C",
+          "text": "Postcodes have no social meaning.",
+          "textZh": "邮编没有社会含义。"
+        },
+        {
+          "label": "D",
+          "text": "Employment gaps are always positive.",
+          "textZh": "失业空档总是好事。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "原文说即使去掉敏感信息，other details may serve as indirect signals，并举例 postcode、school name、employment gap 都 carry social meaning，对应 A「看似中立的信息仍可能指向社会背景」。C 与原文 carry social meaning 直接相反；B、D 用 never、always 绝对化，原文没有这种说法。",
+      "sourceSentenceIds": ["s8", "s9"],
+      "wordCards": [
+        {
+          "term": "indirect signal",
+          "surfaceForms": ["indirect", "signal"],
+          "pos": "n.",
+          "meaningInContext": "a detail that suggests something without stating it directly",
+          "zhHint": "间接信号",
+          "collocation": "serve as indirect signals",
+          "example": "Other details may serve as indirect signals.",
+          "note": "indirect 是 direct 的反义，“间接的”；signal 在这里是“信号、迹象”。"
+        },
+        {
+          "term": "employment gap",
+          "surfaceForms": ["employment gap", "gap"],
+          "pos": "n.",
+          "meaningInContext": "a period when a person was not working",
+          "zhHint": "就业空档；失业期",
+          "collocation": "an employment gap in a resume",
+          "example": "A postcode, school name, employment gap or pattern of part-time work can carry social meaning.",
+          "note": "gap 本义“缺口”，在简历语境下指“职业空档期”。"
+        }
+      ]
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "stem": "What should employers do?",
+      "stemZh": "雇主应该怎么做？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Use vendor tools without checks.",
+          "textZh": "不经检查就使用供应商的工具。"
+        },
+        {
+          "label": "B",
+          "text": "Check results, make scoring practices clear and leave people in the decision loop.",
+          "textZh": "检验结果、说明评分方式，并让人参与决策环节。"
+        },
+        {
+          "label": "C",
+          "text": "Hide all decisions from applicants.",
+          "textZh": "对求职者隐瞒所有决定。"
+        },
+        {
+          "label": "D",
+          "text": "Let software make final choices alone.",
+          "textZh": "让软件独自做出最终决定。"
+        }
+      ],
+      "answer": "B",
+      "explanation": "第 4 段明确 Employers need to test outcomes, explain how scores are used and keep human review in the process，对应 B「检验结果、说明评分方式、保留人在决策环节」。原文还补充求职者应有更正错误的途径。A、D 与原文要求相反，C 与 applicants should have a way to correct errors 冲突。",
+      "sourceSentenceIds": ["s17", "s18", "s20"],
+      "wordCards": [
+        {
+          "term": "keep human review in the process",
+          "surfaceForms": ["human review", "review"],
+          "pos": "n.",
+          "meaningInContext": "to make sure people still check decisions made by a system",
+          "zhHint": "在流程中保留人工审核",
+          "collocation": "keep human review in the process",
+          "example": "Employers need to test outcomes, explain how scores are used and keep human review in the process.",
+          "note": "human review 指“人工审核”，与 automated（自动的）相对，是本篇反复强调的核心做法。"
+        },
+        {
+          "term": "vendor",
+          "surfaceForms": ["vendor"],
+          "pos": "n.",
+          "meaningInContext": "a company that sells a product or service",
+          "zhHint": "供应商；卖方",
+          "collocation": "buy a tool from a vendor",
+          "example": "Responsible use requires more than buying a tool from a vendor.",
+          "note": "vendor 与 supplier 近义，指“提供商品或服务的公司”。"
+        }
+      ]
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "stem": "What is the author's attitude toward efficiency in hiring?",
+      "stemZh": "作者对招聘中效率的态度是什么？",
+      "options": [
+        {
+          "label": "A",
+          "text": "Speed matters, but it cannot replace responsibility.",
+          "textZh": "速度重要，但不能取代责任。"
+        },
+        {
+          "label": "B",
+          "text": "It is always harmful.",
+          "textZh": "效率总是有害的。"
+        },
+        {
+          "label": "C",
+          "text": "It matters more than people's lives.",
+          "textZh": "效率比人的生活更重要。"
+        },
+        {
+          "label": "D",
+          "text": "It removes the need for fairness.",
+          "textZh": "效率让公平变得不再必要。"
+        }
+      ],
+      "answer": "A",
+      "explanation": "末段说 Efficiency is valuable, but hiring decisions affect people's lives and therefore require accountability，即先肯定效率有价值，再用 but 指出必须问责，对应 A「速度重要但不能取代责任」。B「总是有害」、C「比人的生活更重要」、D「让公平不再必要」都是对原文的极端化歪曲。",
+      "sourceSentenceIds": ["s21", "s22"],
+      "wordCards": [
+        {
+          "term": "better-informed decision",
+          "surfaceForms": ["better-informed", "informed"],
+          "pos": "adj.",
+          "meaningInContext": "a decision made with enough reliable information",
+          "zhHint": "更充分知情的决定",
+          "collocation": "make fairer and better-informed decisions",
+          "example": "Whether it helps employers make fairer and better-informed decisions.",
+          "note": "well-informed / better-informed 是六级写作的高分搭配，指“掌握充分信息的”。"
+        }
+      ]
+    }
+  ],
+  "exercises": {
+    "readingCheck": [
+      {
+        "id": "tf1",
+        "statement": "Algorithmic tools can sort resumes, score interviews and predict how long a candidate may stay.",
+        "answer": true,
+        "evidenceSentenceId": "s2",
+        "explanation": "s2 原句：These tools can sort resumes, score interviews or predict whether a candidate is likely to stay in a position，三个动词并列，与题干完全对应。"
+      },
+      {
+        "id": "tf2",
+        "statement": "Removing gender and race from an application guarantees that the algorithm will be unbiased.",
+        "answer": false,
+        "evidenceSentenceId": "s8",
+        "explanation": "s8 用 Even when... other details may serve as indirect signals 明确否定；s9 还举例 postcode、school name 等仍 carry social meaning。guarantee 属于绝对化表述。"
+      },
+      {
+        "id": "tf3",
+        "statement": "A prediction score can explain exactly why an applicant is unlikely to stay long.",
+        "answer": false,
+        "evidenceSentenceId": "s13",
+        "explanation": "s13 说 it may not explain whether the reason is pay, working conditions, family responsibilities or a previous lack of promotion，即预测不等于解释。s12 也点明 danger in treating prediction as explanation。"
+      },
+      {
+        "id": "tf4",
+        "statement": "Applicants should be able to correct mistakes in their records or ask for a decision to be reviewed again.",
+        "answer": true,
+        "evidenceSentenceId": "s18",
+        "explanation": "s18 原句：Applicants should have a way to correct errors or request reconsideration，与题干同义。"
+      },
+      {
+        "id": "tf5",
+        "statement": "Automated hiring can widen opportunities while looking modern and efficient.",
+        "answer": false,
+        "evidenceSentenceId": "s26",
+        "explanation": "s26 说 automated hiring may narrow opportunity while appearing modern and efficient，narrow 与 widen 相反。题干保留了 while 的让步结构，却把 narrow 换成了 widen。"
+      }
+    ],
+    "vocabularyInContext": [
+      {
+        "id": "fib1",
+        "prompt": "The risk is that an algorithm may ______ hidden bias.",
+        "answer": "reproduce",
+        "acceptedAnswers": ["reproduce"],
+        "wordId": "v03",
+        "evidenceSentenceId": "s6",
+        "explanation": "此处指算法“复制、重现”隐性偏见，用 reproduce；produce 只是“生产”，repeat 强调“重复动作”，都不如 reproduce 贴合“把旧模式再现出来”。"
+      },
+      {
+        "id": "fib2",
+        "prompt": "Other details such as a postcode may serve as indirect ______.",
+        "answer": "signals",
+        "acceptedAnswers": ["signals", "signal"],
+        "wordId": "v06",
+        "evidenceSentenceId": "s8",
+        "explanation": "serve as + 名词构成固定搭配；原文用复数 indirect signals，因为前面 other details 是复数。"
+      },
+      {
+        "id": "fib3",
+        "prompt": "If employers use such scores without ______, they may avoid promising candidates.",
+        "answer": "reflection",
+        "acceptedAnswers": ["reflection"],
+        "wordId": "v08",
+        "evidenceSentenceId": "s14",
+        "explanation": "without 是介词，后接名词；reflection 表示“思考、反思”，without reflection 即“不加思考地”。reflect 是动词，不能直接跟在 without 后。"
+      },
+      {
+        "id": "fib4",
+        "prompt": "Hiring decisions affect people's lives and therefore require ______.",
+        "answer": "accountability",
+        "acceptedAnswers": ["accountability"],
+        "wordId": "v09",
+        "evidenceSentenceId": "s21",
+        "explanation": "require 后接名词；accountability 强调“必须给出解释、可被追究”，比 responsibility 更贴合本句对招聘决策的要求。"
+      },
+      {
+        "id": "fib5",
+        "prompt": "Without human review, automated hiring may ______ opportunity while appearing modern.",
+        "answer": "narrow",
+        "acceptedAnswers": ["narrow"],
+        "wordId": "v14",
+        "evidenceSentenceId": "s26",
+        "explanation": "narrow 作动词是“缩小、限制”，与 opportunity 搭配表示“缩小机会”；broaden 是反义项，与原文相反。"
+      }
+    ],
+    "wordBank": [
+      "reproduce",
+      "signals",
+      "reflection",
+      "accountability",
+      "narrow",
+      "automation",
+      "bias",
+      "assumption",
+      "audit",
+      "resilience"
+    ]
+  }
+}
