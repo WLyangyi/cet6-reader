@@ -8,6 +8,7 @@
   `git -C "D:/英语" -c http.version=HTTP/1.1 -c http.proxy=http://127.0.0.1:端口 -c https.proxy=http://127.0.0.1:端口 push origin main`
   SSH 通道可连（已把 github.com host key 加入 known_hosts），但本机 `~/.ssh/id_ed25519` 未被 GitHub 仓库授权，报 `Permission denied (publickey)`，不能作为推送备选。
 - 仓库附带 `.venv`、`node_modules`、`dist`、`data/cet6.db`（用户选择全部提交）。
+- `output/` 是文档生成流水线的中间产物目录（HTML、验证截图、LibreOffice 配置缓存），**已在 .gitignore 中忽略**，不要提交。
 
 ## 作文模板 / 范文写作准则（2026-12-08 用户纠正）
 
